@@ -9,6 +9,17 @@
 - pkg:cargo/kiss-vulkan-vocab@0.30.4
 - pkg:cargo/kiss-vulkan-vocab@0.30.8
 - pkg:cargo/kiss-vulkan-vocab@0.30.9
+- pkg:cargo/kiss-vulkan-vocab@0.31.1
+- pkg:cargo/kiss-vulkan-vocab@0.31.3
+- pkg:cargo/kiss-vulkan-vocab@0.31.7
+- pkg:cargo/kiss-vulkan-vocab@0.32.0
+- pkg:cargo/kiss-vulkan-vocab@0.32.2
+- pkg:cargo/kiss-vulkan-vocab@0.33.0
+- pkg:cargo/kiss-vulkan-vocab@0.33.2
+- pkg:cargo/kiss-vulkan-vocab@0.34.1
+- pkg:cargo/kiss-vulkan-vocab@0.34.3
+- pkg:cargo/kiss-vulkan-vocab@0.35.0
+- pkg:cargo/kiss-vulkan-vocab@0.35.1
 - pkg:cargo/kiss-vulkan-vocab@0.4.0
 - pkg:cargo/kiss-vulkan-vocab@0.4.1
 - pkg:cargo/kiss-vulkan-vocab@0.4.2
