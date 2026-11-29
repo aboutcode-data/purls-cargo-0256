@@ -22,3 +22,5 @@
 - pkg:cargo/xxpdump@0.4.7
 - pkg:cargo/xxpdump@0.4.8
 - pkg:cargo/xxpdump@0.5.0
+- pkg:cargo/xxpdump@0.5.1
+- pkg:cargo/xxpdump@0.5.2
