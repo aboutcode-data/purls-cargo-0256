@@ -14,3 +14,4 @@
 - pkg:cargo/mel_spec@0.3.3
 - pkg:cargo/mel_spec@0.3.4
 - pkg:cargo/mel_spec@0.4.0
+- pkg:cargo/mel_spec@0.5.0
