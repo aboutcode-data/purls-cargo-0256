@@ -16,3 +16,5 @@
 - pkg:cargo/svipall-cdp@2.1.0
 - pkg:cargo/svipall-cdp@2.2.0
 - pkg:cargo/svipall-cdp@2.4.0
+- pkg:cargo/svipall-cdp@2.5.0
+- pkg:cargo/svipall-cdp@2.6.0
