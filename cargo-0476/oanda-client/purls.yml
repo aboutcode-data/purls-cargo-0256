@@ -4,3 +4,4 @@
 - pkg:cargo/oanda-client@3.0.0
 - pkg:cargo/oanda-client@4.0.0
 - pkg:cargo/oanda-client@4.1.0
+- pkg:cargo/oanda-client@5.0.0
