@@ -27,3 +27,5 @@
 - pkg:cargo/yaml-dsl-compiler@0.3.1-snapshot.20261127014043
 - pkg:cargo/yaml-dsl-compiler@0.3.1-snapshot.20261127025140
 - pkg:cargo/yaml-dsl-compiler@0.3.1-snapshot.20261127035247
+- pkg:cargo/yaml-dsl-compiler@0.3.2-snapshot.20261128222120
+- pkg:cargo/yaml-dsl-compiler@0.3.2-snapshot.20261129040808
