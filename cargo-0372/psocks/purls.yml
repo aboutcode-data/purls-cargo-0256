@@ -1,4 +1,5 @@
 - pkg:cargo/psocks@0.1.0
+- pkg:cargo/psocks@0.10.0
 - pkg:cargo/psocks@0.2.0
 - pkg:cargo/psocks@0.3.0
 - pkg:cargo/psocks@0.4.0
@@ -9,3 +10,5 @@
 - pkg:cargo/psocks@0.7.1
 - pkg:cargo/psocks@0.7.2
 - pkg:cargo/psocks@0.7.3
+- pkg:cargo/psocks@0.8.0
+- pkg:cargo/psocks@0.9.0
