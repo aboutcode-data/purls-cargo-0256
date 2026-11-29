@@ -1,2 +1,5 @@
 - pkg:cargo/memory39@1.0.1
 - pkg:cargo/memory39@1.0.3
+- pkg:cargo/memory39@2.0.0
+- pkg:cargo/memory39@2.1.0
+- pkg:cargo/memory39@2.5.0
