@@ -7,3 +7,5 @@
 - pkg:cargo/proto-kafka@0.19.0
 - pkg:cargo/proto-kafka@0.19.2
 - pkg:cargo/proto-kafka@0.19.3
+- pkg:cargo/proto-kafka@0.21.0
+- pkg:cargo/proto-kafka@0.22.0
