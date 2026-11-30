@@ -17,3 +17,9 @@
 - pkg:cargo/xacpp@0.8.6
 - pkg:cargo/xacpp@0.8.7
 - pkg:cargo/xacpp@0.8.8
+- pkg:cargo/xacpp@1.0.0
+- pkg:cargo/xacpp@1.1.0
+- pkg:cargo/xacpp@1.1.1
+- pkg:cargo/xacpp@1.2.0
+- pkg:cargo/xacpp@1.2.1
+- pkg:cargo/xacpp@1.2.2
