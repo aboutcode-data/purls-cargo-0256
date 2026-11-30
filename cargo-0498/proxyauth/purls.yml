@@ -81,3 +81,11 @@
 - pkg:cargo/proxyauth@0.8.6
 - pkg:cargo/proxyauth@0.8.7
 - pkg:cargo/proxyauth@0.8.8
+- pkg:cargo/proxyauth@1.0.2
+- pkg:cargo/proxyauth@1.0.3
+- pkg:cargo/proxyauth@1.1.0
+- pkg:cargo/proxyauth@1.1.1
+- pkg:cargo/proxyauth@1.2.5
+- pkg:cargo/proxyauth@1.2.6
+- pkg:cargo/proxyauth@1.2.7
+- pkg:cargo/proxyauth@1.3.0
