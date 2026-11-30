@@ -76,3 +76,8 @@
 - pkg:cargo/flowersec@7.3.0
 - pkg:cargo/flowersec@7.3.1
 - pkg:cargo/flowersec@7.4.0
+- pkg:cargo/flowersec@7.5.0
+- pkg:cargo/flowersec@8.0.0
+- pkg:cargo/flowersec@8.1.0
+- pkg:cargo/flowersec@8.2.0
+- pkg:cargo/flowersec@8.3.0
