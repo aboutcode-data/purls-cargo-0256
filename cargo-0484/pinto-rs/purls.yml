@@ -52,6 +52,7 @@
 - pkg:cargo/pinto-rs@0.17.28
 - pkg:cargo/pinto-rs@0.17.29
 - pkg:cargo/pinto-rs@0.17.30
+- pkg:cargo/pinto-rs@0.17.31
 - pkg:cargo/pinto-rs@0.17.4
 - pkg:cargo/pinto-rs@0.17.5
 - pkg:cargo/pinto-rs@0.17.7
