@@ -37,3 +37,6 @@
 - pkg:cargo/o2cloud-cli@1.5.1
 - pkg:cargo/o2cloud-cli@1.6.0
 - pkg:cargo/o2cloud-cli@1.6.1
+- pkg:cargo/o2cloud-cli@1.6.2
+- pkg:cargo/o2cloud-cli@1.6.3
+- pkg:cargo/o2cloud-cli@1.6.4
