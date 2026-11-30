@@ -17,3 +17,4 @@
 - pkg:cargo/rind-jsonwebtoken@11.0.1
 - pkg:cargo/rind-jsonwebtoken@11.0.2
 - pkg:cargo/rind-jsonwebtoken@11.0.3
+- pkg:cargo/rind-jsonwebtoken@12.0.0
