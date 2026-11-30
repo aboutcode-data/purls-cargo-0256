@@ -1,2 +1,8 @@
 - pkg:cargo/program_tools@0.1.0
 - pkg:cargo/program_tools@0.2.0
+- pkg:cargo/program_tools@0.3.0
+- pkg:cargo/program_tools@0.4.1
+- pkg:cargo/program_tools@0.5.1
+- pkg:cargo/program_tools@0.6.1
+- pkg:cargo/program_tools@0.7.1
+- pkg:cargo/program_tools@0.8.1
