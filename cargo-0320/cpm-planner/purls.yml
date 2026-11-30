@@ -1,1 +1,8 @@
 - pkg:cargo/cpm-planner@0.0.1
+- pkg:cargo/cpm-planner@0.2.2
+- pkg:cargo/cpm-planner@0.3.0
+- pkg:cargo/cpm-planner@0.4.0
+- pkg:cargo/cpm-planner@0.4.1
+- pkg:cargo/cpm-planner@0.4.2
+- pkg:cargo/cpm-planner@0.4.3
+- pkg:cargo/cpm-planner@0.8.0
