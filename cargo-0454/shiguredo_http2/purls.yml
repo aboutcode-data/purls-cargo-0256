@@ -6,6 +6,8 @@
 - pkg:cargo/shiguredo_http2@2026.1.0-canary.14
 - pkg:cargo/shiguredo_http2@2026.1.0-canary.15
 - pkg:cargo/shiguredo_http2@2026.1.0-canary.16
+- pkg:cargo/shiguredo_http2@2026.1.0-canary.17
+- pkg:cargo/shiguredo_http2@2026.1.0-canary.18
 - pkg:cargo/shiguredo_http2@2026.1.0-canary.2
 - pkg:cargo/shiguredo_http2@2026.1.0-canary.3
 - pkg:cargo/shiguredo_http2@2026.1.0-canary.4
