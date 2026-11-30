@@ -9,3 +9,4 @@
 - pkg:cargo/erris@3.4.0
 - pkg:cargo/erris@3.4.1
 - pkg:cargo/erris@3.4.2
+- pkg:cargo/erris@4.0.0
