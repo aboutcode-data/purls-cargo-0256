@@ -1,7 +1,12 @@
 - pkg:cargo/error-enum-core@1.0.0-alpha.0
 - pkg:cargo/error-enum-core@1.0.0-alpha.1
+- pkg:cargo/error-enum-core@1.0.0-alpha.10
+- pkg:cargo/error-enum-core@1.0.0-alpha.11
 - pkg:cargo/error-enum-core@1.0.0-alpha.2
 - pkg:cargo/error-enum-core@1.0.0-alpha.3
 - pkg:cargo/error-enum-core@1.0.0-alpha.4
 - pkg:cargo/error-enum-core@1.0.0-alpha.5
 - pkg:cargo/error-enum-core@1.0.0-alpha.6
+- pkg:cargo/error-enum-core@1.0.0-alpha.7
+- pkg:cargo/error-enum-core@1.0.0-alpha.8
+- pkg:cargo/error-enum-core@1.0.0-alpha.9

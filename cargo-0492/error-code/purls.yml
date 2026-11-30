@@ -23,3 +23,5 @@
 - pkg:cargo/error-code@3.3.0
 - pkg:cargo/error-code@3.3.1
 - pkg:cargo/error-code@3.3.2
+- pkg:cargo/error-code@3.3.3
+- pkg:cargo/error-code@3.4.0
