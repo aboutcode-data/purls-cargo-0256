@@ -21,6 +21,7 @@
 - pkg:cargo/product-os-random@0.0.29
 - pkg:cargo/product-os-random@0.0.3
 - pkg:cargo/product-os-random@0.0.30
+- pkg:cargo/product-os-random@0.0.32
 - pkg:cargo/product-os-random@0.0.4
 - pkg:cargo/product-os-random@0.0.5
 - pkg:cargo/product-os-random@0.0.6
