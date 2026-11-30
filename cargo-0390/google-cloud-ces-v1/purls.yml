@@ -5,3 +5,5 @@
 - pkg:cargo/google-cloud-ces-v1@1.4.0
 - pkg:cargo/google-cloud-ces-v1@1.5.0
 - pkg:cargo/google-cloud-ces-v1@1.6.0
+- pkg:cargo/google-cloud-ces-v1@1.7.0
+- pkg:cargo/google-cloud-ces-v1@1.8.0
