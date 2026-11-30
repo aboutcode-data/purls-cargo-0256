@@ -3,3 +3,6 @@
 - pkg:cargo/lnbot@0.4.0
 - pkg:cargo/lnbot@0.5.0
 - pkg:cargo/lnbot@1.0.0
+- pkg:cargo/lnbot@1.1.0
+- pkg:cargo/lnbot@1.1.1
+- pkg:cargo/lnbot@1.2.0
