@@ -18,3 +18,4 @@
 - pkg:cargo/gosh-dl@0.5.0
 - pkg:cargo/gosh-dl@0.6.2
 - pkg:cargo/gosh-dl@0.6.3
+- pkg:cargo/gosh-dl@0.7.0
