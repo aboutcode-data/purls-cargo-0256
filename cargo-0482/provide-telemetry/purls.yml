@@ -1,5 +1,15 @@
+- pkg:cargo/provide-telemetry@0.10.0
+- pkg:cargo/provide-telemetry@0.11.0
 - pkg:cargo/provide-telemetry@0.3.0
 - pkg:cargo/provide-telemetry@0.4.4
 - pkg:cargo/provide-telemetry@0.4.6
 - pkg:cargo/provide-telemetry@0.4.7
 - pkg:cargo/provide-telemetry@0.4.8
+- pkg:cargo/provide-telemetry@0.5.0
+- pkg:cargo/provide-telemetry@0.5.1
+- pkg:cargo/provide-telemetry@0.6.0
+- pkg:cargo/provide-telemetry@0.7.0
+- pkg:cargo/provide-telemetry@0.7.2
+- pkg:cargo/provide-telemetry@0.8.0
+- pkg:cargo/provide-telemetry@0.8.1
+- pkg:cargo/provide-telemetry@0.9.0
