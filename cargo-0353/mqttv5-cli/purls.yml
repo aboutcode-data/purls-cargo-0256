@@ -44,6 +44,11 @@
 - pkg:cargo/mqttv5-cli@0.29.10
 - pkg:cargo/mqttv5-cli@0.29.11
 - pkg:cargo/mqttv5-cli@0.29.12
+- pkg:cargo/mqttv5-cli@0.29.13
+- pkg:cargo/mqttv5-cli@0.29.14
+- pkg:cargo/mqttv5-cli@0.29.15
+- pkg:cargo/mqttv5-cli@0.29.16
+- pkg:cargo/mqttv5-cli@0.29.17
 - pkg:cargo/mqttv5-cli@0.29.2
 - pkg:cargo/mqttv5-cli@0.29.3
 - pkg:cargo/mqttv5-cli@0.29.4
