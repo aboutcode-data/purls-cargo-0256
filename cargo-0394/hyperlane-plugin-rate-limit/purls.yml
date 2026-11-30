@@ -1,0 +1,9 @@
+- pkg:cargo/hyperlane-plugin-rate-limit@22.10.0
+- pkg:cargo/hyperlane-plugin-rate-limit@22.11.0
+- pkg:cargo/hyperlane-plugin-rate-limit@22.12.0
+- pkg:cargo/hyperlane-plugin-rate-limit@22.13.0
+- pkg:cargo/hyperlane-plugin-rate-limit@22.14.0
+- pkg:cargo/hyperlane-plugin-rate-limit@22.14.1
+- pkg:cargo/hyperlane-plugin-rate-limit@23.0.0
+- pkg:cargo/hyperlane-plugin-rate-limit@23.1.0
+- pkg:cargo/hyperlane-plugin-rate-limit@23.2.0
