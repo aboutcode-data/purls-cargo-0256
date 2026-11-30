@@ -1,1 +1,3 @@
 - pkg:cargo/proj4rs-geodesic@0.1.0
+- pkg:cargo/proj4rs-geodesic@0.1.1
+- pkg:cargo/proj4rs-geodesic@0.2.0
