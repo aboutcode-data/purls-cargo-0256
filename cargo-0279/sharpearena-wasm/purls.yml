@@ -22,6 +22,7 @@
 - pkg:cargo/sharpearena-wasm@0.29.0
 - pkg:cargo/sharpearena-wasm@0.30.0
 - pkg:cargo/sharpearena-wasm@0.31.0
+- pkg:cargo/sharpearena-wasm@0.32.0
 - pkg:cargo/sharpearena-wasm@0.7.0
 - pkg:cargo/sharpearena-wasm@0.8.0
 - pkg:cargo/sharpearena-wasm@0.9.0
