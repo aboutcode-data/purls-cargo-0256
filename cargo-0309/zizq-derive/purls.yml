@@ -1,3 +1,4 @@
 - pkg:cargo/zizq-derive@0.0.0
 - pkg:cargo/zizq-derive@0.6.0
 - pkg:cargo/zizq-derive@0.7.0
+- pkg:cargo/zizq-derive@0.8.0
