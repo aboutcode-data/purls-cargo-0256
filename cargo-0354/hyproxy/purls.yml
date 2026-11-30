@@ -2,3 +2,5 @@
 - pkg:cargo/hyproxy@0.11.1
 - pkg:cargo/hyproxy@0.11.2
 - pkg:cargo/hyproxy@0.12.0
+- pkg:cargo/hyproxy@0.13.0
+- pkg:cargo/hyproxy@0.13.1
