@@ -1,3 +1,7 @@
 - pkg:cargo/priest@2.0.0
 - pkg:cargo/priest@2.2.0
 - pkg:cargo/priest@2.3.0
+- pkg:cargo/priest@2.4.0
+- pkg:cargo/priest@2.6.1
+- pkg:cargo/priest@2.8.1
+- pkg:cargo/priest@2.9.0
