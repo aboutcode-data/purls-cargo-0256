@@ -5,3 +5,5 @@
 - pkg:cargo/hypervisor@0.0.5
 - pkg:cargo/hypervisor@0.0.6
 - pkg:cargo/hypervisor@0.0.8
+- pkg:cargo/hypervisor@0.1.0
+- pkg:cargo/hypervisor@0.1.1

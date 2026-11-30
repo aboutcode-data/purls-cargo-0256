@@ -1,3 +1,5 @@
 - pkg:cargo/hyperlight-wasm-macro@0.0.0
 - pkg:cargo/hyperlight-wasm-macro@0.14.0
 - pkg:cargo/hyperlight-wasm-macro@0.15.0
+- pkg:cargo/hyperlight-wasm-macro@0.16.0
+- pkg:cargo/hyperlight-wasm-macro@0.17.0
