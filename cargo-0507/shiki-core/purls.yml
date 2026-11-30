@@ -1,4 +1,11 @@
 - pkg:cargo/shiki-core@0.10.0
+- pkg:cargo/shiki-core@0.10.1
+- pkg:cargo/shiki-core@0.10.2
+- pkg:cargo/shiki-core@0.10.3
+- pkg:cargo/shiki-core@0.10.4
+- pkg:cargo/shiki-core@0.10.5
+- pkg:cargo/shiki-core@0.10.6
+- pkg:cargo/shiki-core@0.11.0
 - pkg:cargo/shiki-core@0.4.1
 - pkg:cargo/shiki-core@0.4.2
 - pkg:cargo/shiki-core@0.5.0
