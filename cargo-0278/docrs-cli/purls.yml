@@ -17,3 +17,4 @@
 - pkg:cargo/docrs-cli@0.3.9
 - pkg:cargo/docrs-cli@1.0.0
 - pkg:cargo/docrs-cli@1.0.1
+- pkg:cargo/docrs-cli@1.0.2
