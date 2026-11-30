@@ -7,6 +7,7 @@
 - pkg:cargo/prost-reflect-build@0.15.1
 - pkg:cargo/prost-reflect-build@0.15.2
 - pkg:cargo/prost-reflect-build@0.16.0
+- pkg:cargo/prost-reflect-build@0.16.1
 - pkg:cargo/prost-reflect-build@0.6.0
 - pkg:cargo/prost-reflect-build@0.7.0
 - pkg:cargo/prost-reflect-build@0.8.0
