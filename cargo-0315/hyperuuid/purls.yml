@@ -11,3 +11,7 @@
 - pkg:cargo/hyperuuid@0.6.0
 - pkg:cargo/hyperuuid@0.6.1
 - pkg:cargo/hyperuuid@0.7.0
+- pkg:cargo/hyperuuid@0.8.0
+- pkg:cargo/hyperuuid@0.9.0
+- pkg:cargo/hyperuuid@1.0.0
+- pkg:cargo/hyperuuid@1.1.0
