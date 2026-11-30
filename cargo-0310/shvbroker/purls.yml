@@ -114,3 +114,5 @@
 - pkg:cargo/shvbroker@3.34.8
 - pkg:cargo/shvbroker@3.34.9
 - pkg:cargo/shvbroker@3.35.0
+- pkg:cargo/shvbroker@3.35.1
+- pkg:cargo/shvbroker@3.39.0
