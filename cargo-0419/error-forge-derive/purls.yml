@@ -4,3 +4,7 @@
 - pkg:cargo/error-forge-derive@0.9.7
 - pkg:cargo/error-forge-derive@0.9.8
 - pkg:cargo/error-forge-derive@1.0.0
+- pkg:cargo/error-forge-derive@1.0.1
+- pkg:cargo/error-forge-derive@1.0.2
+- pkg:cargo/error-forge-derive@1.1.0
+- pkg:cargo/error-forge-derive@1.2.0
