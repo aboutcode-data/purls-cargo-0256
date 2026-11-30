@@ -1,1 +1,4 @@
 - pkg:cargo/fsspec_kafka@0.1.0
+- pkg:cargo/fsspec_kafka@0.3.0
+- pkg:cargo/fsspec_kafka@0.3.1
+- pkg:cargo/fsspec_kafka@0.3.2
