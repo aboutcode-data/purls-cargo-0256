@@ -1,1 +1,2 @@
 - pkg:cargo/zixcel-local-inference@0.10.1
+- pkg:cargo/zixcel-local-inference@0.11.0
