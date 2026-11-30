@@ -1,2 +1,15 @@
 - pkg:cargo/pr4xis-runtime@0.22.0
 - pkg:cargo/pr4xis-runtime@0.23.0
+- pkg:cargo/pr4xis-runtime@0.23.1
+- pkg:cargo/pr4xis-runtime@0.24.0
+- pkg:cargo/pr4xis-runtime@0.25.0
+- pkg:cargo/pr4xis-runtime@0.25.1
+- pkg:cargo/pr4xis-runtime@0.25.2
+- pkg:cargo/pr4xis-runtime@0.25.3
+- pkg:cargo/pr4xis-runtime@0.25.4
+- pkg:cargo/pr4xis-runtime@0.25.5
+- pkg:cargo/pr4xis-runtime@0.26.0
+- pkg:cargo/pr4xis-runtime@0.27.0
+- pkg:cargo/pr4xis-runtime@0.28.0
+- pkg:cargo/pr4xis-runtime@0.29.0
+- pkg:cargo/pr4xis-runtime@0.29.1
