@@ -6,3 +6,4 @@
 - pkg:cargo/fsend-cli@0.1.5
 - pkg:cargo/fsend-cli@0.1.7
 - pkg:cargo/fsend-cli@0.1.8
+- pkg:cargo/fsend-cli@0.4.0
