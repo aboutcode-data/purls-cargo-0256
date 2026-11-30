@@ -50,3 +50,5 @@
 - pkg:cargo/fsqlite-pager@0.4.6
 - pkg:cargo/fsqlite-pager@0.4.7
 - pkg:cargo/fsqlite-pager@0.4.9
+- pkg:cargo/fsqlite-pager@0.5.0
+- pkg:cargo/fsqlite-pager@0.5.1
