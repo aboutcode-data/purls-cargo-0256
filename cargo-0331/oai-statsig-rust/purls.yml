@@ -323,3 +323,4 @@
 - pkg:cargo/oai-statsig-rust@0.42.0
 - pkg:cargo/oai-statsig-rust@0.43.0
 - pkg:cargo/oai-statsig-rust@0.44.0
+- pkg:cargo/oai-statsig-rust@0.45.0
