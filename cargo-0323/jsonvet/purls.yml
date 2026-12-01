@@ -9,3 +9,5 @@
 - pkg:cargo/jsonvet@3.5.0
 - pkg:cargo/jsonvet@3.5.1
 - pkg:cargo/jsonvet@4.0.0
+- pkg:cargo/jsonvet@4.1.0
+- pkg:cargo/jsonvet@4.1.1
