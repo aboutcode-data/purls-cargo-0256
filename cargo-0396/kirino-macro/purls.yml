@@ -1,3 +1,4 @@
+- pkg:cargo/kirino-macro@0.10.0
 - pkg:cargo/kirino-macro@0.6.0
 - pkg:cargo/kirino-macro@0.6.2
 - pkg:cargo/kirino-macro@0.6.3
