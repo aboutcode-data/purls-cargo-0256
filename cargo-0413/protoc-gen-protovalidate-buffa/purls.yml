@@ -13,6 +13,7 @@
 - pkg:cargo/protoc-gen-protovalidate-buffa@0.10.9
 - pkg:cargo/protoc-gen-protovalidate-buffa@0.11.0
 - pkg:cargo/protoc-gen-protovalidate-buffa@0.12.0
+- pkg:cargo/protoc-gen-protovalidate-buffa@0.12.1
 - pkg:cargo/protoc-gen-protovalidate-buffa@0.2.0
 - pkg:cargo/protoc-gen-protovalidate-buffa@0.2.1
 - pkg:cargo/protoc-gen-protovalidate-buffa@0.3.0
