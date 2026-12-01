@@ -13,6 +13,7 @@
 - pkg:cargo/ridl-descriptor@0.21.0
 - pkg:cargo/ridl-descriptor@0.22.0
 - pkg:cargo/ridl-descriptor@0.23.0
+- pkg:cargo/ridl-descriptor@0.24.0
 - pkg:cargo/ridl-descriptor@0.6.0
 - pkg:cargo/ridl-descriptor@0.7.0
 - pkg:cargo/ridl-descriptor@0.8.0
