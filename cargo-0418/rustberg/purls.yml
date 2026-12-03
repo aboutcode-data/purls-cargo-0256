@@ -3,3 +3,9 @@
 - pkg:cargo/rustberg@0.0.3
 - pkg:cargo/rustberg@0.0.4
 - pkg:cargo/rustberg@0.0.5
+- pkg:cargo/rustberg@0.1.0
+- pkg:cargo/rustberg@0.1.1
+- pkg:cargo/rustberg@0.2.0
+- pkg:cargo/rustberg@0.3.0
+- pkg:cargo/rustberg@0.4.1
+- pkg:cargo/rustberg@0.5.0

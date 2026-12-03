@@ -9,3 +9,13 @@
 - pkg:cargo/rustdoc-prettier@0.6.1
 - pkg:cargo/rustdoc-prettier@0.7.0
 - pkg:cargo/rustdoc-prettier@0.7.1
+- pkg:cargo/rustdoc-prettier@0.7.2
+- pkg:cargo/rustdoc-prettier@0.7.3
+- pkg:cargo/rustdoc-prettier@0.7.4
+- pkg:cargo/rustdoc-prettier@0.7.5
+- pkg:cargo/rustdoc-prettier@1.0.0
+- pkg:cargo/rustdoc-prettier@2.0.0
+- pkg:cargo/rustdoc-prettier@2.1.0
+- pkg:cargo/rustdoc-prettier@3.0.0
+- pkg:cargo/rustdoc-prettier@3.0.1
+- pkg:cargo/rustdoc-prettier@3.1.0
