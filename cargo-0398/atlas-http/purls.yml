@@ -5,3 +5,4 @@
 - pkg:cargo/atlas-http@0.2.3
 - pkg:cargo/atlas-http@0.2.4
 - pkg:cargo/atlas-http@0.2.5
+- pkg:cargo/atlas-http@0.2.7
