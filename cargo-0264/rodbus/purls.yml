@@ -7,4 +7,12 @@
 - pkg:cargo/rodbus@1.3.0
 - pkg:cargo/rodbus@1.4.0
 - pkg:cargo/rodbus@1.4.0-M1
+- pkg:cargo/rodbus@1.5.0
 - pkg:cargo/rodbus@1.5.0-RC1
+- pkg:cargo/rodbus@1.5.0-RC2
+- pkg:cargo/rodbus@1.6.0
+- pkg:cargo/rodbus@1.6.0-M1
+- pkg:cargo/rodbus@1.6.0-M2
+- pkg:cargo/rodbus@1.6.0-M3
+- pkg:cargo/rodbus@1.6.0-RC1
+- pkg:cargo/rodbus@1.6.0-RC2
