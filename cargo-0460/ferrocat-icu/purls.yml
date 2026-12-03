@@ -34,3 +34,4 @@
 - pkg:cargo/ferrocat-icu@3.5.0
 - pkg:cargo/ferrocat-icu@3.5.1
 - pkg:cargo/ferrocat-icu@3.6.0
+- pkg:cargo/ferrocat-icu@4.0.0
