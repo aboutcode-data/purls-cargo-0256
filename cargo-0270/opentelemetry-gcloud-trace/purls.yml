@@ -16,7 +16,14 @@
 - pkg:cargo/opentelemetry-gcloud-trace@0.23.0
 - pkg:cargo/opentelemetry-gcloud-trace@0.24.0
 - pkg:cargo/opentelemetry-gcloud-trace@0.25.0
+- pkg:cargo/opentelemetry-gcloud-trace@0.26.0
+- pkg:cargo/opentelemetry-gcloud-trace@0.27.0
+- pkg:cargo/opentelemetry-gcloud-trace@0.28.0
+- pkg:cargo/opentelemetry-gcloud-trace@0.29.0
+- pkg:cargo/opentelemetry-gcloud-trace@0.29.1
 - pkg:cargo/opentelemetry-gcloud-trace@0.3.0
+- pkg:cargo/opentelemetry-gcloud-trace@0.30.0
+- pkg:cargo/opentelemetry-gcloud-trace@0.31.0
 - pkg:cargo/opentelemetry-gcloud-trace@0.4.0
 - pkg:cargo/opentelemetry-gcloud-trace@0.4.1
 - pkg:cargo/opentelemetry-gcloud-trace@0.4.2
