@@ -2,6 +2,10 @@
 - pkg:cargo/ccstats@0.1.18
 - pkg:cargo/ccstats@0.1.19
 - pkg:cargo/ccstats@0.1.20
+- pkg:cargo/ccstats@0.10.0
+- pkg:cargo/ccstats@0.11.0
+- pkg:cargo/ccstats@0.11.1
+- pkg:cargo/ccstats@0.12.0
 - pkg:cargo/ccstats@0.2.10
 - pkg:cargo/ccstats@0.2.11
 - pkg:cargo/ccstats@0.2.12
@@ -12,3 +16,15 @@
 - pkg:cargo/ccstats@0.2.61
 - pkg:cargo/ccstats@0.2.62
 - pkg:cargo/ccstats@0.2.63
+- pkg:cargo/ccstats@0.2.64
+- pkg:cargo/ccstats@0.2.65
+- pkg:cargo/ccstats@0.3.0
+- pkg:cargo/ccstats@0.4.0
+- pkg:cargo/ccstats@0.5.2
+- pkg:cargo/ccstats@0.6.0
+- pkg:cargo/ccstats@0.7.0
+- pkg:cargo/ccstats@0.7.1
+- pkg:cargo/ccstats@0.8.0
+- pkg:cargo/ccstats@0.8.1
+- pkg:cargo/ccstats@0.9.0
+- pkg:cargo/ccstats@0.9.1
