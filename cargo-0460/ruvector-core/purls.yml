@@ -18,3 +18,10 @@
 - pkg:cargo/ruvector-core@2.0.6
 - pkg:cargo/ruvector-core@2.1.0
 - pkg:cargo/ruvector-core@2.2.0
+- pkg:cargo/ruvector-core@2.2.3
+- pkg:cargo/ruvector-core@2.3.0
+- pkg:cargo/ruvector-core@2.3.1
+- pkg:cargo/ruvector-core@2.4.0
+- pkg:cargo/ruvector-core@2.5.0
+- pkg:cargo/ruvector-core@2.5.1
+- pkg:cargo/ruvector-core@2.5.2

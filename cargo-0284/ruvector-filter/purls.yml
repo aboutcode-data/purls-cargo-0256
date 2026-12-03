@@ -7,3 +7,5 @@
 - pkg:cargo/ruvector-filter@2.0.3
 - pkg:cargo/ruvector-filter@2.0.4
 - pkg:cargo/ruvector-filter@2.0.6
+- pkg:cargo/ruvector-filter@2.2.3
+- pkg:cargo/ruvector-filter@2.3.0
