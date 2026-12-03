@@ -14,7 +14,11 @@
 - pkg:cargo/svipall-models@1.4.0
 - pkg:cargo/svipall-models@2.0.0
 - pkg:cargo/svipall-models@2.1.0
+- pkg:cargo/svipall-models@2.11.0
 - pkg:cargo/svipall-models@2.2.0
 - pkg:cargo/svipall-models@2.4.0
 - pkg:cargo/svipall-models@2.5.0
 - pkg:cargo/svipall-models@2.6.0
+- pkg:cargo/svipall-models@2.7.0
+- pkg:cargo/svipall-models@2.8.0
+- pkg:cargo/svipall-models@2.9.0
