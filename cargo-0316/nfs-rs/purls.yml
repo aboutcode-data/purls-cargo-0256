@@ -4,6 +4,7 @@
 - pkg:cargo/nfs-rs@0.11.2
 - pkg:cargo/nfs-rs@0.11.3
 - pkg:cargo/nfs-rs@0.12.0
+- pkg:cargo/nfs-rs@0.13.2
 - pkg:cargo/nfs-rs@0.3.0
 - pkg:cargo/nfs-rs@0.3.1
 - pkg:cargo/nfs-rs@0.4.0
