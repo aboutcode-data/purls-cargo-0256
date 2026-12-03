@@ -22,3 +22,9 @@
 - pkg:cargo/rutabaga_gfx@0.1.76-chromeos
 - pkg:cargo/rutabaga_gfx@0.1.76-libkrun.0
 - pkg:cargo/rutabaga_gfx@0.1.76-libkrun.1
+- pkg:cargo/rutabaga_gfx@0.1.80
+- pkg:cargo/rutabaga_gfx@0.1.80-alpha.0
+- pkg:cargo/rutabaga_gfx@0.1.80-chromeos
+- pkg:cargo/rutabaga_gfx@0.1.85
+- pkg:cargo/rutabaga_gfx@0.1.90
+- pkg:cargo/rutabaga_gfx@0.1.90-chromeos
