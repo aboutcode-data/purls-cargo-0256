@@ -15,3 +15,5 @@
 - pkg:cargo/cmake-package@0.1.8
 - pkg:cargo/cmake-package@0.1.9
 - pkg:cargo/cmake-package@0.2.0
+- pkg:cargo/cmake-package@0.3.0
+- pkg:cargo/cmake-package@0.3.1
