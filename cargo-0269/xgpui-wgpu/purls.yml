@@ -1,0 +1,13 @@
+- pkg:cargo/xgpui-wgpu@1.0.0
+- pkg:cargo/xgpui-wgpu@1.0.1
+- pkg:cargo/xgpui-wgpu@1.0.2
+- pkg:cargo/xgpui-wgpu@2.0.0
+- pkg:cargo/xgpui-wgpu@2.0.1
+- pkg:cargo/xgpui-wgpu@2.1.0
+- pkg:cargo/xgpui-wgpu@2.2.0
+- pkg:cargo/xgpui-wgpu@2.3.0
+- pkg:cargo/xgpui-wgpu@3.0.0
+- pkg:cargo/xgpui-wgpu@3.0.1
+- pkg:cargo/xgpui-wgpu@4.0.0
+- pkg:cargo/xgpui-wgpu@4.0.1
+- pkg:cargo/xgpui-wgpu@5.0.0
