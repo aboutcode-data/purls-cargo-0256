@@ -1,0 +1,2 @@
+- pkg:cargo/apache-spark-connect-core@4.2.0
+- pkg:cargo/apache-spark-connect-core@4.3.0
