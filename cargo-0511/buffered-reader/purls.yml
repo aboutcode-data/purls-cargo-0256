@@ -30,3 +30,4 @@
 - pkg:cargo/buffered-reader@1.3.1
 - pkg:cargo/buffered-reader@1.3.2
 - pkg:cargo/buffered-reader@1.4.0
+- pkg:cargo/buffered-reader@1.4.1
