@@ -6,3 +6,4 @@
 - pkg:cargo/osrm-binding@0.1.5
 - pkg:cargo/osrm-binding@0.1.6
 - pkg:cargo/osrm-binding@0.1.7
+- pkg:cargo/osrm-binding@1.0.0
