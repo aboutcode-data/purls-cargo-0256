@@ -20,3 +20,6 @@
 - pkg:cargo/feldera-mtls@0.389.0
 - pkg:cargo/feldera-mtls@0.390.0
 - pkg:cargo/feldera-mtls@0.391.0
+- pkg:cargo/feldera-mtls@0.392.0
+- pkg:cargo/feldera-mtls@0.393.0
+- pkg:cargo/feldera-mtls@0.394.0
