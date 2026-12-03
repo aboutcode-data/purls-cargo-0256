@@ -3,3 +3,4 @@
 - pkg:cargo/rustls-channel-resolver@0.3.0
 - pkg:cargo/rustls-channel-resolver@0.3.1
 - pkg:cargo/rustls-channel-resolver@0.3.2
+- pkg:cargo/rustls-channel-resolver@0.4.0
