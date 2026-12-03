@@ -9,3 +9,5 @@
 - pkg:cargo/ccode_runner@0.3.5
 - pkg:cargo/ccode_runner@0.3.6
 - pkg:cargo/ccode_runner@0.3.7
+- pkg:cargo/ccode_runner@0.3.8
+- pkg:cargo/ccode_runner@0.3.9
