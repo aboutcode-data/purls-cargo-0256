@@ -16,3 +16,4 @@
 - pkg:cargo/runner-smoke@0.4.30
 - pkg:cargo/runner-smoke@0.4.31
 - pkg:cargo/runner-smoke@0.4.33
+- pkg:cargo/runner-smoke@1.1.0
