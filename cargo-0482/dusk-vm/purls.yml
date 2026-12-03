@@ -8,3 +8,4 @@
 - pkg:cargo/dusk-vm@1.4.2
 - pkg:cargo/dusk-vm@1.4.3
 - pkg:cargo/dusk-vm@1.6.0
+- pkg:cargo/dusk-vm@1.7.0
