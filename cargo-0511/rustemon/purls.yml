@@ -23,3 +23,7 @@
 - pkg:cargo/rustemon@4.3.0
 - pkg:cargo/rustemon@4.4.0
 - pkg:cargo/rustemon@4.5.0
+- pkg:cargo/rustemon@4.6.0
+- pkg:cargo/rustemon@4.7.0
+- pkg:cargo/rustemon@4.8.0
+- pkg:cargo/rustemon@4.9.0
