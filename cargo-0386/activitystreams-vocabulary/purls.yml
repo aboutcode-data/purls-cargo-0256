@@ -9,3 +9,5 @@
 - pkg:cargo/activitystreams-vocabulary@0.5.1
 - pkg:cargo/activitystreams-vocabulary@0.5.2
 - pkg:cargo/activitystreams-vocabulary@0.6.0
+- pkg:cargo/activitystreams-vocabulary@0.7.0
+- pkg:cargo/activitystreams-vocabulary@0.8.0
