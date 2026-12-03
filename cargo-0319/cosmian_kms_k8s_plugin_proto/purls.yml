@@ -1,1 +1,2 @@
 - pkg:cargo/cosmian_kms_k8s_plugin_proto@5.29.0
+- pkg:cargo/cosmian_kms_k8s_plugin_proto@5.30.0
