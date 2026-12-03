@@ -5,6 +5,7 @@
 - pkg:cargo/duckdb-loadable-macros@0.1.12
 - pkg:cargo/duckdb-loadable-macros@0.1.13
 - pkg:cargo/duckdb-loadable-macros@0.1.14
+- pkg:cargo/duckdb-loadable-macros@0.1.15
 - pkg:cargo/duckdb-loadable-macros@0.1.2
 - pkg:cargo/duckdb-loadable-macros@0.1.3
 - pkg:cargo/duckdb-loadable-macros@0.1.4
@@ -16,3 +17,13 @@
 - pkg:cargo/duckdb-loadable-macros@1.10500.0
 - pkg:cargo/duckdb-loadable-macros@1.10501.0
 - pkg:cargo/duckdb-loadable-macros@1.10502.0
+- pkg:cargo/duckdb-loadable-macros@1.10503.0
+- pkg:cargo/duckdb-loadable-macros@1.10503.1
+- pkg:cargo/duckdb-loadable-macros@1.10504.0
+- pkg:cargo/duckdb-loadable-macros@1.10505.0
+- pkg:cargo/duckdb-loadable-macros@1.10506.0
+- pkg:cargo/duckdb-loadable-macros@1.10506.1
+- pkg:cargo/duckdb-loadable-macros@1.20000.0
+- pkg:cargo/duckdb-loadable-macros@1.20000.1
+- pkg:cargo/duckdb-loadable-macros@1.20000.2
+- pkg:cargo/duckdb-loadable-macros@1.20001.0

@@ -16,3 +16,5 @@
 - pkg:cargo/dump_syms@2.3.5
 - pkg:cargo/dump_syms@2.3.6
 - pkg:cargo/dump_syms@2.3.7
+- pkg:cargo/dump_syms@2.3.8
+- pkg:cargo/dump_syms@2.3.9

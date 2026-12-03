@@ -1,0 +1,4 @@
+- pkg:cargo/duckdb-neo@0.20000.0
+- pkg:cargo/duckdb-neo@0.20000.1
+- pkg:cargo/duckdb-neo@0.20000.2
+- pkg:cargo/duckdb-neo@0.20001.0
