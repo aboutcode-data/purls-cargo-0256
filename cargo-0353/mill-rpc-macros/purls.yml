@@ -1,1 +1,2 @@
 - pkg:cargo/mill-rpc-macros@3.0.0
+- pkg:cargo/mill-rpc-macros@4.0.0
