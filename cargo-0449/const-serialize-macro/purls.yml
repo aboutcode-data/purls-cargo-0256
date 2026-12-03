@@ -18,3 +18,4 @@
 - pkg:cargo/const-serialize-macro@0.8.0-alpha.1
 - pkg:cargo/const-serialize-macro@0.8.0-alpha.2
 - pkg:cargo/const-serialize-macro@0.8.0-alpha.3
+- pkg:cargo/const-serialize-macro@0.8.0-alpha.4
