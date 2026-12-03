@@ -1,0 +1,4 @@
+- pkg:cargo/athena-authorization@4.1.3
+- pkg:cargo/athena-authorization@5.0.0
+- pkg:cargo/athena-authorization@5.1.0
+- pkg:cargo/athena-authorization@5.1.1
