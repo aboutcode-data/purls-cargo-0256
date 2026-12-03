@@ -6,3 +6,6 @@
 - pkg:cargo/confluent-kafka@1.0.0
 - pkg:cargo/confluent-kafka@1.0.0-rc.1
 - pkg:cargo/confluent-kafka@1.0.0-rc.2
+- pkg:cargo/confluent-kafka@1.1.0
+- pkg:cargo/confluent-kafka@1.1.0-rc.1
+- pkg:cargo/confluent-kafka@1.1.0-rc.2
