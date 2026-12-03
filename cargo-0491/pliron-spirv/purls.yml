@@ -1,0 +1,7 @@
+- pkg:cargo/pliron-spirv@0.13.3%2Bsdk-1.4.357.0
+- pkg:cargo/pliron-spirv@0.14.0%2Bsdk-1.4.357.0
+- pkg:cargo/pliron-spirv@0.14.1%2Bsdk-1.4.357.0
+- pkg:cargo/pliron-spirv@0.15.0%2Bsdk-1.4.357.0
+- pkg:cargo/pliron-spirv@0.16.0%2Bsdk-1.4.357.0
+- pkg:cargo/pliron-spirv@0.16.1%2Bsdk-1.4.357.0
+- pkg:cargo/pliron-spirv@0.17.0%2Bsdk-1.4.363.0
