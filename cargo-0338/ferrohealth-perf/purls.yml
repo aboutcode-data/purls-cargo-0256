@@ -8,7 +8,17 @@
 - pkg:cargo/ferrohealth-perf@0.14.0
 - pkg:cargo/ferrohealth-perf@0.15.0
 - pkg:cargo/ferrohealth-perf@0.16.0
+- pkg:cargo/ferrohealth-perf@0.17.0
+- pkg:cargo/ferrohealth-perf@0.18.0
+- pkg:cargo/ferrohealth-perf@0.19.0
 - pkg:cargo/ferrohealth-perf@0.2.0
+- pkg:cargo/ferrohealth-perf@0.20.0
+- pkg:cargo/ferrohealth-perf@0.21.0
+- pkg:cargo/ferrohealth-perf@0.22.0
+- pkg:cargo/ferrohealth-perf@0.23.0
+- pkg:cargo/ferrohealth-perf@0.24.1
+- pkg:cargo/ferrohealth-perf@0.25.0
+- pkg:cargo/ferrohealth-perf@0.26.0
 - pkg:cargo/ferrohealth-perf@0.3.0
 - pkg:cargo/ferrohealth-perf@0.4.0
 - pkg:cargo/ferrohealth-perf@0.4.1
