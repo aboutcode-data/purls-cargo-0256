@@ -1,5 +1,7 @@
 - pkg:cargo/dunge-shade@0.3.10
 - pkg:cargo/dunge-shade@0.3.11
+- pkg:cargo/dunge-shade@0.3.12
+- pkg:cargo/dunge-shade@0.3.13
 - pkg:cargo/dunge-shade@0.3.6
 - pkg:cargo/dunge-shade@0.3.7
 - pkg:cargo/dunge-shade@0.3.8
