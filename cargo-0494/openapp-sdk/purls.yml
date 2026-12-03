@@ -7,3 +7,5 @@
 - pkg:cargo/openapp-sdk@0.1.58
 - pkg:cargo/openapp-sdk@0.1.60
 - pkg:cargo/openapp-sdk@0.1.61
+- pkg:cargo/openapp-sdk@1.0.1
+- pkg:cargo/openapp-sdk@2.0.0
