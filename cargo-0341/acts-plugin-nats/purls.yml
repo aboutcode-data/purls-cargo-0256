@@ -1,0 +1,4 @@
+- pkg:cargo/acts-plugin-nats@0.23.1
+- pkg:cargo/acts-plugin-nats@0.24.0
+- pkg:cargo/acts-plugin-nats@0.25.0
+- pkg:cargo/acts-plugin-nats@0.26.0
