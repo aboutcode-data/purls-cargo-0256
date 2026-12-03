@@ -20,6 +20,7 @@
 - pkg:cargo/roqoqo-qasm@0.15.1
 - pkg:cargo/roqoqo-qasm@0.15.2
 - pkg:cargo/roqoqo-qasm@0.15.3
+- pkg:cargo/roqoqo-qasm@0.16.0
 - pkg:cargo/roqoqo-qasm@0.2.0
 - pkg:cargo/roqoqo-qasm@0.2.1
 - pkg:cargo/roqoqo-qasm@0.4.2
