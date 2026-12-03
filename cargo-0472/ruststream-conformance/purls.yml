@@ -1,0 +1,2 @@
+- pkg:cargo/ruststream-conformance@0.7.7
+- pkg:cargo/ruststream-conformance@0.8.0-rc.1
