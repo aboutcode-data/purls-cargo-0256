@@ -26,3 +26,4 @@
 - pkg:cargo/cooldown@0.0.6
 - pkg:cargo/cooldown@0.0.8
 - pkg:cargo/cooldown@0.0.9
+- pkg:cargo/cooldown@0.1.0
