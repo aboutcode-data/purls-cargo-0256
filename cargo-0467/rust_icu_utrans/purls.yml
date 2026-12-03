@@ -22,3 +22,5 @@
 - pkg:cargo/rust_icu_utrans@5.4.0
 - pkg:cargo/rust_icu_utrans@5.5.0
 - pkg:cargo/rust_icu_utrans@5.6.0
+- pkg:cargo/rust_icu_utrans@5.7.0
+- pkg:cargo/rust_icu_utrans@5.8.0
