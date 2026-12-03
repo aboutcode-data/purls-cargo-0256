@@ -2,3 +2,5 @@
 - pkg:cargo/rusty@0.1.0
 - pkg:cargo/rusty@0.2.0
 - pkg:cargo/rusty@0.3.0
+- pkg:cargo/rusty@0.5.0
+- pkg:cargo/rusty@0.6.0
