@@ -15,3 +15,9 @@
 - pkg:cargo/rune-cfg@0.4.4
 - pkg:cargo/rune-cfg@0.4.5
 - pkg:cargo/rune-cfg@0.4.6
+- pkg:cargo/rune-cfg@0.5.0
+- pkg:cargo/rune-cfg@0.6.0
+- pkg:cargo/rune-cfg@0.6.1
+- pkg:cargo/rune-cfg@0.7.0
+- pkg:cargo/rune-cfg@0.7.1
+- pkg:cargo/rune-cfg@0.8.0
