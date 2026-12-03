@@ -1,0 +1,3 @@
+- pkg:cargo/rustf-macros@1.0.0
+- pkg:cargo/rustf-macros@1.0.0-rc1
+- pkg:cargo/rustf-macros@1.0.0-rc2

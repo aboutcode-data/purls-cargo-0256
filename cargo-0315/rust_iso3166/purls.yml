@@ -13,3 +13,4 @@
 - pkg:cargo/rust_iso3166@0.1.7
 - pkg:cargo/rust_iso3166@0.1.8
 - pkg:cargo/rust_iso3166@0.1.9
+- pkg:cargo/rust_iso3166@0.2.0
