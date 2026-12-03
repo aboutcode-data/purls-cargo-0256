@@ -16,4 +16,11 @@
 - pkg:cargo/atuin-server-sqlite@18.15.2
 - pkg:cargo/atuin-server-sqlite@18.16.0
 - pkg:cargo/atuin-server-sqlite@18.16.1
+- pkg:cargo/atuin-server-sqlite@18.17.0
+- pkg:cargo/atuin-server-sqlite@18.17.1
+- pkg:cargo/atuin-server-sqlite@18.18.0
+- pkg:cargo/atuin-server-sqlite@18.18.1
+- pkg:cargo/atuin-server-sqlite@18.19.0
+- pkg:cargo/atuin-server-sqlite@18.20.0
+- pkg:cargo/atuin-server-sqlite@18.20.1
 - pkg:cargo/atuin-server-sqlite@18.8.0
