@@ -2,3 +2,6 @@
 - pkg:cargo/mise-dotenv@2026.10.0
 - pkg:cargo/mise-dotenv@2026.10.1
 - pkg:cargo/mise-dotenv@2026.10.2
+- pkg:cargo/mise-dotenv@2026.11.0
+- pkg:cargo/mise-dotenv@2026.11.1
+- pkg:cargo/mise-dotenv@2026.11.2
