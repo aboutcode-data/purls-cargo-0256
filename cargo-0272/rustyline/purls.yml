@@ -17,6 +17,8 @@
 - pkg:cargo/rustyline@17.0.1
 - pkg:cargo/rustyline@17.0.2
 - pkg:cargo/rustyline@18.0.0
+- pkg:cargo/rustyline@18.0.1
+- pkg:cargo/rustyline@19.0.0
 - pkg:cargo/rustyline@2.0.0
 - pkg:cargo/rustyline@2.0.1
 - pkg:cargo/rustyline@2.1.0
