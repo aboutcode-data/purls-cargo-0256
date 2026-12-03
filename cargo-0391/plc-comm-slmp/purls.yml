@@ -3,3 +3,5 @@
 - pkg:cargo/plc-comm-slmp@4.0.0
 - pkg:cargo/plc-comm-slmp@4.0.1
 - pkg:cargo/plc-comm-slmp@5.0.0
+- pkg:cargo/plc-comm-slmp@5.1.2
+- pkg:cargo/plc-comm-slmp@5.2.0
