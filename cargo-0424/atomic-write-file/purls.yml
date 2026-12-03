@@ -8,3 +8,4 @@
 - pkg:cargo/atomic-write-file@0.2.2
 - pkg:cargo/atomic-write-file@0.2.3
 - pkg:cargo/atomic-write-file@0.3.0
+- pkg:cargo/atomic-write-file@0.3.1
