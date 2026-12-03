@@ -17,3 +17,4 @@
 - pkg:cargo/geokernel-sys@1.5.38
 - pkg:cargo/geokernel-sys@1.5.39
 - pkg:cargo/geokernel-sys@1.5.40
+- pkg:cargo/geokernel-sys@1.5.41
