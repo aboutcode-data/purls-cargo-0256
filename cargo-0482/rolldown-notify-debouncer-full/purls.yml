@@ -5,9 +5,15 @@
 - pkg:cargo/rolldown-notify-debouncer-full@0.6.4
 - pkg:cargo/rolldown-notify-debouncer-full@0.7.0
 - pkg:cargo/rolldown-notify-debouncer-full@0.7.1
+- pkg:cargo/rolldown-notify-debouncer-full@0.7.10
+- pkg:cargo/rolldown-notify-debouncer-full@0.7.11
 - pkg:cargo/rolldown-notify-debouncer-full@0.7.2
 - pkg:cargo/rolldown-notify-debouncer-full@0.7.3
 - pkg:cargo/rolldown-notify-debouncer-full@0.7.4
 - pkg:cargo/rolldown-notify-debouncer-full@0.7.5
 - pkg:cargo/rolldown-notify-debouncer-full@0.7.6
 - pkg:cargo/rolldown-notify-debouncer-full@0.7.7
+- pkg:cargo/rolldown-notify-debouncer-full@0.7.8
+- pkg:cargo/rolldown-notify-debouncer-full@0.7.9
+- pkg:cargo/rolldown-notify-debouncer-full@0.8.0
+- pkg:cargo/rolldown-notify-debouncer-full@0.8.1
