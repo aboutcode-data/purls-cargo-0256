@@ -7,6 +7,8 @@
 - pkg:cargo/tar-framing@0.0.15
 - pkg:cargo/tar-framing@0.0.16
 - pkg:cargo/tar-framing@0.0.17
+- pkg:cargo/tar-framing@0.0.18
+- pkg:cargo/tar-framing@0.0.19
 - pkg:cargo/tar-framing@0.0.2
 - pkg:cargo/tar-framing@0.0.3
 - pkg:cargo/tar-framing@0.0.4
