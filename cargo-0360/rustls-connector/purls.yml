@@ -48,7 +48,17 @@
 - pkg:cargo/rustls-connector@0.22.2
 - pkg:cargo/rustls-connector@0.23.0
 - pkg:cargo/rustls-connector@0.23.1
+- pkg:cargo/rustls-connector@0.23.10
+- pkg:cargo/rustls-connector@0.23.11
+- pkg:cargo/rustls-connector@0.23.12
 - pkg:cargo/rustls-connector@0.23.2
+- pkg:cargo/rustls-connector@0.23.3
+- pkg:cargo/rustls-connector@0.23.4
+- pkg:cargo/rustls-connector@0.23.5
+- pkg:cargo/rustls-connector@0.23.6
+- pkg:cargo/rustls-connector@0.23.7
+- pkg:cargo/rustls-connector@0.23.8
+- pkg:cargo/rustls-connector@0.23.9
 - pkg:cargo/rustls-connector@0.3.0
 - pkg:cargo/rustls-connector@0.4.0
 - pkg:cargo/rustls-connector@0.5.0

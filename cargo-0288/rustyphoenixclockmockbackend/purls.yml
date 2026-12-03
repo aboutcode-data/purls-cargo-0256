@@ -1,1 +1,6 @@
 - pkg:cargo/rustyphoenixclockmockbackend@1.7.0
+- pkg:cargo/rustyphoenixclockmockbackend@1.7.1
+- pkg:cargo/rustyphoenixclockmockbackend@1.7.2
+- pkg:cargo/rustyphoenixclockmockbackend@1.7.3
+- pkg:cargo/rustyphoenixclockmockbackend@2.0.0
+- pkg:cargo/rustyphoenixclockmockbackend@2.0.1
