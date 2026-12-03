@@ -26,3 +26,4 @@
 - pkg:cargo/ruplacer@0.8.1
 - pkg:cargo/ruplacer@0.8.2
 - pkg:cargo/ruplacer@0.9.1
+- pkg:cargo/ruplacer@1.0.0
