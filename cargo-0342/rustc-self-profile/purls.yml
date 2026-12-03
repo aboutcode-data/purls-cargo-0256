@@ -1,0 +1,2 @@
+- pkg:cargo/rustc-self-profile@0.0.0
+- pkg:cargo/rustc-self-profile@0.1.0
