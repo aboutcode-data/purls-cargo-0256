@@ -12,3 +12,4 @@
 - pkg:cargo/midnight-zk-stdlib@2.3.3
 - pkg:cargo/midnight-zk-stdlib@2.3.4
 - pkg:cargo/midnight-zk-stdlib@2.3.5
+- pkg:cargo/midnight-zk-stdlib@2.4.0
