@@ -1,1 +1,2 @@
 - pkg:cargo/commutative_hasher@0.1.0
+- pkg:cargo/commutative_hasher@0.1.1
