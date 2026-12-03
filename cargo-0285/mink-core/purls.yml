@@ -5,6 +5,8 @@
 - pkg:cargo/mink-core@0.1.14
 - pkg:cargo/mink-core@0.1.15
 - pkg:cargo/mink-core@0.1.9
+- pkg:cargo/mink-core@0.10.0
+- pkg:cargo/mink-core@0.11.0
 - pkg:cargo/mink-core@0.2.0
 - pkg:cargo/mink-core@0.3.0
 - pkg:cargo/mink-core@0.3.1
@@ -20,3 +22,7 @@
 - pkg:cargo/mink-core@0.6.5
 - pkg:cargo/mink-core@0.6.6
 - pkg:cargo/mink-core@0.6.7
+- pkg:cargo/mink-core@0.7.0
+- pkg:cargo/mink-core@0.8.0
+- pkg:cargo/mink-core@0.9.0
+- pkg:cargo/mink-core@0.9.1
