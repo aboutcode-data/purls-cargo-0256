@@ -1,1 +1,2 @@
+- pkg:cargo/optee-teec-build@0.10.0
 - pkg:cargo/optee-teec-build@0.9.0
