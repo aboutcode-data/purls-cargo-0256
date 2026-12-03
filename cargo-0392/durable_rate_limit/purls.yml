@@ -1,0 +1,3 @@
+- pkg:cargo/durable_rate_limit@0.1.0
+- pkg:cargo/durable_rate_limit@1.3.0
+- pkg:cargo/durable_rate_limit@1.3.1
