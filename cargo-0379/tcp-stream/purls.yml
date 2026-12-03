@@ -92,6 +92,11 @@
 - pkg:cargo/tcp-stream@0.34.12
 - pkg:cargo/tcp-stream@0.34.13
 - pkg:cargo/tcp-stream@0.34.14
+- pkg:cargo/tcp-stream@0.34.15
+- pkg:cargo/tcp-stream@0.34.16
+- pkg:cargo/tcp-stream@0.34.17
+- pkg:cargo/tcp-stream@0.34.18
+- pkg:cargo/tcp-stream@0.34.19
 - pkg:cargo/tcp-stream@0.34.2
 - pkg:cargo/tcp-stream@0.34.3
 - pkg:cargo/tcp-stream@0.34.4
