@@ -22,4 +22,9 @@
 - pkg:cargo/ruby-prism-sys@1.7.0
 - pkg:cargo/ruby-prism-sys@1.8.0
 - pkg:cargo/ruby-prism-sys@1.8.1
+- pkg:cargo/ruby-prism-sys@1.8.2
 - pkg:cargo/ruby-prism-sys@1.9.0
+- pkg:cargo/ruby-prism-sys@2.0.0
+- pkg:cargo/ruby-prism-sys@2.0.0-rc.1
+- pkg:cargo/ruby-prism-sys@2.0.0-rc.2
+- pkg:cargo/ruby-prism-sys@2.1.0
