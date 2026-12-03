@@ -11,6 +11,7 @@
 - pkg:cargo/atproto-record@0.14.3
 - pkg:cargo/atproto-record@0.14.4
 - pkg:cargo/atproto-record@0.14.5
+- pkg:cargo/atproto-record@0.15.0
 - pkg:cargo/atproto-record@0.3.0
 - pkg:cargo/atproto-record@0.4.0
 - pkg:cargo/atproto-record@0.4.1
