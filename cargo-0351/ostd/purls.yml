@@ -25,6 +25,8 @@
 - pkg:cargo/ostd@0.17.1
 - pkg:cargo/ostd@0.17.2
 - pkg:cargo/ostd@0.18.0
+- pkg:cargo/ostd@0.18.1
+- pkg:cargo/ostd@0.19.0
 - pkg:cargo/ostd@0.6.2
 - pkg:cargo/ostd@0.7.0
 - pkg:cargo/ostd@0.8.0
