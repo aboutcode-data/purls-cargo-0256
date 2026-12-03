@@ -1,3 +1,8 @@
 - pkg:cargo/rustydemon-lib@0.2.0
 - pkg:cargo/rustydemon-lib@0.3.0
 - pkg:cargo/rustydemon-lib@0.3.1
+- pkg:cargo/rustydemon-lib@0.5.1
+- pkg:cargo/rustydemon-lib@0.5.2
+- pkg:cargo/rustydemon-lib@0.6.0
+- pkg:cargo/rustydemon-lib@0.7.0
+- pkg:cargo/rustydemon-lib@0.8.0
