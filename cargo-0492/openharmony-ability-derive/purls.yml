@@ -13,3 +13,6 @@
 - pkg:cargo/openharmony-ability-derive@0.3.0
 - pkg:cargo/openharmony-ability-derive@1.0.0-beta.0
 - pkg:cargo/openharmony-ability-derive@1.0.0-beta.1
+- pkg:cargo/openharmony-ability-derive@1.0.0-beta.3
+- pkg:cargo/openharmony-ability-derive@1.0.0-beta.4
+- pkg:cargo/openharmony-ability-derive@1.0.0-beta.5

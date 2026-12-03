@@ -25,3 +25,7 @@
 - pkg:cargo/openai-tools@2.0.0
 - pkg:cargo/openai-tools@2.0.1
 - pkg:cargo/openai-tools@3.0.0
+- pkg:cargo/openai-tools@3.1.0
+- pkg:cargo/openai-tools@3.2.0
+- pkg:cargo/openai-tools@3.3.0
+- pkg:cargo/openai-tools@3.4.0
