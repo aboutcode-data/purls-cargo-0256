@@ -2,3 +2,4 @@
 - pkg:cargo/mihomo-driver@0.68.5
 - pkg:cargo/mihomo-driver@0.68.6
 - pkg:cargo/mihomo-driver@0.68.7
+- pkg:cargo/mihomo-driver@1.0.0-rc.1
