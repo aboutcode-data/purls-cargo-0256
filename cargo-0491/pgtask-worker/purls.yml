@@ -4,3 +4,4 @@
 - pkg:cargo/pgtask-worker@0.3.0
 - pkg:cargo/pgtask-worker@0.4.0
 - pkg:cargo/pgtask-worker@0.5.0
+- pkg:cargo/pgtask-worker@0.6.0
