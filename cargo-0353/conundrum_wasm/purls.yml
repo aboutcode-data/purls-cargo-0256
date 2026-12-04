@@ -1,1 +1,2 @@
 - pkg:cargo/conundrum_wasm@0.0.3
+- pkg:cargo/conundrum_wasm@0.1.8
