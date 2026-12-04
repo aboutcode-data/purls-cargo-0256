@@ -21,3 +21,4 @@
 - pkg:cargo/rosy-cli@1.17.0
 - pkg:cargo/rosy-cli@1.17.1
 - pkg:cargo/rosy-cli@1.18.0
+- pkg:cargo/rosy-cli@1.19.0
