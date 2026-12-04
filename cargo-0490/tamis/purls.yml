@@ -17,6 +17,7 @@
 - pkg:cargo/tamis@0.23.1
 - pkg:cargo/tamis@0.24.0
 - pkg:cargo/tamis@0.24.1
+- pkg:cargo/tamis@0.24.12
 - pkg:cargo/tamis@0.24.2
 - pkg:cargo/tamis@0.24.3
 - pkg:cargo/tamis@0.24.5
