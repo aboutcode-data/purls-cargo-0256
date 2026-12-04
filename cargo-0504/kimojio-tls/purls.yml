@@ -17,3 +17,4 @@
 - pkg:cargo/kimojio-tls@0.18.0
 - pkg:cargo/kimojio-tls@0.18.0-beta1
 - pkg:cargo/kimojio-tls@0.19.0
+- pkg:cargo/kimojio-tls@0.19.1
