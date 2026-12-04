@@ -1,3 +1,4 @@
+- pkg:cargo/rustyfarian-esp-idf-ws2812@0.10.0
 - pkg:cargo/rustyfarian-esp-idf-ws2812@0.6.0
 - pkg:cargo/rustyfarian-esp-idf-ws2812@0.7.0
 - pkg:cargo/rustyfarian-esp-idf-ws2812@0.8.0
