@@ -7,6 +7,10 @@
 - pkg:cargo/bigtext@0.15.0
 - pkg:cargo/bigtext@0.16.0
 - pkg:cargo/bigtext@0.16.1
+- pkg:cargo/bigtext@0.16.2
+- pkg:cargo/bigtext@0.16.3
+- pkg:cargo/bigtext@0.17.0
+- pkg:cargo/bigtext@0.18.0
 - pkg:cargo/bigtext@0.3.0
 - pkg:cargo/bigtext@0.4.1
 - pkg:cargo/bigtext@0.7.0
