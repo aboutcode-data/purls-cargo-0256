@@ -14,3 +14,5 @@
 - pkg:cargo/tasm-object-derive@7.0.0
 - pkg:cargo/tasm-object-derive@8.0.0
 - pkg:cargo/tasm-object-derive@9.0.0
+- pkg:cargo/tasm-object-derive@9.1.0
+- pkg:cargo/tasm-object-derive@9.1.1
