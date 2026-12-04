@@ -90,3 +90,4 @@
 - pkg:cargo/tishlang_builtins@4.2.4
 - pkg:cargo/tishlang_builtins@4.2.5
 - pkg:cargo/tishlang_builtins@4.2.7
+- pkg:cargo/tishlang_builtins@4.3.0

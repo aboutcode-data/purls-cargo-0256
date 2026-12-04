@@ -23,3 +23,4 @@
 - pkg:cargo/tishlang_runtime_gba@4.2.4
 - pkg:cargo/tishlang_runtime_gba@4.2.5
 - pkg:cargo/tishlang_runtime_gba@4.2.7
+- pkg:cargo/tishlang_runtime_gba@4.3.0
