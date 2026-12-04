@@ -19,3 +19,6 @@
 - pkg:cargo/foxclient@6.0.8
 - pkg:cargo/foxclient@6.0.9
 - pkg:cargo/foxclient@6.1.0
+- pkg:cargo/foxclient@6.1.1
+- pkg:cargo/foxclient@6.2.0
+- pkg:cargo/foxclient@6.2.2
