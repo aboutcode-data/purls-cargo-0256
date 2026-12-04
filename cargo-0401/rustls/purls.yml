@@ -96,6 +96,7 @@
 - pkg:cargo/rustls@0.23.45
 - pkg:cargo/rustls@0.23.46
 - pkg:cargo/rustls@0.23.47
+- pkg:cargo/rustls@0.23.48
 - pkg:cargo/rustls@0.23.5
 - pkg:cargo/rustls@0.23.6
 - pkg:cargo/rustls@0.23.7
