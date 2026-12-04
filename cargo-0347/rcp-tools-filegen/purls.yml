@@ -20,3 +20,4 @@
 - pkg:cargo/rcp-tools-filegen@0.40.0
 - pkg:cargo/rcp-tools-filegen@0.41.0
 - pkg:cargo/rcp-tools-filegen@0.42.0
+- pkg:cargo/rcp-tools-filegen@0.43.0
