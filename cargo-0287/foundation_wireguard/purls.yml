@@ -1,2 +1,6 @@
 - pkg:cargo/foundation_wireguard@0.0.1
+- pkg:cargo/foundation_wireguard@0.0.10
 - pkg:cargo/foundation_wireguard@0.0.2
+- pkg:cargo/foundation_wireguard@0.0.3
+- pkg:cargo/foundation_wireguard@0.0.8
+- pkg:cargo/foundation_wireguard@0.0.9
