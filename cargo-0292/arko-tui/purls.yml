@@ -27,6 +27,10 @@
 - pkg:cargo/arko-tui@0.22.2
 - pkg:cargo/arko-tui@0.23.0
 - pkg:cargo/arko-tui@0.23.1
+- pkg:cargo/arko-tui@0.24.0
+- pkg:cargo/arko-tui@0.24.1
+- pkg:cargo/arko-tui@0.25.0
+- pkg:cargo/arko-tui@0.25.1
 - pkg:cargo/arko-tui@0.3.0
 - pkg:cargo/arko-tui@0.3.1
 - pkg:cargo/arko-tui@0.4.0
