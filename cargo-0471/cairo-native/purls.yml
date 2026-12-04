@@ -39,9 +39,12 @@
 - pkg:cargo/cairo-native@0.8.0
 - pkg:cargo/cairo-native@0.9.0-rc.0
 - pkg:cargo/cairo-native@0.9.0-rc.1
+- pkg:cargo/cairo-native@0.9.0-rc.10
 - pkg:cargo/cairo-native@0.9.0-rc.2
 - pkg:cargo/cairo-native@0.9.0-rc.3
 - pkg:cargo/cairo-native@0.9.0-rc.4
 - pkg:cargo/cairo-native@0.9.0-rc.5
 - pkg:cargo/cairo-native@0.9.0-rc.6
 - pkg:cargo/cairo-native@0.9.0-rc.7
+- pkg:cargo/cairo-native@0.9.0-rc.8
+- pkg:cargo/cairo-native@0.9.0-rc.9
