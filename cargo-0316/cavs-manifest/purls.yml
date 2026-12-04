@@ -14,3 +14,4 @@
 - pkg:cargo/cavs-manifest@1.5.1
 - pkg:cargo/cavs-manifest@1.6.0
 - pkg:cargo/cavs-manifest@1.7.0
+- pkg:cargo/cavs-manifest@1.8.0
