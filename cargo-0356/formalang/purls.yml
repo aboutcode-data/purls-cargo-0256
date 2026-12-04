@@ -1,4 +1,13 @@
+- pkg:cargo/formalang@0.0.10-beta
+- pkg:cargo/formalang@0.0.11-beta
+- pkg:cargo/formalang@0.0.12-beta
+- pkg:cargo/formalang@0.0.15-beta
+- pkg:cargo/formalang@0.0.16-beta
 - pkg:cargo/formalang@0.0.2-beta
 - pkg:cargo/formalang@0.0.3-beta
 - pkg:cargo/formalang@0.0.4-beta
 - pkg:cargo/formalang@0.0.5-beta
+- pkg:cargo/formalang@0.0.6-beta
+- pkg:cargo/formalang@0.0.7-beta
+- pkg:cargo/formalang@0.0.8-beta
+- pkg:cargo/formalang@0.0.9-beta
