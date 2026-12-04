@@ -34,6 +34,7 @@
 - pkg:cargo/ferrohealth-authz@0.31.1
 - pkg:cargo/ferrohealth-authz@0.32.0
 - pkg:cargo/ferrohealth-authz@0.33.0
+- pkg:cargo/ferrohealth-authz@0.34.0
 - pkg:cargo/ferrohealth-authz@0.4.0
 - pkg:cargo/ferrohealth-authz@0.5.0
 - pkg:cargo/ferrohealth-authz@0.6.0
