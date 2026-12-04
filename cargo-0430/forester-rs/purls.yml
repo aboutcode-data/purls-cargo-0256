@@ -23,3 +23,6 @@
 - pkg:cargo/forester-rs@0.5.1
 - pkg:cargo/forester-rs@0.6.0
 - pkg:cargo/forester-rs@0.7.0
+- pkg:cargo/forester-rs@0.7.1
+- pkg:cargo/forester-rs@0.7.2
+- pkg:cargo/forester-rs@0.7.3

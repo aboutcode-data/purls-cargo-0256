@@ -58,3 +58,7 @@
 - pkg:cargo/forest-filecoin@0.35.0
 - pkg:cargo/forest-filecoin@0.36.0
 - pkg:cargo/forest-filecoin@0.36.1
+- pkg:cargo/forest-filecoin@0.37.0
+- pkg:cargo/forest-filecoin@0.38.0
+- pkg:cargo/forest-filecoin@0.39.0
+- pkg:cargo/forest-filecoin@0.40.0
