@@ -101,3 +101,5 @@
 - pkg:cargo/o2-tools@0.6.1-rc2
 - pkg:cargo/o2-tools@0.7.0-rc1
 - pkg:cargo/o2-tools@0.7.0-rc2
+- pkg:cargo/o2-tools@0.7.0-rc3
+- pkg:cargo/o2-tools@0.7.0-rc5
