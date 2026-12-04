@@ -1,2 +1,6 @@
 - pkg:cargo/edgehog-device-forwarder-proto@0.1.0
 - pkg:cargo/edgehog-device-forwarder-proto@0.1.0-alpha.0
+- pkg:cargo/edgehog-device-forwarder-proto@0.13.0
+- pkg:cargo/edgehog-device-forwarder-proto@0.13.1
+- pkg:cargo/edgehog-device-forwarder-proto@0.13.2
+- pkg:cargo/edgehog-device-forwarder-proto@0.13.3
