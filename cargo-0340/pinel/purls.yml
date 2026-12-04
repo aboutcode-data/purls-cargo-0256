@@ -1,4 +1,5 @@
 - pkg:cargo/pinel@0.10.1
+- pkg:cargo/pinel@0.11.0
 - pkg:cargo/pinel@0.4.3-dev.77
 - pkg:cargo/pinel@0.4.3-dev.83
 - pkg:cargo/pinel@0.4.3-dev.90
