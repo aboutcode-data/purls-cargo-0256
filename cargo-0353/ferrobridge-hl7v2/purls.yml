@@ -68,6 +68,9 @@
 - pkg:cargo/ferrobridge-hl7v2@0.45.0
 - pkg:cargo/ferrobridge-hl7v2@0.46.0
 - pkg:cargo/ferrobridge-hl7v2@0.47.0
+- pkg:cargo/ferrobridge-hl7v2@0.48.0
+- pkg:cargo/ferrobridge-hl7v2@0.48.1
+- pkg:cargo/ferrobridge-hl7v2@0.49.0
 - pkg:cargo/ferrobridge-hl7v2@0.5.0
 - pkg:cargo/ferrobridge-hl7v2@0.6.0
 - pkg:cargo/ferrobridge-hl7v2@0.6.1
