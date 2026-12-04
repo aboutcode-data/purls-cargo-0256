@@ -2,3 +2,4 @@
 - pkg:cargo/tiered-cache-for-laravel-rust@0.2.0
 - pkg:cargo/tiered-cache-for-laravel-rust@1.0.1
 - pkg:cargo/tiered-cache-for-laravel-rust@1.1.0
+- pkg:cargo/tiered-cache-for-laravel-rust@2.0.0
