@@ -1,2 +1,6 @@
 - pkg:cargo/edgehog-device-runtime-proto@0.10.0
 - pkg:cargo/edgehog-device-runtime-proto@0.10.0-aplha.1
+- pkg:cargo/edgehog-device-runtime-proto@0.13.0
+- pkg:cargo/edgehog-device-runtime-proto@0.13.1
+- pkg:cargo/edgehog-device-runtime-proto@0.13.2
+- pkg:cargo/edgehog-device-runtime-proto@0.13.3
