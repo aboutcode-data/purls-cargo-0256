@@ -1203,6 +1203,7 @@
 - pkg:cargo/dbg-swc@64.0.0
 - pkg:cargo/dbg-swc@65.0.0
 - pkg:cargo/dbg-swc@66.0.0
+- pkg:cargo/dbg-swc@66.0.1
 - pkg:cargo/dbg-swc@7.0.0
 - pkg:cargo/dbg-swc@8.0.0
 - pkg:cargo/dbg-swc@9.0.0

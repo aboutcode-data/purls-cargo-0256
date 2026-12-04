@@ -290,6 +290,9 @@
 - pkg:cargo/dbsp@0.39.0
 - pkg:cargo/dbsp@0.390.0
 - pkg:cargo/dbsp@0.391.0
+- pkg:cargo/dbsp@0.392.0
+- pkg:cargo/dbsp@0.393.0
+- pkg:cargo/dbsp@0.394.0
 - pkg:cargo/dbsp@0.40.0
 - pkg:cargo/dbsp@0.41.0
 - pkg:cargo/dbsp@0.42.0
