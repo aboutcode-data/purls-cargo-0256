@@ -90,3 +90,4 @@
 - pkg:cargo/snarkvm-algorithms-cuda@4.8.1
 - pkg:cargo/snarkvm-algorithms-cuda@4.9.0
 - pkg:cargo/snarkvm-algorithms-cuda@4.9.1
+- pkg:cargo/snarkvm-algorithms-cuda@5.0.0
