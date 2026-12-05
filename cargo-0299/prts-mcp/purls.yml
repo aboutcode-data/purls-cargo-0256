@@ -2,3 +2,6 @@
 - pkg:cargo/prts-mcp@3.2.2
 - pkg:cargo/prts-mcp@3.2.3
 - pkg:cargo/prts-mcp@3.2.4
+- pkg:cargo/prts-mcp@3.2.5
+- pkg:cargo/prts-mcp@3.2.5-rc.1
+- pkg:cargo/prts-mcp@3.3.0-alpha.2
