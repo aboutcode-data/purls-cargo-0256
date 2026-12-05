@@ -5,3 +5,4 @@
 - pkg:cargo/pixelfold-core@3.0.0
 - pkg:cargo/pixelfold-core@4.0.0
 - pkg:cargo/pixelfold-core@5.0.0
+- pkg:cargo/pixelfold-core@6.0.0
