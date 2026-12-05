@@ -58,3 +58,4 @@
 - pkg:cargo/af-pyth-wrapper@0.28.4
 - pkg:cargo/af-pyth-wrapper@0.29.0
 - pkg:cargo/af-pyth-wrapper@0.29.1
+- pkg:cargo/af-pyth-wrapper@0.30.0
