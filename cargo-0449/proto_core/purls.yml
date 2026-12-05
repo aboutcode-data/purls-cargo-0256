@@ -304,6 +304,7 @@
 - pkg:cargo/proto_core@0.64.2
 - pkg:cargo/proto_core@0.64.3
 - pkg:cargo/proto_core@0.64.4
+- pkg:cargo/proto_core@0.64.5
 - pkg:cargo/proto_core@0.7.0
 - pkg:cargo/proto_core@0.7.1
 - pkg:cargo/proto_core@0.7.2
