@@ -49,3 +49,4 @@
 - pkg:cargo/affinidi-secrets-resolver@0.5.8
 - pkg:cargo/affinidi-secrets-resolver@0.5.9
 - pkg:cargo/affinidi-secrets-resolver@0.6.0
+- pkg:cargo/affinidi-secrets-resolver@0.7.0
