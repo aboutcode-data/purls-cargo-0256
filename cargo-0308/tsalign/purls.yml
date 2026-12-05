@@ -66,3 +66,4 @@
 - pkg:cargo/tsalign@7.0.1
 - pkg:cargo/tsalign@7.0.2
 - pkg:cargo/tsalign@8.0.0
+- pkg:cargo/tsalign@9.0.0
