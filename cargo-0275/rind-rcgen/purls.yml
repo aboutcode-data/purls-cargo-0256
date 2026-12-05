@@ -18,3 +18,4 @@
 - pkg:cargo/rind-rcgen@0.14.2
 - pkg:cargo/rind-rcgen@0.14.3
 - pkg:cargo/rind-rcgen@0.14.4
+- pkg:cargo/rind-rcgen@0.14.5
