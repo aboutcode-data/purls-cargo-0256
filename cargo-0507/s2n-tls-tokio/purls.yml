@@ -98,6 +98,7 @@
 - pkg:cargo/s2n-tls-tokio@0.3.46
 - pkg:cargo/s2n-tls-tokio@0.3.47
 - pkg:cargo/s2n-tls-tokio@0.3.48
+- pkg:cargo/s2n-tls-tokio@0.3.49
 - pkg:cargo/s2n-tls-tokio@0.3.5
 - pkg:cargo/s2n-tls-tokio@0.3.6
 - pkg:cargo/s2n-tls-tokio@0.3.7
