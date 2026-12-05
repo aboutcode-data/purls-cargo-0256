@@ -19,3 +19,4 @@
 - pkg:cargo/tket@0.22.1
 - pkg:cargo/tket@0.23.0
 - pkg:cargo/tket@0.23.1
+- pkg:cargo/tket@0.23.2
