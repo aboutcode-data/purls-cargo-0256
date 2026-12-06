@@ -12,6 +12,11 @@
 - pkg:cargo/wiremux@0.11.12
 - pkg:cargo/wiremux@0.11.13
 - pkg:cargo/wiremux@0.11.14
+- pkg:cargo/wiremux@0.11.15
+- pkg:cargo/wiremux@0.11.16
+- pkg:cargo/wiremux@0.11.17
+- pkg:cargo/wiremux@0.11.18
+- pkg:cargo/wiremux@0.11.19
 - pkg:cargo/wiremux@0.11.2
 - pkg:cargo/wiremux@0.11.3
 - pkg:cargo/wiremux@0.11.4
