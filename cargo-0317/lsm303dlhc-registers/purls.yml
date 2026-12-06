@@ -6,3 +6,5 @@
 - pkg:cargo/lsm303dlhc-registers@0.1.4
 - pkg:cargo/lsm303dlhc-registers@0.2.0
 - pkg:cargo/lsm303dlhc-registers@0.2.1
+- pkg:cargo/lsm303dlhc-registers@0.2.2
+- pkg:cargo/lsm303dlhc-registers@0.3.0
