@@ -17,3 +17,4 @@
 - pkg:cargo/pina_test@0.24.0
 - pkg:cargo/pina_test@0.25.0
 - pkg:cargo/pina_test@0.25.1
+- pkg:cargo/pina_test@0.26.0
