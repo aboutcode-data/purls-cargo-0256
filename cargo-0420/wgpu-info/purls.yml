@@ -17,3 +17,5 @@
 - pkg:cargo/wgpu-info@30.0.0
 - pkg:cargo/wgpu-info@30.0.1
 - pkg:cargo/wgpu-info@30.0.2
+- pkg:cargo/wgpu-info@31.0.0
+- pkg:cargo/wgpu-info@31.0.1
