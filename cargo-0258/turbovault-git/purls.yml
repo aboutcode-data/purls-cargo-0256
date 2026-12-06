@@ -7,3 +7,4 @@
 - pkg:cargo/turbovault-git@4.0.0
 - pkg:cargo/turbovault-git@4.0.1
 - pkg:cargo/turbovault-git@4.1.0
+- pkg:cargo/turbovault-git@4.2.0
