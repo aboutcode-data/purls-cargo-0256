@@ -3,3 +3,4 @@
 - pkg:cargo/primp-h2@0.4.15
 - pkg:cargo/primp-h2@0.4.18
 - pkg:cargo/primp-h2@0.4.19
+- pkg:cargo/primp-h2@0.4.21
