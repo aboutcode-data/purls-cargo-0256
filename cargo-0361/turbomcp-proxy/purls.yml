@@ -46,5 +46,8 @@
 - pkg:cargo/turbomcp-proxy@3.6.0
 - pkg:cargo/turbomcp-proxy@3.7.0
 - pkg:cargo/turbomcp-proxy@3.7.1
+- pkg:cargo/turbomcp-proxy@3.7.2
 - pkg:cargo/turbomcp-proxy@4.0.0-alpha.6
 - pkg:cargo/turbomcp-proxy@4.0.0-beta.1
+- pkg:cargo/turbomcp-proxy@4.0.0-beta.2
+- pkg:cargo/turbomcp-proxy@4.0.0-beta.3
