@@ -73,3 +73,4 @@
 - pkg:cargo/wit-encoder@0.261.0
 - pkg:cargo/wit-encoder@0.262.0
 - pkg:cargo/wit-encoder@0.263.0
+- pkg:cargo/wit-encoder@0.264.0

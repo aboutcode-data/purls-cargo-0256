@@ -24,3 +24,4 @@
 - pkg:cargo/wit-bindgen-cpp@0.61.1
 - pkg:cargo/wit-bindgen-cpp@0.62.0
 - pkg:cargo/wit-bindgen-cpp@0.63.0
+- pkg:cargo/wit-bindgen-cpp@0.64.0

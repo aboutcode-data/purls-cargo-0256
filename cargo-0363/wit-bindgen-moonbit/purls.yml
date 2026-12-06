@@ -37,3 +37,4 @@
 - pkg:cargo/wit-bindgen-moonbit@0.61.1
 - pkg:cargo/wit-bindgen-moonbit@0.62.0
 - pkg:cargo/wit-bindgen-moonbit@0.63.0
+- pkg:cargo/wit-bindgen-moonbit@0.64.0
