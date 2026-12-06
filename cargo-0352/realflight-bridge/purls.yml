@@ -12,3 +12,9 @@
 - pkg:cargo/realflight-bridge@0.4.2
 - pkg:cargo/realflight-bridge@0.5.0
 - pkg:cargo/realflight-bridge@1.0.0
+- pkg:cargo/realflight-bridge@1.1.0
+- pkg:cargo/realflight-bridge@2.0.0
+- pkg:cargo/realflight-bridge@2.0.1
+- pkg:cargo/realflight-bridge@2.1.0
+- pkg:cargo/realflight-bridge@2.2.0
+- pkg:cargo/realflight-bridge@3.0.0
