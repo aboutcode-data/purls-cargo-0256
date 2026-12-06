@@ -9,3 +9,7 @@
 - pkg:cargo/redox_event@0.4.4
 - pkg:cargo/redox_event@0.4.5
 - pkg:cargo/redox_event@0.4.6
+- pkg:cargo/redox_event@0.4.7
+- pkg:cargo/redox_event@0.4.8
+- pkg:cargo/redox_event@0.5.0
+- pkg:cargo/redox_event@0.5.1
