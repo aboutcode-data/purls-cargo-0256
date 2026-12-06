@@ -2,3 +2,5 @@
 - pkg:cargo/turbojet-message@0.11.1
 - pkg:cargo/turbojet-message@0.11.2
 - pkg:cargo/turbojet-message@0.12.0
+- pkg:cargo/turbojet-message@0.12.1
+- pkg:cargo/turbojet-message@0.12.2
