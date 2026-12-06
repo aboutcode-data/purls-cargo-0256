@@ -5,6 +5,10 @@
 - pkg:cargo/aoe2rec@0.1.4
 - pkg:cargo/aoe2rec@0.1.5
 - pkg:cargo/aoe2rec@0.1.6
+- pkg:cargo/aoe2rec@0.10.0
+- pkg:cargo/aoe2rec@0.10.1
+- pkg:cargo/aoe2rec@0.10.2
+- pkg:cargo/aoe2rec@0.11.0
 - pkg:cargo/aoe2rec@0.2.0
 - pkg:cargo/aoe2rec@0.2.1
 - pkg:cargo/aoe2rec@0.2.2
