@@ -4,3 +4,5 @@
 - pkg:cargo/winterbaume-lambda@2.0.0
 - pkg:cargo/winterbaume-lambda@2.1.0
 - pkg:cargo/winterbaume-lambda@3.0.0
+- pkg:cargo/winterbaume-lambda@3.0.1
+- pkg:cargo/winterbaume-lambda@4.0.0
