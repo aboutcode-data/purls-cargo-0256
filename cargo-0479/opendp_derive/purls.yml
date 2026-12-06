@@ -327,6 +327,7 @@
 - pkg:cargo/opendp_derive@0.16.0-nightly.20261117.99
 - pkg:cargo/opendp_derive@0.16.0-nightly.20261122.1
 - pkg:cargo/opendp_derive@0.16.0-nightly.20261129.1
+- pkg:cargo/opendp_derive@0.16.0-nightly.20261206.1
 - pkg:cargo/opendp_derive@0.6.0
 - pkg:cargo/opendp_derive@0.6.0-rc.7
 - pkg:cargo/opendp_derive@0.6.1
