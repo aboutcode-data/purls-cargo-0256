@@ -2,3 +2,4 @@
 - pkg:cargo/promptparse@1.0.1
 - pkg:cargo/promptparse@1.1.0
 - pkg:cargo/promptparse@1.2.0
+- pkg:cargo/promptparse@2.0.0
