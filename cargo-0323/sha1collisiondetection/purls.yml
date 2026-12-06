@@ -12,3 +12,5 @@
 - pkg:cargo/sha1collisiondetection@0.3.2
 - pkg:cargo/sha1collisiondetection@0.3.3
 - pkg:cargo/sha1collisiondetection@0.3.4
+- pkg:cargo/sha1collisiondetection@0.3.5
+- pkg:cargo/sha1collisiondetection@0.4.0
