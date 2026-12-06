@@ -1,1 +1,2 @@
 - pkg:cargo/pkl-lsp-wasm@0.2.1
+- pkg:cargo/pkl-lsp-wasm@0.2.3
