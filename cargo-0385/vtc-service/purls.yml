@@ -101,6 +101,7 @@
 - pkg:cargo/vtc-service@0.42.0
 - pkg:cargo/vtc-service@0.43.0
 - pkg:cargo/vtc-service@0.44.0
+- pkg:cargo/vtc-service@0.45.0
 - pkg:cargo/vtc-service@0.5.0
 - pkg:cargo/vtc-service@0.6.0
 - pkg:cargo/vtc-service@0.7.0
