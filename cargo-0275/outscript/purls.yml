@@ -13,3 +13,4 @@
 - pkg:cargo/outscript@0.2.8
 - pkg:cargo/outscript@0.3.0
 - pkg:cargo/outscript@0.3.1
+- pkg:cargo/outscript@0.4.0
