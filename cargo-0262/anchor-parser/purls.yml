@@ -6,3 +6,5 @@
 - pkg:cargo/anchor-parser@2.1.0
 - pkg:cargo/anchor-parser@3.0.0
 - pkg:cargo/anchor-parser@4.0.0
+- pkg:cargo/anchor-parser@5.0.0
+- pkg:cargo/anchor-parser@5.1.0
