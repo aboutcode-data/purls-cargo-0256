@@ -18,6 +18,11 @@
 - pkg:cargo/reflink-copy@0.1.27
 - pkg:cargo/reflink-copy@0.1.28
 - pkg:cargo/reflink-copy@0.1.29
+- pkg:cargo/reflink-copy@0.1.30
+- pkg:cargo/reflink-copy@0.1.31
+- pkg:cargo/reflink-copy@0.1.32
+- pkg:cargo/reflink-copy@0.1.33
+- pkg:cargo/reflink-copy@0.1.34
 - pkg:cargo/reflink-copy@0.1.4
 - pkg:cargo/reflink-copy@0.1.5
 - pkg:cargo/reflink-copy@0.1.6
