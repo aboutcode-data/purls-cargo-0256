@@ -8,3 +8,4 @@
 - pkg:cargo/repr-discriminant-derive@1.1.7
 - pkg:cargo/repr-discriminant-derive@1.2.0
 - pkg:cargo/repr-discriminant-derive@2.0.0
+- pkg:cargo/repr-discriminant-derive@2.0.1
