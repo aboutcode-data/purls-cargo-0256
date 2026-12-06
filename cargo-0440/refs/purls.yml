@@ -97,6 +97,9 @@
 - pkg:cargo/refs@0.5.1
 - pkg:cargo/refs@0.50.0
 - pkg:cargo/refs@0.51.0
+- pkg:cargo/refs@0.52.0
+- pkg:cargo/refs@0.52.1
+- pkg:cargo/refs@0.53.0
 - pkg:cargo/refs@0.6.0
 - pkg:cargo/refs@0.6.1
 - pkg:cargo/refs@0.6.10
