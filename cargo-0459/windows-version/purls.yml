@@ -8,3 +8,4 @@
 - pkg:cargo/windows-version@0.1.6
 - pkg:cargo/windows-version@0.1.7
 - pkg:cargo/windows-version@0.100.0
+- pkg:cargo/windows-version@0.101.0
