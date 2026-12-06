@@ -3,3 +3,4 @@
 - pkg:cargo/oar-ocr-cli@0.10.3
 - pkg:cargo/oar-ocr-cli@0.11.0
 - pkg:cargo/oar-ocr-cli@0.11.1
+- pkg:cargo/oar-ocr-cli@0.11.2
