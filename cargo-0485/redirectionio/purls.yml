@@ -16,3 +16,7 @@
 - pkg:cargo/redirectionio@3.0.0-beta.1
 - pkg:cargo/redirectionio@3.0.0-beta.2
 - pkg:cargo/redirectionio@3.1.0
+- pkg:cargo/redirectionio@3.1.1
+- pkg:cargo/redirectionio@3.2.0
+- pkg:cargo/redirectionio@3.3.0
+- pkg:cargo/redirectionio@3.4.0
