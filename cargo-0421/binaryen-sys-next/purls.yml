@@ -1,3 +1,4 @@
 - pkg:cargo/binaryen-sys-next@133.2.0
 - pkg:cargo/binaryen-sys-next@133.2.1
 - pkg:cargo/binaryen-sys-next@133.2.2
+- pkg:cargo/binaryen-sys-next@134.0.0
