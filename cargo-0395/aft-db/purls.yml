@@ -2,3 +2,4 @@
 - pkg:cargo/aft-db@0.68.0
 - pkg:cargo/aft-db@0.68.1
 - pkg:cargo/aft-db@0.69.0
+- pkg:cargo/aft-db@0.70.0
