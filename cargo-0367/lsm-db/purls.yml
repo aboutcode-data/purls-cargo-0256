@@ -9,6 +9,7 @@
 - pkg:cargo/lsm-db@1.0.0
 - pkg:cargo/lsm-db@1.1.0
 - pkg:cargo/lsm-db@1.10.0
+- pkg:cargo/lsm-db@1.11.0
 - pkg:cargo/lsm-db@1.2.0
 - pkg:cargo/lsm-db@1.2.1
 - pkg:cargo/lsm-db@1.3.0
