@@ -16,6 +16,7 @@
 - pkg:cargo/anda_cognitive_nexus@0.14.6
 - pkg:cargo/anda_cognitive_nexus@0.15.0
 - pkg:cargo/anda_cognitive_nexus@0.16.0
+- pkg:cargo/anda_cognitive_nexus@0.16.1
 - pkg:cargo/anda_cognitive_nexus@0.2.0
 - pkg:cargo/anda_cognitive_nexus@0.2.1
 - pkg:cargo/anda_cognitive_nexus@0.2.2
