@@ -11,3 +11,4 @@
 - pkg:cargo/geiserx_ts_portmapper@0.58.9
 - pkg:cargo/geiserx_ts_portmapper@0.59.0
 - pkg:cargo/geiserx_ts_portmapper@0.59.1
+- pkg:cargo/geiserx_ts_portmapper@0.60.0
