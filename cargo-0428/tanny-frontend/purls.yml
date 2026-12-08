@@ -1,1 +1,3 @@
 - pkg:cargo/tanny-frontend@0.4.0
+- pkg:cargo/tanny-frontend@0.5.0
+- pkg:cargo/tanny-frontend@0.5.1
