@@ -1,3 +1,4 @@
 - pkg:cargo/dotenv-typed@11.1.0
 - pkg:cargo/dotenv-typed@11.2.0
 - pkg:cargo/dotenv-typed@11.3.0
+- pkg:cargo/dotenv-typed@11.4.0
