@@ -4,3 +4,4 @@
 - pkg:cargo/rust-mcp-filesystem@0.4.4
 - pkg:cargo/rust-mcp-filesystem@0.4.5
 - pkg:cargo/rust-mcp-filesystem@0.5.0
+- pkg:cargo/rust-mcp-filesystem@0.5.1
