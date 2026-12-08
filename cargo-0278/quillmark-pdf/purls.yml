@@ -59,6 +59,8 @@
 - pkg:cargo/quillmark-pdf@0.147.0
 - pkg:cargo/quillmark-pdf@0.147.1
 - pkg:cargo/quillmark-pdf@0.147.2
+- pkg:cargo/quillmark-pdf@0.148.0
+- pkg:cargo/quillmark-pdf@0.149.0
 - pkg:cargo/quillmark-pdf@0.94.0
 - pkg:cargo/quillmark-pdf@0.95.1
 - pkg:cargo/quillmark-pdf@0.96.0

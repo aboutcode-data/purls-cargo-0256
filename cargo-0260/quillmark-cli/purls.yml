@@ -62,6 +62,8 @@
 - pkg:cargo/quillmark-cli@0.147.0
 - pkg:cargo/quillmark-cli@0.147.1
 - pkg:cargo/quillmark-cli@0.147.2
+- pkg:cargo/quillmark-cli@0.148.0
+- pkg:cargo/quillmark-cli@0.149.0
 - pkg:cargo/quillmark-cli@0.42.2
 - pkg:cargo/quillmark-cli@0.43.0
 - pkg:cargo/quillmark-cli@0.44.0

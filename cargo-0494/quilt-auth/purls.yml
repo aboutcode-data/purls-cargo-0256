@@ -1,4 +1,6 @@
 - pkg:cargo/quilt-auth@0.1.0
+- pkg:cargo/quilt-auth@4.0.0-alpha.7
+- pkg:cargo/quilt-auth@4.0.0-alpha.8
 - pkg:cargo/quilt-auth@9.0.0-alpha.1
 - pkg:cargo/quilt-auth@9.0.0-alpha.2
 - pkg:cargo/quilt-auth@9.0.0-alpha.3
