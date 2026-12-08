@@ -5,3 +5,4 @@
 - pkg:cargo/rosier@0.5.1
 - pkg:cargo/rosier@0.5.2
 - pkg:cargo/rosier@0.6.0
+- pkg:cargo/rosier@0.7.0
