@@ -60,3 +60,4 @@
 - pkg:cargo/miden-crypto-derive@0.36.7
 - pkg:cargo/miden-crypto-derive@1.0.0-rc.0
 - pkg:cargo/miden-crypto-derive@1.0.0-rc.1
+- pkg:cargo/miden-crypto-derive@1.0.0-rc.2
