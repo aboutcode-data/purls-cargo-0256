@@ -2,3 +2,4 @@
 - pkg:cargo/mimalloc-rich-src-v2@1.5.201
 - pkg:cargo/mimalloc-rich-src-v2@1.5.300
 - pkg:cargo/mimalloc-rich-src-v2@1.5.400
+- pkg:cargo/mimalloc-rich-src-v2@1.5.500

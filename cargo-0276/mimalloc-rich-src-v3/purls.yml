@@ -4,3 +4,4 @@
 - pkg:cargo/mimalloc-rich-src-v3@1.6.102
 - pkg:cargo/mimalloc-rich-src-v3@1.7.0
 - pkg:cargo/mimalloc-rich-src-v3@1.7.100
+- pkg:cargo/mimalloc-rich-src-v3@1.7.200

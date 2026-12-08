@@ -25,3 +25,4 @@
 - pkg:cargo/mimalloc-safe@0.1.70
 - pkg:cargo/mimalloc-safe@0.1.71
 - pkg:cargo/mimalloc-safe@0.2.0
+- pkg:cargo/mimalloc-safe@0.2.1
