@@ -5,3 +5,5 @@
 - pkg:cargo/carbon-boop-decoder@0.9.0
 - pkg:cargo/carbon-boop-decoder@0.9.1
 - pkg:cargo/carbon-boop-decoder@1.0.0
+- pkg:cargo/carbon-boop-decoder@2.0.0
+- pkg:cargo/carbon-boop-decoder@3.0.0
