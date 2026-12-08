@@ -15,4 +15,7 @@
 - pkg:cargo/quprs@0.18.1
 - pkg:cargo/quprs@0.18.2
 - pkg:cargo/quprs@0.18.3
+- pkg:cargo/quprs@0.18.4
 - pkg:cargo/quprs@0.18.4-rc.1
+- pkg:cargo/quprs@0.18.4-rc.2
+- pkg:cargo/quprs@0.18.5
