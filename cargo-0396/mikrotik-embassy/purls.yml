@@ -2,3 +2,4 @@
 - pkg:cargo/mikrotik-embassy@0.1.1
 - pkg:cargo/mikrotik-embassy@0.1.2
 - pkg:cargo/mikrotik-embassy@0.10.0
+- pkg:cargo/mikrotik-embassy@0.10.1
