@@ -7,3 +7,4 @@
 - pkg:cargo/rustyphoenixsocket@2.0.1
 - pkg:cargo/rustyphoenixsocket@2.0.2
 - pkg:cargo/rustyphoenixsocket@2.1.0
+- pkg:cargo/rustyphoenixsocket@3.0.0
