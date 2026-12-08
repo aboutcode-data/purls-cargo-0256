@@ -16,3 +16,5 @@
 - pkg:cargo/cassandra-protocol@3.3.0
 - pkg:cargo/cassandra-protocol@4.0.0
 - pkg:cargo/cassandra-protocol@4.0.1
+- pkg:cargo/cassandra-protocol@4.1.0
+- pkg:cargo/cassandra-protocol@5.0.0
