@@ -72,6 +72,8 @@
 - pkg:cargo/ifc-lite-wasm@31.1.1
 - pkg:cargo/ifc-lite-wasm@31.2.0
 - pkg:cargo/ifc-lite-wasm@31.3.0
+- pkg:cargo/ifc-lite-wasm@32.0.0
+- pkg:cargo/ifc-lite-wasm@33.0.0
 - pkg:cargo/ifc-lite-wasm@4.0.0
 - pkg:cargo/ifc-lite-wasm@4.1.0
 - pkg:cargo/ifc-lite-wasm@4.1.1
