@@ -1,1 +1,2 @@
 - pkg:cargo/opendal-layer-hedge@0.0.0
+- pkg:cargo/opendal-layer-hedge@0.60.0
