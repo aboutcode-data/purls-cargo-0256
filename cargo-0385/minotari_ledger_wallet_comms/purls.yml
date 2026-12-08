@@ -59,3 +59,4 @@
 - pkg:cargo/minotari_ledger_wallet_comms@6.3.0-pre.4
 - pkg:cargo/minotari_ledger_wallet_comms@6.3.0-pre.5
 - pkg:cargo/minotari_ledger_wallet_comms@6.3.0-pre.6
+- pkg:cargo/minotari_ledger_wallet_comms@6.3.0-pre.8
