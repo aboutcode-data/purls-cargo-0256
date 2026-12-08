@@ -37,3 +37,4 @@
 - pkg:cargo/midenc-hir-type@0.9.1
 - pkg:cargo/midenc-hir-type@1.0.0-rc.0
 - pkg:cargo/midenc-hir-type@1.0.0-rc.1
+- pkg:cargo/midenc-hir-type@1.0.0-rc.2
