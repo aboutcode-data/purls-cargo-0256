@@ -1,1 +1,2 @@
 - pkg:cargo/edgehog-device-runtime-config@0.1.0
+- pkg:cargo/edgehog-device-runtime-config@0.13.3

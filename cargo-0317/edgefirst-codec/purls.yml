@@ -32,3 +32,4 @@
 - pkg:cargo/edgefirst-codec@0.39.0
 - pkg:cargo/edgefirst-codec@0.40.0
 - pkg:cargo/edgefirst-codec@0.41.0
+- pkg:cargo/edgefirst-codec@0.42.0
