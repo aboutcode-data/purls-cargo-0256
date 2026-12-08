@@ -13,3 +13,5 @@
 - pkg:cargo/carbon-raydium-clmm-decoder@0.9.0
 - pkg:cargo/carbon-raydium-clmm-decoder@0.9.1
 - pkg:cargo/carbon-raydium-clmm-decoder@1.0.0
+- pkg:cargo/carbon-raydium-clmm-decoder@2.0.0
+- pkg:cargo/carbon-raydium-clmm-decoder@3.0.0
