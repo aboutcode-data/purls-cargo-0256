@@ -5,3 +5,4 @@
 - pkg:cargo/rustyphoenixrequest@1.6.3
 - pkg:cargo/rustyphoenixrequest@1.7.0
 - pkg:cargo/rustyphoenixrequest@2.0.0
+- pkg:cargo/rustyphoenixrequest@3.0.0
