@@ -3,3 +3,5 @@
 - pkg:cargo/carbon-kamino-limit-order-decoder@0.12.0
 - pkg:cargo/carbon-kamino-limit-order-decoder@0.9.1
 - pkg:cargo/carbon-kamino-limit-order-decoder@1.0.0
+- pkg:cargo/carbon-kamino-limit-order-decoder@2.0.0
+- pkg:cargo/carbon-kamino-limit-order-decoder@3.0.0
