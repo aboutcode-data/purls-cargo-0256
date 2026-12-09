@@ -6,3 +6,5 @@
 - pkg:cargo/reatler@0.5.3
 - pkg:cargo/reatler@0.5.4
 - pkg:cargo/reatler@0.6.4
+- pkg:cargo/reatler@0.6.5
+- pkg:cargo/reatler@0.6.6

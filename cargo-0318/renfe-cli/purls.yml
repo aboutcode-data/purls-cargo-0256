@@ -1,2 +1,5 @@
 - pkg:cargo/renfe-cli@5.1.0
 - pkg:cargo/renfe-cli@5.2.0
+- pkg:cargo/renfe-cli@6.0.0
+- pkg:cargo/renfe-cli@6.2.0
+- pkg:cargo/renfe-cli@6.3.0
