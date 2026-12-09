@@ -2,6 +2,7 @@
 - pkg:cargo/remi-gridfs@0.10.0
 - pkg:cargo/remi-gridfs@0.10.1
 - pkg:cargo/remi-gridfs@0.10.2
+- pkg:cargo/remi-gridfs@0.10.4
 - pkg:cargo/remi-gridfs@0.2.0
 - pkg:cargo/remi-gridfs@0.2.1
 - pkg:cargo/remi-gridfs@0.3.0
