@@ -7,6 +7,8 @@
 - pkg:cargo/rpi-web@0.1.113
 - pkg:cargo/rpi-web@0.1.114
 - pkg:cargo/rpi-web@0.1.115
+- pkg:cargo/rpi-web@0.1.116
+- pkg:cargo/rpi-web@0.1.117
 - pkg:cargo/rpi-web@0.1.12
 - pkg:cargo/rpi-web@0.1.13
 - pkg:cargo/rpi-web@0.1.14

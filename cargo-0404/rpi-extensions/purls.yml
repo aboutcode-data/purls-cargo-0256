@@ -110,3 +110,6 @@
 - pkg:cargo/rpi-extensions@0.9.5
 - pkg:cargo/rpi-extensions@0.9.6
 - pkg:cargo/rpi-extensions@1.0.0
+- pkg:cargo/rpi-extensions@1.0.1
+- pkg:cargo/rpi-extensions@1.1.0
+- pkg:cargo/rpi-extensions@2.0.0
