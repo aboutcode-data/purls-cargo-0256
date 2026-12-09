@@ -45,6 +45,7 @@
 - pkg:cargo/willbooster-tree-sitter-dart@26.0.0
 - pkg:cargo/willbooster-tree-sitter-dart@26.1.0
 - pkg:cargo/willbooster-tree-sitter-dart@26.2.0
+- pkg:cargo/willbooster-tree-sitter-dart@26.2.1
 - pkg:cargo/willbooster-tree-sitter-dart@3.0.0
 - pkg:cargo/willbooster-tree-sitter-dart@4.0.0
 - pkg:cargo/willbooster-tree-sitter-dart@5.0.0
