@@ -24,3 +24,5 @@
 - pkg:cargo/s2-storage@0.53.0
 - pkg:cargo/s2-storage@0.53.1
 - pkg:cargo/s2-storage@0.53.2
+- pkg:cargo/s2-storage@0.54.0
+- pkg:cargo/s2-storage@0.55.0
