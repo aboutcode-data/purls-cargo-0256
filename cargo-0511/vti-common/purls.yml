@@ -153,5 +153,8 @@
 - pkg:cargo/vti-common@0.79.0
 - pkg:cargo/vti-common@0.8.0
 - pkg:cargo/vti-common@0.80.0
+- pkg:cargo/vti-common@0.81.0
+- pkg:cargo/vti-common@0.82.0
+- pkg:cargo/vti-common@0.83.0
 - pkg:cargo/vti-common@0.9.0
 - pkg:cargo/vti-common@0.9.1
