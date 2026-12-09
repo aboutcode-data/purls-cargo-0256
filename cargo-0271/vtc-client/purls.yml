@@ -85,6 +85,9 @@
 - pkg:cargo/vtc-client@0.6.7
 - pkg:cargo/vtc-client@0.6.8
 - pkg:cargo/vtc-client@0.6.9
+- pkg:cargo/vtc-client@0.60.0
+- pkg:cargo/vtc-client@0.61.0
+- pkg:cargo/vtc-client@0.62.0
 - pkg:cargo/vtc-client@0.7.0
 - pkg:cargo/vtc-client@0.7.1
 - pkg:cargo/vtc-client@0.7.2

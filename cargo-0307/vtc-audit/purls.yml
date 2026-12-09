@@ -5,6 +5,8 @@
 - pkg:cargo/vtc-audit@0.13.0
 - pkg:cargo/vtc-audit@0.14.0
 - pkg:cargo/vtc-audit@0.15.0
+- pkg:cargo/vtc-audit@0.16.0
+- pkg:cargo/vtc-audit@0.17.0
 - pkg:cargo/vtc-audit@0.2.0
 - pkg:cargo/vtc-audit@0.3.0
 - pkg:cargo/vtc-audit@0.4.0

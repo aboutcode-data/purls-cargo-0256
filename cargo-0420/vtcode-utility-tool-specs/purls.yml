@@ -290,6 +290,11 @@
 - pkg:cargo/vtcode-utility-tool-specs@0.186.0
 - pkg:cargo/vtcode-utility-tool-specs@0.187.0
 - pkg:cargo/vtcode-utility-tool-specs@0.188.0
+- pkg:cargo/vtcode-utility-tool-specs@0.188.1
+- pkg:cargo/vtcode-utility-tool-specs@0.188.2
+- pkg:cargo/vtcode-utility-tool-specs@0.188.4
+- pkg:cargo/vtcode-utility-tool-specs@0.188.5
+- pkg:cargo/vtcode-utility-tool-specs@0.189.0
 - pkg:cargo/vtcode-utility-tool-specs@0.96.15
 - pkg:cargo/vtcode-utility-tool-specs@0.97.0
 - pkg:cargo/vtcode-utility-tool-specs@0.97.1
