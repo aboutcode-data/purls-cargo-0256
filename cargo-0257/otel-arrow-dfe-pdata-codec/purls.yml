@@ -11,3 +11,4 @@
 - pkg:cargo/otel-arrow-dfe-pdata-codec@0.66.0
 - pkg:cargo/otel-arrow-dfe-pdata-codec@0.67.0
 - pkg:cargo/otel-arrow-dfe-pdata-codec@0.68.0
+- pkg:cargo/otel-arrow-dfe-pdata-codec@0.69.0
