@@ -4,3 +4,5 @@
 - pkg:cargo/ogeom-recon@0.23.3
 - pkg:cargo/ogeom-recon@0.23.4
 - pkg:cargo/ogeom-recon@0.23.5
+- pkg:cargo/ogeom-recon@0.23.6
+- pkg:cargo/ogeom-recon@0.24.0
