@@ -78,3 +78,4 @@
 - pkg:cargo/general-mq@0.5.0
 - pkg:cargo/general-mq@0.5.1
 - pkg:cargo/general-mq@0.5.2
+- pkg:cargo/general-mq@0.5.3
