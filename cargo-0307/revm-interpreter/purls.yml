@@ -62,7 +62,16 @@
 - pkg:cargo/revm-interpreter@35.0.0
 - pkg:cargo/revm-interpreter@35.0.1
 - pkg:cargo/revm-interpreter@36.0.0
+- pkg:cargo/revm-interpreter@37.0.0
+- pkg:cargo/revm-interpreter@37.0.1
+- pkg:cargo/revm-interpreter@37.0.2
+- pkg:cargo/revm-interpreter@37.0.3
 - pkg:cargo/revm-interpreter@4.0.0
+- pkg:cargo/revm-interpreter@41.0.0
+- pkg:cargo/revm-interpreter@42.0.0
+- pkg:cargo/revm-interpreter@43.0.0
+- pkg:cargo/revm-interpreter@43.0.1
+- pkg:cargo/revm-interpreter@43.0.2
 - pkg:cargo/revm-interpreter@5.0.0
 - pkg:cargo/revm-interpreter@6.0.0
 - pkg:cargo/revm-interpreter@7.0.0
