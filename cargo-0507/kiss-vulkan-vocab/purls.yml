@@ -45,5 +45,8 @@
 - pkg:cargo/kiss-vulkan-vocab@0.43.1
 - pkg:cargo/kiss-vulkan-vocab@0.43.2
 - pkg:cargo/kiss-vulkan-vocab@0.43.3
+- pkg:cargo/kiss-vulkan-vocab@0.43.4
+- pkg:cargo/kiss-vulkan-vocab@0.43.5
+- pkg:cargo/kiss-vulkan-vocab@0.44.0
 - pkg:cargo/kiss-vulkan-vocab@0.5.0
 - pkg:cargo/kiss-vulkan-vocab@0.6.0
