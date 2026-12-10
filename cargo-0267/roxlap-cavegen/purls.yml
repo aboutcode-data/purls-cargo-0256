@@ -26,6 +26,7 @@
 - pkg:cargo/roxlap-cavegen@0.31.0
 - pkg:cargo/roxlap-cavegen@0.31.1
 - pkg:cargo/roxlap-cavegen@0.32.0
+- pkg:cargo/roxlap-cavegen@0.33.0
 - pkg:cargo/roxlap-cavegen@0.4.0
 - pkg:cargo/roxlap-cavegen@0.4.1
 - pkg:cargo/roxlap-cavegen@0.4.2
