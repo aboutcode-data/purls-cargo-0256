@@ -1,3 +1,5 @@
 - pkg:cargo/ops-rs@1.63.594
 - pkg:cargo/ops-rs@1.64.597
 - pkg:cargo/ops-rs@1.65.635
+- pkg:cargo/ops-rs@1.68.651
+- pkg:cargo/ops-rs@2.69.654
