@@ -6,3 +6,4 @@
 - pkg:cargo/rustyphoenixfuture@2.1.1
 - pkg:cargo/rustyphoenixfuture@2.1.2
 - pkg:cargo/rustyphoenixfuture@3.0.0
+- pkg:cargo/rustyphoenixfuture@4.0.0
