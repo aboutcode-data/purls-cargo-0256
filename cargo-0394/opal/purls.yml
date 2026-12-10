@@ -1,3 +1,4 @@
 - pkg:cargo/opal@2.0.2-1
 - pkg:cargo/opal@2.0.2-2
 - pkg:cargo/opal@3.0.0-1
+- pkg:cargo/opal@4.0.0-1
