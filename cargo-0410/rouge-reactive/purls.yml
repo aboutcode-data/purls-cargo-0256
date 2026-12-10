@@ -5,6 +5,8 @@
 - pkg:cargo/rouge-reactive@0.10.1
 - pkg:cargo/rouge-reactive@0.10.2
 - pkg:cargo/rouge-reactive@0.10.3
+- pkg:cargo/rouge-reactive@0.11.0
+- pkg:cargo/rouge-reactive@0.11.1
 - pkg:cargo/rouge-reactive@0.2.0
 - pkg:cargo/rouge-reactive@0.3.0
 - pkg:cargo/rouge-reactive@0.4.0
