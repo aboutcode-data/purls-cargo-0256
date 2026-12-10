@@ -1,1 +1,2 @@
 - pkg:cargo/rustcrypt-jasypt@1.0.0
+- pkg:cargo/rustcrypt-jasypt@1.0.1
