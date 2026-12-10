@@ -3,3 +3,5 @@
 - pkg:cargo/df-elysium-core@0.0.3-beta
 - pkg:cargo/df-elysium-core@1.0.0
 - pkg:cargo/df-elysium-core@1.0.1
+- pkg:cargo/df-elysium-core@1.1.0
+- pkg:cargo/df-elysium-core@1.1.1
