@@ -11,6 +11,7 @@
 - pkg:cargo/skilltest-core@0.12.1
 - pkg:cargo/skilltest-core@0.12.2
 - pkg:cargo/skilltest-core@0.13.0
+- pkg:cargo/skilltest-core@0.15.0
 - pkg:cargo/skilltest-core@0.2.0
 - pkg:cargo/skilltest-core@0.2.1
 - pkg:cargo/skilltest-core@0.2.2
