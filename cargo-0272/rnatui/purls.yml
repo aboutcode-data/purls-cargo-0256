@@ -17,3 +17,6 @@
 - pkg:cargo/rnatui@2.0.7
 - pkg:cargo/rnatui@2.0.8
 - pkg:cargo/rnatui@2.0.9
+- pkg:cargo/rnatui@2.2.10
+- pkg:cargo/rnatui@2.2.4
+- pkg:cargo/rnatui@2.2.9
