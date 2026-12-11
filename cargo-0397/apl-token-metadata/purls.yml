@@ -3,6 +3,7 @@
 - pkg:cargo/apl-token-metadata@0.12.0
 - pkg:cargo/apl-token-metadata@0.13.0
 - pkg:cargo/apl-token-metadata@0.13.1
+- pkg:cargo/apl-token-metadata@0.13.2
 - pkg:cargo/apl-token-metadata@0.5.12
 - pkg:cargo/apl-token-metadata@0.5.13
 - pkg:cargo/apl-token-metadata@0.5.14
