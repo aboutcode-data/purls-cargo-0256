@@ -469,6 +469,9 @@
 - pkg:cargo/euv-macros@0.7.5
 - pkg:cargo/euv-macros@0.7.6
 - pkg:cargo/euv-macros@0.7.7
+- pkg:cargo/euv-macros@0.70.0
+- pkg:cargo/euv-macros@0.71.0
+- pkg:cargo/euv-macros@0.72.0
 - pkg:cargo/euv-macros@0.8.0
 - pkg:cargo/euv-macros@0.8.1
 - pkg:cargo/euv-macros@0.8.10

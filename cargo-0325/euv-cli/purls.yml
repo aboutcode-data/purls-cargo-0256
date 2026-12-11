@@ -471,6 +471,9 @@
 - pkg:cargo/euv-cli@0.7.5
 - pkg:cargo/euv-cli@0.7.6
 - pkg:cargo/euv-cli@0.7.7
+- pkg:cargo/euv-cli@0.70.0
+- pkg:cargo/euv-cli@0.71.0
+- pkg:cargo/euv-cli@0.72.0
 - pkg:cargo/euv-cli@0.8.0
 - pkg:cargo/euv-cli@0.8.1
 - pkg:cargo/euv-cli@0.8.10
