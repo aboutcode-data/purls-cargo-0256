@@ -16,3 +16,4 @@
 - pkg:cargo/skeg-server@0.7.1
 - pkg:cargo/skeg-server@0.7.2
 - pkg:cargo/skeg-server@0.8.0
+- pkg:cargo/skeg-server@0.8.1
