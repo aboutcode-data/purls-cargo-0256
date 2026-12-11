@@ -167,3 +167,4 @@
 - pkg:cargo/rusteron-client@0.3.5
 - pkg:cargo/rusteron-client@0.3.6
 - pkg:cargo/rusteron-client@0.3.7
+- pkg:cargo/rusteron-client@0.3.8
