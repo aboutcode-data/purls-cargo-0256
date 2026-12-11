@@ -59,6 +59,7 @@
 - pkg:cargo/ferrohealth-smart@0.41.2
 - pkg:cargo/ferrohealth-smart@0.41.3
 - pkg:cargo/ferrohealth-smart@0.41.4
+- pkg:cargo/ferrohealth-smart@0.42.0
 - pkg:cargo/ferrohealth-smart@0.5.0
 - pkg:cargo/ferrohealth-smart@0.5.1
 - pkg:cargo/ferrohealth-smart@0.6.0
