@@ -32,3 +32,4 @@
 - pkg:cargo/quarb-lib-graph@0.75.0
 - pkg:cargo/quarb-lib-graph@0.76.0
 - pkg:cargo/quarb-lib-graph@0.77.0
+- pkg:cargo/quarb-lib-graph@0.78.0
