@@ -1,3 +1,5 @@
 - pkg:cargo/pivco@0.0.1
 - pkg:cargo/pivco@0.1.0-unstable.1
 - pkg:cargo/pivco@0.1.0-unstable.2
+- pkg:cargo/pivco@0.1.0-unstable.3
+- pkg:cargo/pivco@0.1.0-unstable.4
