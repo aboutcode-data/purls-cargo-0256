@@ -1,1 +1,4 @@
+- pkg:cargo/ccvs@0.1.10
 - pkg:cargo/ccvs@0.1.7
+- pkg:cargo/ccvs@0.1.8
+- pkg:cargo/ccvs@0.1.9
