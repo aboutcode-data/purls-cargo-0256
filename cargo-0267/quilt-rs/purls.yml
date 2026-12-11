@@ -78,6 +78,7 @@
 - pkg:cargo/quilt-rs@0.51.0
 - pkg:cargo/quilt-rs@0.52.0
 - pkg:cargo/quilt-rs@0.53.0
+- pkg:cargo/quilt-rs@0.54.0
 - pkg:cargo/quilt-rs@0.54.0-rc.1
 - pkg:cargo/quilt-rs@0.54.0-rc.2
 - pkg:cargo/quilt-rs@0.54.0-rc.3

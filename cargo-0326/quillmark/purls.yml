@@ -111,6 +111,7 @@
 - pkg:cargo/quillmark@0.149.0
 - pkg:cargo/quillmark@0.15.0
 - pkg:cargo/quillmark@0.15.1
+- pkg:cargo/quillmark@0.150.0
 - pkg:cargo/quillmark@0.16.0
 - pkg:cargo/quillmark@0.17.0
 - pkg:cargo/quillmark@0.18.0
