@@ -14,6 +14,8 @@
 - pkg:cargo/ferrohealth-server@0.16.1
 - pkg:cargo/ferrohealth-server@0.16.2
 - pkg:cargo/ferrohealth-server@0.16.3
+- pkg:cargo/ferrohealth-server@0.16.4
+- pkg:cargo/ferrohealth-server@0.16.5
 - pkg:cargo/ferrohealth-server@0.2.0
 - pkg:cargo/ferrohealth-server@0.3.0
 - pkg:cargo/ferrohealth-server@0.3.1
