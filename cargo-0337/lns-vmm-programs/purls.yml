@@ -3,6 +3,11 @@
 - pkg:cargo/lns-vmm-programs@0.121.0
 - pkg:cargo/lns-vmm-programs@0.122.0
 - pkg:cargo/lns-vmm-programs@0.123.0
+- pkg:cargo/lns-vmm-programs@0.124.0
+- pkg:cargo/lns-vmm-programs@0.125.0
+- pkg:cargo/lns-vmm-programs@0.126.0
+- pkg:cargo/lns-vmm-programs@0.127.0
+- pkg:cargo/lns-vmm-programs@0.128.0
 - pkg:cargo/lns-vmm-programs@0.2.0
 - pkg:cargo/lns-vmm-programs@0.3.0
 - pkg:cargo/lns-vmm-programs@0.4.0
