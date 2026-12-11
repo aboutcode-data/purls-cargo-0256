@@ -35,3 +35,10 @@
 - pkg:cargo/rndk@0.24.0
 - pkg:cargo/rndk@0.25.0
 - pkg:cargo/rndk@0.25.1
+- pkg:cargo/rndk@0.25.2
+- pkg:cargo/rndk@0.25.3
+- pkg:cargo/rndk@0.26.0
+- pkg:cargo/rndk@0.26.1
+- pkg:cargo/rndk@0.26.2
+- pkg:cargo/rndk@0.26.3
+- pkg:cargo/rndk@0.26.4
