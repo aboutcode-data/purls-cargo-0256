@@ -2,3 +2,7 @@
 - pkg:cargo/ts_codegen@0.2.0-rc0
 - pkg:cargo/ts_codegen@0.3.0-rc0
 - pkg:cargo/ts_codegen@0.3.0-rc1
+- pkg:cargo/ts_codegen@0.3.0-rc2
+- pkg:cargo/ts_codegen@0.3.0-rc3
+- pkg:cargo/ts_codegen@0.3.0-rc4
+- pkg:cargo/ts_codegen@0.3.0-rc5
