@@ -36,4 +36,6 @@
 - pkg:cargo/bitrouter-sdk@1.0.0-alpha.9
 - pkg:cargo/bitrouter-sdk@1.0.0-beta.1
 - pkg:cargo/bitrouter-sdk@1.0.0-beta.2
+- pkg:cargo/bitrouter-sdk@1.0.0-beta.3
+- pkg:cargo/bitrouter-sdk@1.0.0-beta.4
 - pkg:cargo/bitrouter-sdk@2.0.0-alpha.1
