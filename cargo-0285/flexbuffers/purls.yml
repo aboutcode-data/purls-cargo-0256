@@ -9,3 +9,4 @@
 - pkg:cargo/flexbuffers@25.12.19
 - pkg:cargo/flexbuffers@25.2.10
 - pkg:cargo/flexbuffers@25.9.23
+- pkg:cargo/flexbuffers@26.12.11
