@@ -44,3 +44,4 @@
 - pkg:cargo/mq-bridge-app-core@1.7.0
 - pkg:cargo/mq-bridge-app-core@1.7.1
 - pkg:cargo/mq-bridge-app-core@1.8.0
+- pkg:cargo/mq-bridge-app-core@2.0.0
