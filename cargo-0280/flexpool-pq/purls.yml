@@ -1,2 +1,4 @@
+- pkg:cargo/flexpool-pq@0.10.0
+- pkg:cargo/flexpool-pq@0.11.0
 - pkg:cargo/flexpool-pq@0.8.0
 - pkg:cargo/flexpool-pq@0.9.0
