@@ -25,3 +25,4 @@
 - pkg:cargo/docrs-cli@1.2.3
 - pkg:cargo/docrs-cli@1.2.4
 - pkg:cargo/docrs-cli@1.2.5
+- pkg:cargo/docrs-cli@1.3.0
