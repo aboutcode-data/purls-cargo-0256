@@ -41,3 +41,4 @@
 - pkg:cargo/snarkvm-metrics@4.9.0
 - pkg:cargo/snarkvm-metrics@4.9.1
 - pkg:cargo/snarkvm-metrics@5.0.0
+- pkg:cargo/snarkvm-metrics@5.1.0
