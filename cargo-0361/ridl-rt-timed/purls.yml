@@ -1,1 +1,2 @@
 - pkg:cargo/ridl-rt-timed@0.24.0
+- pkg:cargo/ridl-rt-timed@0.25.0
