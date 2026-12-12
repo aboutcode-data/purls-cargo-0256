@@ -10,5 +10,6 @@
 - pkg:cargo/revault_key_server@0.0.45
 - pkg:cargo/revault_key_server@0.0.5
 - pkg:cargo/revault_key_server@0.0.53
+- pkg:cargo/revault_key_server@0.0.55
 - pkg:cargo/revault_key_server@0.0.6
 - pkg:cargo/revault_key_server@0.0.7
