@@ -174,3 +174,5 @@
 - pkg:cargo/reddb-io-engine@1.51.3
 - pkg:cargo/reddb-io-engine@1.51.4
 - pkg:cargo/reddb-io-engine@1.51.5
+- pkg:cargo/reddb-io-engine@1.52.0
+- pkg:cargo/reddb-io-engine@1.53.2
