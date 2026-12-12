@@ -24,6 +24,7 @@
 - pkg:cargo/dotnet-parser@0.2.23
 - pkg:cargo/dotnet-parser@0.2.24
 - pkg:cargo/dotnet-parser@0.2.25
+- pkg:cargo/dotnet-parser@0.2.26
 - pkg:cargo/dotnet-parser@0.2.3
 - pkg:cargo/dotnet-parser@0.2.4
 - pkg:cargo/dotnet-parser@0.2.5
