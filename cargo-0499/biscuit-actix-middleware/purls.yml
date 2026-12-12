@@ -6,4 +6,5 @@
 - pkg:cargo/biscuit-actix-middleware@0.3.0-alpha.1
 - pkg:cargo/biscuit-actix-middleware@0.3.0-alpha.2
 - pkg:cargo/biscuit-actix-middleware@0.3.0-alpha.3
+- pkg:cargo/biscuit-actix-middleware@0.4.0
 - pkg:cargo/biscuit-actix-middleware@0.4.0-rc.1
