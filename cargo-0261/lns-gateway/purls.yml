@@ -8,6 +8,7 @@
 - pkg:cargo/lns-gateway@0.126.0
 - pkg:cargo/lns-gateway@0.127.0
 - pkg:cargo/lns-gateway@0.128.0
+- pkg:cargo/lns-gateway@0.129.0
 - pkg:cargo/lns-gateway@0.2.0
 - pkg:cargo/lns-gateway@0.3.0
 - pkg:cargo/lns-gateway@0.4.0
