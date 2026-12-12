@@ -1,3 +1,4 @@
 - pkg:cargo/gsql-lsp@1.0.1
 - pkg:cargo/gsql-lsp@1.0.2
 - pkg:cargo/gsql-lsp@1.0.3
+- pkg:cargo/gsql-lsp@1.0.4
