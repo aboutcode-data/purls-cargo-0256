@@ -58,3 +58,4 @@
 - pkg:cargo/flashkraft-tui@2.5.2
 - pkg:cargo/flashkraft-tui@2.5.3
 - pkg:cargo/flashkraft-tui@3.0.0
+- pkg:cargo/flashkraft-tui@3.0.2
