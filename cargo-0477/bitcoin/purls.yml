@@ -75,6 +75,7 @@
 - pkg:cargo/bitcoin@0.32.100
 - pkg:cargo/bitcoin@0.32.101
 - pkg:cargo/bitcoin@0.32.102
+- pkg:cargo/bitcoin@0.32.103
 - pkg:cargo/bitcoin@0.32.11
 - pkg:cargo/bitcoin@0.32.2
 - pkg:cargo/bitcoin@0.32.3
