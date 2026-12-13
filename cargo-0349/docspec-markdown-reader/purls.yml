@@ -40,3 +40,4 @@
 - pkg:cargo/docspec-markdown-reader@1.9.0
 - pkg:cargo/docspec-markdown-reader@2.0.0-rc.1
 - pkg:cargo/docspec-markdown-reader@2.0.0-rc.2
+- pkg:cargo/docspec-markdown-reader@2.0.0-rc.3
