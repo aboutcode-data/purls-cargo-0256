@@ -13,3 +13,4 @@
 - pkg:cargo/geo-repair@0.14.7
 - pkg:cargo/geo-repair@0.15.0
 - pkg:cargo/geo-repair@0.16.0
+- pkg:cargo/geo-repair@0.17.0
