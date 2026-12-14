@@ -1,4 +1,5 @@
 - pkg:cargo/ertangle-tui@1.10.0
+- pkg:cargo/ertangle-tui@1.12.0
 - pkg:cargo/ertangle-tui@1.5.0
 - pkg:cargo/ertangle-tui@1.7.0
 - pkg:cargo/ertangle-tui@1.8.0
