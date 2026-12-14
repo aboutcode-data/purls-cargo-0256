@@ -14,5 +14,9 @@
 - pkg:cargo/bitnet-tryte@0.28.0
 - pkg:cargo/bitnet-tryte@0.29.0
 - pkg:cargo/bitnet-tryte@0.30.0
+- pkg:cargo/bitnet-tryte@0.31.0
+- pkg:cargo/bitnet-tryte@0.32.0
+- pkg:cargo/bitnet-tryte@0.33.0
+- pkg:cargo/bitnet-tryte@0.34.0
 - pkg:cargo/bitnet-tryte@0.7.0
 - pkg:cargo/bitnet-tryte@0.9.0
