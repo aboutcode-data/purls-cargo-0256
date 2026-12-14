@@ -1,4 +1,8 @@
 - pkg:cargo/tminus@0.1.0
+- pkg:cargo/tminus@0.10.0
+- pkg:cargo/tminus@0.10.1
+- pkg:cargo/tminus@0.10.2
+- pkg:cargo/tminus@0.10.3
 - pkg:cargo/tminus@0.2.0
 - pkg:cargo/tminus@0.3.0
 - pkg:cargo/tminus@0.3.1
