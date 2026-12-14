@@ -1,4 +1,5 @@
 - pkg:cargo/tsv_discover@0.10.0
+- pkg:cargo/tsv_discover@0.11.0
 - pkg:cargo/tsv_discover@0.8.0
 - pkg:cargo/tsv_discover@0.8.1
 - pkg:cargo/tsv_discover@0.9.0
