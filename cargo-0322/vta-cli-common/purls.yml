@@ -138,6 +138,7 @@
 - pkg:cargo/vta-cli-common@0.80.0
 - pkg:cargo/vta-cli-common@0.81.0
 - pkg:cargo/vta-cli-common@0.82.0
+- pkg:cargo/vta-cli-common@0.83.0
 - pkg:cargo/vta-cli-common@0.9.0
 - pkg:cargo/vta-cli-common@0.9.4
 - pkg:cargo/vta-cli-common@0.9.5
