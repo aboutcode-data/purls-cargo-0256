@@ -6,6 +6,7 @@
 - pkg:cargo/sz-orm-n1-lint@10.13.5
 - pkg:cargo/sz-orm-n1-lint@10.6.0
 - pkg:cargo/sz-orm-n1-lint@10.7.0
+- pkg:cargo/sz-orm-n1-lint@11.0.0
 - pkg:cargo/sz-orm-n1-lint@4.6.0
 - pkg:cargo/sz-orm-n1-lint@4.7.0
 - pkg:cargo/sz-orm-n1-lint@4.9.0
