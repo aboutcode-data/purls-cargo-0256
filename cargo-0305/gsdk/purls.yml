@@ -56,3 +56,4 @@
 - pkg:cargo/gsdk@1.9.2
 - pkg:cargo/gsdk@2.0.0
 - pkg:cargo/gsdk@2.0.0-pre.1
+- pkg:cargo/gsdk@2.2.1
