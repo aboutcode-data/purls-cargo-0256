@@ -1,1 +1,4 @@
 - pkg:cargo/google-play-billing@0.1.0
+- pkg:cargo/google-play-billing@0.1.1
+- pkg:cargo/google-play-billing@0.1.2
+- pkg:cargo/google-play-billing@0.1.3
