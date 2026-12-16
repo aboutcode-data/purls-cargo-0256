@@ -50,3 +50,6 @@
 - pkg:cargo/russell_stat@5.5.0
 - pkg:cargo/russell_stat@5.6.0
 - pkg:cargo/russell_stat@5.8.0
+- pkg:cargo/russell_stat@5.8.1
+- pkg:cargo/russell_stat@6.0.0
+- pkg:cargo/russell_stat@6.1.0
