@@ -29,7 +29,13 @@
 - pkg:cargo/rustploy-gui@0.1.123
 - pkg:cargo/rustploy-gui@0.1.124
 - pkg:cargo/rustploy-gui@0.1.125
+- pkg:cargo/rustploy-gui@0.1.126
+- pkg:cargo/rustploy-gui@0.1.127
+- pkg:cargo/rustploy-gui@0.1.128
+- pkg:cargo/rustploy-gui@0.1.129
 - pkg:cargo/rustploy-gui@0.1.13
+- pkg:cargo/rustploy-gui@0.1.130
+- pkg:cargo/rustploy-gui@0.1.131
 - pkg:cargo/rustploy-gui@0.1.14
 - pkg:cargo/rustploy-gui@0.1.19
 - pkg:cargo/rustploy-gui@0.1.2
