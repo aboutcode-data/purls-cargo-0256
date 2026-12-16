@@ -27,3 +27,6 @@
 - pkg:cargo/rusqlite_orm_macros@3.2.0
 - pkg:cargo/rusqlite_orm_macros@3.3.0
 - pkg:cargo/rusqlite_orm_macros@3.4.0
+- pkg:cargo/rusqlite_orm_macros@3.5.0
+- pkg:cargo/rusqlite_orm_macros@3.6.0
+- pkg:cargo/rusqlite_orm_macros@3.6.1
