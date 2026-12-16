@@ -6,3 +6,6 @@
 - pkg:cargo/xgpui-ios@2.0.1
 - pkg:cargo/xgpui-ios@3.0.0
 - pkg:cargo/xgpui-ios@4.0.0
+- pkg:cargo/xgpui-ios@5.0.0
+- pkg:cargo/xgpui-ios@6.0.0
+- pkg:cargo/xgpui-ios@7.0.0
