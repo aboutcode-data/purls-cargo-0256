@@ -1,3 +1,4 @@
 - pkg:cargo/rust-analyzer-mcp-server@0.0.0
 - pkg:cargo/rust-analyzer-mcp-server@0.1.11
 - pkg:cargo/rust-analyzer-mcp-server@0.2.3
+- pkg:cargo/rust-analyzer-mcp-server@0.3.0
