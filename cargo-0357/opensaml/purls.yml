@@ -20,3 +20,5 @@
 - pkg:cargo/opensaml@0.8.2
 - pkg:cargo/opensaml@0.8.3
 - pkg:cargo/opensaml@0.8.4
+- pkg:cargo/opensaml@0.8.5
+- pkg:cargo/opensaml@0.9.0
