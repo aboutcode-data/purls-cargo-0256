@@ -12,6 +12,10 @@
 - pkg:cargo/zurix@0.2.2
 - pkg:cargo/zurix@0.2.20
 - pkg:cargo/zurix@0.2.21
+- pkg:cargo/zurix@0.2.22
+- pkg:cargo/zurix@0.2.23
+- pkg:cargo/zurix@0.2.25
+- pkg:cargo/zurix@0.2.26
 - pkg:cargo/zurix@0.2.3
 - pkg:cargo/zurix@0.2.4
 - pkg:cargo/zurix@0.2.7
