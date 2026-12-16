@@ -1,6 +1,7 @@
 - pkg:cargo/ruda-tensor-tch@0.21.0
 - pkg:cargo/ruda-tensor-tch@0.21.1
 - pkg:cargo/ruda-tensor-tch@0.21.10
+- pkg:cargo/ruda-tensor-tch@0.21.100
 - pkg:cargo/ruda-tensor-tch@0.21.11
 - pkg:cargo/ruda-tensor-tch@0.21.12
 - pkg:cargo/ruda-tensor-tch@0.21.13
