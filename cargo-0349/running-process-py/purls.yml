@@ -26,6 +26,7 @@
 - pkg:cargo/running-process-py@4.10.2
 - pkg:cargo/running-process-py@4.10.20
 - pkg:cargo/running-process-py@4.10.21
+- pkg:cargo/running-process-py@4.10.22
 - pkg:cargo/running-process-py@4.10.3
 - pkg:cargo/running-process-py@4.10.4
 - pkg:cargo/running-process-py@4.10.5
