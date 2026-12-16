@@ -217,6 +217,16 @@
 - pkg:cargo/mig-assembly@0.54.2
 - pkg:cargo/mig-assembly@0.55.0
 - pkg:cargo/mig-assembly@0.55.1
+- pkg:cargo/mig-assembly@0.55.2
+- pkg:cargo/mig-assembly@0.55.3
+- pkg:cargo/mig-assembly@0.55.4
+- pkg:cargo/mig-assembly@0.56.0
+- pkg:cargo/mig-assembly@0.56.1
+- pkg:cargo/mig-assembly@0.56.2
+- pkg:cargo/mig-assembly@0.56.3
+- pkg:cargo/mig-assembly@0.56.4
+- pkg:cargo/mig-assembly@0.56.5
+- pkg:cargo/mig-assembly@0.56.6
 - pkg:cargo/mig-assembly@0.6.0
 - pkg:cargo/mig-assembly@0.7.0
 - pkg:cargo/mig-assembly@0.8.0
