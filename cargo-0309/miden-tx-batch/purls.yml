@@ -24,3 +24,4 @@
 - pkg:cargo/miden-tx-batch@0.17.1
 - pkg:cargo/miden-tx-batch@0.18.0
 - pkg:cargo/miden-tx-batch@0.19.0
+- pkg:cargo/miden-tx-batch@1.0.0-rc.1
