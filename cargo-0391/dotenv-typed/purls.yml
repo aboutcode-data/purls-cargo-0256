@@ -6,3 +6,4 @@
 - pkg:cargo/dotenv-typed@11.4.2
 - pkg:cargo/dotenv-typed@11.5.0
 - pkg:cargo/dotenv-typed@11.6.0
+- pkg:cargo/dotenv-typed@11.7.0
