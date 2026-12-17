@@ -42,3 +42,4 @@
 - pkg:cargo/anise@0.9.6
 - pkg:cargo/anise@1.0.0-alpha
 - pkg:cargo/anise@1.0.0-beta
+- pkg:cargo/anise@1.0.0-rc
