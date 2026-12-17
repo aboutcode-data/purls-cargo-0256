@@ -1,1 +1,2 @@
 - pkg:cargo/runmat-analysis-distributed@0.7.1
+- pkg:cargo/runmat-analysis-distributed@0.7.5
