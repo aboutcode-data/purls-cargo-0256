@@ -271,6 +271,7 @@
 - pkg:cargo/vtcode-core@0.190.0
 - pkg:cargo/vtcode-core@0.191.0
 - pkg:cargo/vtcode-core@0.191.1
+- pkg:cargo/vtcode-core@0.192.0
 - pkg:cargo/vtcode-core@0.20.0
 - pkg:cargo/vtcode-core@0.20.1
 - pkg:cargo/vtcode-core@0.20.10
