@@ -28,3 +28,5 @@
 - pkg:cargo/miden-node-tracing-macro@0.18.4
 - pkg:cargo/miden-node-tracing-macro@0.18.5
 - pkg:cargo/miden-node-tracing-macro@1.0.0-alpha.1
+- pkg:cargo/miden-node-tracing-macro@1.0.0-alpha.2
+- pkg:cargo/miden-node-tracing-macro@1.0.0-alpha.3
