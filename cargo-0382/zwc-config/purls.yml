@@ -1,6 +1,8 @@
 - pkg:cargo/zwc-config@0.2.0
 - pkg:cargo/zwc-config@0.2.27
+- pkg:cargo/zwc-config@0.2.28
 - pkg:cargo/zwc-config@0.2.4
 - pkg:cargo/zwc-config@0.2.5
+- pkg:cargo/zwc-config@0.2.6
 - pkg:cargo/zwc-config@0.2.7
 - pkg:cargo/zwc-config@0.2.8
