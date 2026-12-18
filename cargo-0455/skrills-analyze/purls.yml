@@ -1,3 +1,4 @@
+- pkg:cargo/skrills-analyze@0.10.0
 - pkg:cargo/skrills-analyze@0.3.4
 - pkg:cargo/skrills-analyze@0.4.0
 - pkg:cargo/skrills-analyze@0.4.10
@@ -28,3 +29,5 @@
 - pkg:cargo/skrills-analyze@0.8.0
 - pkg:cargo/skrills-analyze@0.8.1
 - pkg:cargo/skrills-analyze@0.8.2
+- pkg:cargo/skrills-analyze@0.9.0
+- pkg:cargo/skrills-analyze@0.9.1
