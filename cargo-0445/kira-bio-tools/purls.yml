@@ -3,6 +3,7 @@
 - pkg:cargo/kira-bio-tools@0.11.0
 - pkg:cargo/kira-bio-tools@0.12.0
 - pkg:cargo/kira-bio-tools@0.12.1
+- pkg:cargo/kira-bio-tools@0.12.2
 - pkg:cargo/kira-bio-tools@0.6.2
 - pkg:cargo/kira-bio-tools@0.6.3
 - pkg:cargo/kira-bio-tools@0.7.0
