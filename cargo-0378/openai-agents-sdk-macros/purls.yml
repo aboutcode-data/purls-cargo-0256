@@ -18,6 +18,7 @@
 - pkg:cargo/openai-agents-sdk-macros@0.24.2
 - pkg:cargo/openai-agents-sdk-macros@0.24.3
 - pkg:cargo/openai-agents-sdk-macros@0.24.4
+- pkg:cargo/openai-agents-sdk-macros@0.27.0
 - pkg:cargo/openai-agents-sdk-macros@0.3.0
 - pkg:cargo/openai-agents-sdk-macros@0.4.0
 - pkg:cargo/openai-agents-sdk-macros@0.5.0
