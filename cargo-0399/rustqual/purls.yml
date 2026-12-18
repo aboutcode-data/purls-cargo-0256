@@ -34,3 +34,6 @@
 - pkg:cargo/rustqual@1.8.1
 - pkg:cargo/rustqual@1.8.2
 - pkg:cargo/rustqual@1.8.3
+- pkg:cargo/rustqual@1.9.0
+- pkg:cargo/rustqual@1.9.1
+- pkg:cargo/rustqual@1.9.2
