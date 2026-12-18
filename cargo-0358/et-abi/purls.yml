@@ -13,3 +13,4 @@
 - pkg:cargo/et-abi@0.6.1
 - pkg:cargo/et-abi@0.6.2
 - pkg:cargo/et-abi@0.6.3
+- pkg:cargo/et-abi@0.7.0
