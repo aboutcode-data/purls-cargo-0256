@@ -1,1 +1,2 @@
 - pkg:cargo/rustls-provider-test@0.0.0
+- pkg:cargo/rustls-provider-test@0.24.0-dev.4
