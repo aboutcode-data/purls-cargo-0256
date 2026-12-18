@@ -65,6 +65,7 @@
 - pkg:cargo/flyteidl2@2.0.58
 - pkg:cargo/flyteidl2@2.0.59
 - pkg:cargo/flyteidl2@2.0.6
+- pkg:cargo/flyteidl2@2.0.60
 - pkg:cargo/flyteidl2@2.0.7
 - pkg:cargo/flyteidl2@2.0.8
 - pkg:cargo/flyteidl2@2.0.9
