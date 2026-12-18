@@ -146,3 +146,4 @@
 - pkg:cargo/rusty_lr_parser@4.8.0
 - pkg:cargo/rusty_lr_parser@4.9.0
 - pkg:cargo/rusty_lr_parser@4.9.1
+- pkg:cargo/rusty_lr_parser@5.0.0
