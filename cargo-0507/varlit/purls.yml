@@ -4,3 +4,5 @@
 - pkg:cargo/varlit@0.13.2
 - pkg:cargo/varlit@0.13.3
 - pkg:cargo/varlit@0.13.4
+- pkg:cargo/varlit@0.13.5
+- pkg:cargo/varlit@0.13.6
