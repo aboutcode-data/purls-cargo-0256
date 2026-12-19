@@ -1,3 +1,10 @@
 - pkg:cargo/ccvcslib@0.7.1
 - pkg:cargo/ccvcslib@0.7.2
 - pkg:cargo/ccvcslib@0.7.3
+- pkg:cargo/ccvcslib@1.0.0
+- pkg:cargo/ccvcslib@1.0.1
+- pkg:cargo/ccvcslib@1.0.2
+- pkg:cargo/ccvcslib@1.0.3
+- pkg:cargo/ccvcslib@1.0.4
+- pkg:cargo/ccvcslib@1.0.5
+- pkg:cargo/ccvcslib@1.0.6
