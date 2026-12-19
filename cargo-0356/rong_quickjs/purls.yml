@@ -13,3 +13,4 @@
 - pkg:cargo/rong_quickjs@0.7.1
 - pkg:cargo/rong_quickjs@0.8.0
 - pkg:cargo/rong_quickjs@0.9.0
+- pkg:cargo/rong_quickjs@0.9.1
