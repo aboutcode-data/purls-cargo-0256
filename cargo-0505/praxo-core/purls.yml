@@ -11,6 +11,7 @@
 - pkg:cargo/praxo-core@0.16.0
 - pkg:cargo/praxo-core@0.17.0
 - pkg:cargo/praxo-core@0.18.0
+- pkg:cargo/praxo-core@0.19.0
 - pkg:cargo/praxo-core@0.3.0
 - pkg:cargo/praxo-core@0.4.0
 - pkg:cargo/praxo-core@0.5.0
