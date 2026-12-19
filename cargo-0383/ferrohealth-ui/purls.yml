@@ -32,6 +32,8 @@
 - pkg:cargo/ferrohealth-ui@0.6.10
 - pkg:cargo/ferrohealth-ui@0.6.11
 - pkg:cargo/ferrohealth-ui@0.6.12
+- pkg:cargo/ferrohealth-ui@0.6.13
+- pkg:cargo/ferrohealth-ui@0.6.14
 - pkg:cargo/ferrohealth-ui@0.6.2
 - pkg:cargo/ferrohealth-ui@0.6.3
 - pkg:cargo/ferrohealth-ui@0.6.4
@@ -40,3 +42,4 @@
 - pkg:cargo/ferrohealth-ui@0.6.7
 - pkg:cargo/ferrohealth-ui@0.6.8
 - pkg:cargo/ferrohealth-ui@0.6.9
+- pkg:cargo/ferrohealth-ui@0.7.0
