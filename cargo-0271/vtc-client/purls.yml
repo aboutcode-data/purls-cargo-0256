@@ -93,6 +93,8 @@
 - pkg:cargo/vtc-client@0.65.0
 - pkg:cargo/vtc-client@0.66.0
 - pkg:cargo/vtc-client@0.67.0
+- pkg:cargo/vtc-client@0.68.0
+- pkg:cargo/vtc-client@0.69.0
 - pkg:cargo/vtc-client@0.7.0
 - pkg:cargo/vtc-client@0.7.1
 - pkg:cargo/vtc-client@0.7.2
@@ -101,6 +103,7 @@
 - pkg:cargo/vtc-client@0.7.5
 - pkg:cargo/vtc-client@0.7.6
 - pkg:cargo/vtc-client@0.7.7
+- pkg:cargo/vtc-client@0.70.0
 - pkg:cargo/vtc-client@0.8.0
 - pkg:cargo/vtc-client@0.8.1
 - pkg:cargo/vtc-client@0.9.0
