@@ -13,3 +13,4 @@
 - pkg:cargo/quepaxa@0.7.0
 - pkg:cargo/quepaxa@0.8.0
 - pkg:cargo/quepaxa@0.9.0
+- pkg:cargo/quepaxa@1.0.0-rc.3
