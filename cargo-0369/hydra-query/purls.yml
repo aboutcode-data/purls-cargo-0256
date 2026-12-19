@@ -18,3 +18,4 @@
 - pkg:cargo/hydra-query@0.4.2
 - pkg:cargo/hydra-query@0.5.3
 - pkg:cargo/hydra-query@0.6.0
+- pkg:cargo/hydra-query@0.7.0
