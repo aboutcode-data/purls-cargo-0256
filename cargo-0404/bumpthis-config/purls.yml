@@ -6,3 +6,4 @@
 - pkg:cargo/bumpthis-config@0.6.8
 - pkg:cargo/bumpthis-config@0.7.0
 - pkg:cargo/bumpthis-config@0.7.1
+- pkg:cargo/bumpthis-config@0.8.0
