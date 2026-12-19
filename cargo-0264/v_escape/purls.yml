@@ -43,3 +43,4 @@
 - pkg:cargo/v_escape@0.9.3
 - pkg:cargo/v_escape@0.9.4
 - pkg:cargo/v_escape@1.0.0
+- pkg:cargo/v_escape@1.1.0
