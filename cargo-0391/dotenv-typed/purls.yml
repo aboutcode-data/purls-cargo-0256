@@ -9,3 +9,4 @@
 - pkg:cargo/dotenv-typed@11.7.0
 - pkg:cargo/dotenv-typed@11.8.0
 - pkg:cargo/dotenv-typed@12.0.0
+- pkg:cargo/dotenv-typed@12.1.0
