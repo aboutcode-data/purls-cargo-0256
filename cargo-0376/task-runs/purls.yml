@@ -1,3 +1,4 @@
+- pkg:cargo/task-runs@0.10.0
 - pkg:cargo/task-runs@0.8.16
 - pkg:cargo/task-runs@0.8.20
 - pkg:cargo/task-runs@0.8.21
