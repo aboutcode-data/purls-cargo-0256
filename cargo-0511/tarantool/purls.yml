@@ -17,6 +17,8 @@
 - pkg:cargo/tarantool@10.0.0
 - pkg:cargo/tarantool@10.1.0
 - pkg:cargo/tarantool@11.0.0
+- pkg:cargo/tarantool@11.1.0
+- pkg:cargo/tarantool@12.0.0
 - pkg:cargo/tarantool@2.0.0
 - pkg:cargo/tarantool@3.0.0
 - pkg:cargo/tarantool@3.0.1
