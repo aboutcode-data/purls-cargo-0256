@@ -2,3 +2,4 @@
 - pkg:cargo/hyperion-photon-mc@0.4.2
 - pkg:cargo/hyperion-photon-mc@0.4.8
 - pkg:cargo/hyperion-photon-mc@0.5.0
+- pkg:cargo/hyperion-photon-mc@0.6.0
