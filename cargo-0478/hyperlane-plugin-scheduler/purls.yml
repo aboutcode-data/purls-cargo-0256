@@ -13,3 +13,4 @@
 - pkg:cargo/hyperlane-plugin-scheduler@23.8.0
 - pkg:cargo/hyperlane-plugin-scheduler@23.9.0
 - pkg:cargo/hyperlane-plugin-scheduler@24.0.0
+- pkg:cargo/hyperlane-plugin-scheduler@24.0.1
