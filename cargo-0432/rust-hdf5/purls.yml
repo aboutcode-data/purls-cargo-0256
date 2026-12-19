@@ -62,3 +62,4 @@
 - pkg:cargo/rust-hdf5@0.8.4
 - pkg:cargo/rust-hdf5@0.8.5
 - pkg:cargo/rust-hdf5@0.8.6
+- pkg:cargo/rust-hdf5@0.8.7
