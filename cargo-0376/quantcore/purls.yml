@@ -4,3 +4,4 @@
 - pkg:cargo/quantcore@0.2.3
 - pkg:cargo/quantcore@0.2.4
 - pkg:cargo/quantcore@0.2.5
+- pkg:cargo/quantcore@1.0.0
