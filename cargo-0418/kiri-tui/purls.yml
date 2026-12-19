@@ -1,3 +1,5 @@
+- pkg:cargo/kiri-tui@0.10.0
+- pkg:cargo/kiri-tui@0.11.0
 - pkg:cargo/kiri-tui@0.6.0
 - pkg:cargo/kiri-tui@0.7.0
 - pkg:cargo/kiri-tui@0.8.0
