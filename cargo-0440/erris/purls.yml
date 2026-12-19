@@ -12,3 +12,5 @@
 - pkg:cargo/erris@4.0.0
 - pkg:cargo/erris@4.1.0
 - pkg:cargo/erris@4.2.0
+- pkg:cargo/erris@4.3.0
+- pkg:cargo/erris@4.3.1
