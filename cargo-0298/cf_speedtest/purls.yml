@@ -1,3 +1,5 @@
+- pkg:cargo/cf_speedtest@0.10.0
+- pkg:cargo/cf_speedtest@0.10.1
 - pkg:cargo/cf_speedtest@0.4.5
 - pkg:cargo/cf_speedtest@0.4.6
 - pkg:cargo/cf_speedtest@0.4.7
