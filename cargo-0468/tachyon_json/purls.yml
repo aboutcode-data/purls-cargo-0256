@@ -1,2 +1,4 @@
 - pkg:cargo/tachyon_json@1.0.0
 - pkg:cargo/tachyon_json@1.0.1
+- pkg:cargo/tachyon_json@2.0.0
+- pkg:cargo/tachyon_json@2.1.0
