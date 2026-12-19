@@ -5,3 +5,4 @@
 - pkg:cargo/ristretto_java@0.34.0
 - pkg:cargo/ristretto_java@0.35.0
 - pkg:cargo/ristretto_java@0.36.0
+- pkg:cargo/ristretto_java@0.37.0
