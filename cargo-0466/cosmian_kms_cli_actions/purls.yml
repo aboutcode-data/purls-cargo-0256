@@ -9,3 +9,4 @@
 - pkg:cargo/cosmian_kms_cli_actions@5.27.0
 - pkg:cargo/cosmian_kms_cli_actions@5.28.0
 - pkg:cargo/cosmian_kms_cli_actions@5.30.0
+- pkg:cargo/cosmian_kms_cli_actions@5.31.0
