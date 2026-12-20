@@ -4,6 +4,8 @@
 - pkg:cargo/npdatetime@0.2.10-beta
 - pkg:cargo/npdatetime@0.2.11
 - pkg:cargo/npdatetime@0.2.11-beta
+- pkg:cargo/npdatetime@0.2.11-p0
+- pkg:cargo/npdatetime@0.2.12
 - pkg:cargo/npdatetime@0.2.2
 - pkg:cargo/npdatetime@0.2.3
 - pkg:cargo/npdatetime@0.2.4
