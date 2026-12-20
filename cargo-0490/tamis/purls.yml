@@ -23,6 +23,7 @@
 - pkg:cargo/tamis@0.24.16
 - pkg:cargo/tamis@0.24.17
 - pkg:cargo/tamis@0.24.18
+- pkg:cargo/tamis@0.24.19
 - pkg:cargo/tamis@0.24.2
 - pkg:cargo/tamis@0.24.3
 - pkg:cargo/tamis@0.24.5

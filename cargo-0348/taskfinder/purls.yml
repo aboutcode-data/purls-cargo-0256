@@ -21,6 +21,7 @@
 - pkg:cargo/taskfinder@2.19.0
 - pkg:cargo/taskfinder@2.2.0
 - pkg:cargo/taskfinder@2.2.1
+- pkg:cargo/taskfinder@2.20.0
 - pkg:cargo/taskfinder@2.3.0
 - pkg:cargo/taskfinder@2.4.0
 - pkg:cargo/taskfinder@2.4.1
