@@ -64,6 +64,7 @@
 - pkg:cargo/binstalk-downloader@0.14.2
 - pkg:cargo/binstalk-downloader@0.15.0
 - pkg:cargo/binstalk-downloader@0.16.0
+- pkg:cargo/binstalk-downloader@0.17.0
 - pkg:cargo/binstalk-downloader@0.2.0
 - pkg:cargo/binstalk-downloader@0.3.0
 - pkg:cargo/binstalk-downloader@0.3.1
