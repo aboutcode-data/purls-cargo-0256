@@ -23,6 +23,7 @@
 - pkg:cargo/google-cloud-gax-internal@0.7.20
 - pkg:cargo/google-cloud-gax-internal@0.7.21
 - pkg:cargo/google-cloud-gax-internal@0.7.22
+- pkg:cargo/google-cloud-gax-internal@0.7.23
 - pkg:cargo/google-cloud-gax-internal@0.7.3
 - pkg:cargo/google-cloud-gax-internal@0.7.4
 - pkg:cargo/google-cloud-gax-internal@0.7.5
