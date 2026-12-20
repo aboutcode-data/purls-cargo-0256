@@ -19,4 +19,5 @@
 - pkg:cargo/lns-image-cache@0.138.0
 - pkg:cargo/lns-image-cache@0.139.0
 - pkg:cargo/lns-image-cache@0.140.0
+- pkg:cargo/lns-image-cache@0.141.0
 - pkg:cargo/lns-image-cache@0.4.0
