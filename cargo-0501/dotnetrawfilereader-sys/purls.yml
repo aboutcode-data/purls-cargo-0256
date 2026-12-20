@@ -29,3 +29,4 @@
 - pkg:cargo/dotnetrawfilereader-sys@0.8.5
 - pkg:cargo/dotnetrawfilereader-sys@0.8.6
 - pkg:cargo/dotnetrawfilereader-sys@0.8.7
+- pkg:cargo/dotnetrawfilereader-sys@0.9.0
