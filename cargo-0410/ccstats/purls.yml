@@ -6,6 +6,7 @@
 - pkg:cargo/ccstats@0.11.0
 - pkg:cargo/ccstats@0.11.1
 - pkg:cargo/ccstats@0.12.0
+- pkg:cargo/ccstats@0.13.0
 - pkg:cargo/ccstats@0.2.10
 - pkg:cargo/ccstats@0.2.11
 - pkg:cargo/ccstats@0.2.12
