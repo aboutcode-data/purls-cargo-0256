@@ -34,6 +34,8 @@
 - pkg:cargo/snapfire_fsr_host@0.28.0
 - pkg:cargo/snapfire_fsr_host@0.29.0
 - pkg:cargo/snapfire_fsr_host@0.30.0
+- pkg:cargo/snapfire_fsr_host@0.31.0
+- pkg:cargo/snapfire_fsr_host@0.31.1
 - pkg:cargo/snapfire_fsr_host@0.5.0
 - pkg:cargo/snapfire_fsr_host@0.6.0
 - pkg:cargo/snapfire_fsr_host@0.7.0
