@@ -324,6 +324,8 @@
 - pkg:cargo/vtcode-commons@0.191.1
 - pkg:cargo/vtcode-commons@0.192.0
 - pkg:cargo/vtcode-commons@0.192.1
+- pkg:cargo/vtcode-commons@0.192.2
+- pkg:cargo/vtcode-commons@0.192.3
 - pkg:cargo/vtcode-commons@0.30.7
 - pkg:cargo/vtcode-commons@0.31.0
 - pkg:cargo/vtcode-commons@0.33.0
