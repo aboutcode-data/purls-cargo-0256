@@ -74,6 +74,7 @@
 - pkg:cargo/combine@4.5.2
 - pkg:cargo/combine@4.6.0
 - pkg:cargo/combine@4.6.1
+- pkg:cargo/combine@4.6.10
 - pkg:cargo/combine@4.6.2
 - pkg:cargo/combine@4.6.3
 - pkg:cargo/combine@4.6.4
