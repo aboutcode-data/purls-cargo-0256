@@ -7,3 +7,4 @@
 - pkg:cargo/taskfast-codegen@2.1.0
 - pkg:cargo/taskfast-codegen@3.0.0
 - pkg:cargo/taskfast-codegen@3.0.1
+- pkg:cargo/taskfast-codegen@3.1.0
