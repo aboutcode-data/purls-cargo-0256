@@ -166,3 +166,4 @@
 - pkg:cargo/vti-common@0.9.1
 - pkg:cargo/vti-common@0.90.0
 - pkg:cargo/vti-common@0.91.0
+- pkg:cargo/vti-common@0.92.0
