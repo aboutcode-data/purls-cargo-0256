@@ -40,6 +40,7 @@
 - pkg:cargo/dom_query@0.3.5
 - pkg:cargo/dom_query@0.3.6
 - pkg:cargo/dom_query@0.30.0
+- pkg:cargo/dom_query@0.30.1
 - pkg:cargo/dom_query@0.4.0
 - pkg:cargo/dom_query@0.4.1
 - pkg:cargo/dom_query@0.4.2
