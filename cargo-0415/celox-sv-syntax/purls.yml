@@ -3,3 +3,5 @@
 - pkg:cargo/celox-sv-syntax@0.13.0
 - pkg:cargo/celox-sv-syntax@0.14.0
 - pkg:cargo/celox-sv-syntax@0.15.0
+- pkg:cargo/celox-sv-syntax@0.16.0
+- pkg:cargo/celox-sv-syntax@0.16.1
