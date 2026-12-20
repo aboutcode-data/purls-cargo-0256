@@ -30,3 +30,11 @@
 - pkg:cargo/cortexkit-bus-client@0.5.1
 - pkg:cargo/cortexkit-bus-client@0.5.2
 - pkg:cargo/cortexkit-bus-client@0.5.3
+- pkg:cargo/cortexkit-bus-client@0.5.4
+- pkg:cargo/cortexkit-bus-client@0.5.5
+- pkg:cargo/cortexkit-bus-client@0.5.6
+- pkg:cargo/cortexkit-bus-client@0.6.0
+- pkg:cargo/cortexkit-bus-client@0.6.1
+- pkg:cargo/cortexkit-bus-client@0.6.2
+- pkg:cargo/cortexkit-bus-client@0.7.0
+- pkg:cargo/cortexkit-bus-client@0.7.1
