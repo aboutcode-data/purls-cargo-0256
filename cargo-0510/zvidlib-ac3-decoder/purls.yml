@@ -1,5 +1,11 @@
 - pkg:cargo/zvidlib-ac3-decoder@0.5.1000
 - pkg:cargo/zvidlib-ac3-decoder@0.5.1001
+- pkg:cargo/zvidlib-ac3-decoder@0.5.1005
+- pkg:cargo/zvidlib-ac3-decoder@0.5.1007
+- pkg:cargo/zvidlib-ac3-decoder@0.5.1008
+- pkg:cargo/zvidlib-ac3-decoder@0.5.1010
+- pkg:cargo/zvidlib-ac3-decoder@0.5.1011
+- pkg:cargo/zvidlib-ac3-decoder@0.5.1015
 - pkg:cargo/zvidlib-ac3-decoder@0.5.967
 - pkg:cargo/zvidlib-ac3-decoder@0.5.969
 - pkg:cargo/zvidlib-ac3-decoder@0.5.970
