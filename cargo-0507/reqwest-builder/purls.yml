@@ -4,3 +4,4 @@
 - pkg:cargo/reqwest-builder@0.2.2
 - pkg:cargo/reqwest-builder@0.2.3
 - pkg:cargo/reqwest-builder@0.2.4
+- pkg:cargo/reqwest-builder@0.3.0
