@@ -1,1 +1,4 @@
 - pkg:cargo/reylo-engine-sqlserver@0.11.0
+- pkg:cargo/reylo-engine-sqlserver@0.11.1
+- pkg:cargo/reylo-engine-sqlserver@0.12.0
+- pkg:cargo/reylo-engine-sqlserver@0.13.0
