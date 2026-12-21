@@ -1,2 +1,4 @@
 - pkg:cargo/sdl3-sound-sys@0.6.0%2BSDL-sound-3.2.0
 - pkg:cargo/sdl3-sound-sys@0.7.0%2BSDL-sound-3.2.0
+- pkg:cargo/sdl3-sound-sys@0.7.1%2BSDL-sound-3.2.0
+- pkg:cargo/sdl3-sound-sys@0.8.0-pre-0%2BSDL-sound-3.2.0

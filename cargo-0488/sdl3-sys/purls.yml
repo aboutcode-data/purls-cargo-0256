@@ -54,3 +54,4 @@
 - pkg:cargo/sdl3-sys@0.7.2%2BSDL-3.4.18
 - pkg:cargo/sdl3-sys@0.7.3%2BSDL-3.4.20
 - pkg:cargo/sdl3-sys@0.7.4%2BSDL-3.4.22
+- pkg:cargo/sdl3-sys@0.8.0-pre-0%2BSDL-3.5.2-preview
