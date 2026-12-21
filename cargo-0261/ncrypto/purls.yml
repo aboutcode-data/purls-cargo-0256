@@ -1,3 +1,4 @@
 - pkg:cargo/ncrypto@1.0.0
 - pkg:cargo/ncrypto@2.0.0
 - pkg:cargo/ncrypto@2.0.1
+- pkg:cargo/ncrypto@2.0.2
