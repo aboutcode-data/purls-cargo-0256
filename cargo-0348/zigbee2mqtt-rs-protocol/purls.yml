@@ -8,3 +8,4 @@
 - pkg:cargo/zigbee2mqtt-rs-protocol@0.2.2
 - pkg:cargo/zigbee2mqtt-rs-protocol@0.3.0
 - pkg:cargo/zigbee2mqtt-rs-protocol@0.3.1
+- pkg:cargo/zigbee2mqtt-rs-protocol@0.3.2
