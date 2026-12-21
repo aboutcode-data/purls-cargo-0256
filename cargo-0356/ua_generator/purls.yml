@@ -103,3 +103,5 @@
 - pkg:cargo/ua_generator@0.5.91
 - pkg:cargo/ua_generator@0.5.92
 - pkg:cargo/ua_generator@0.5.93
+- pkg:cargo/ua_generator@0.5.94
+- pkg:cargo/ua_generator@0.5.95
