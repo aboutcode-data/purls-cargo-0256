@@ -11,7 +11,10 @@
 - pkg:cargo/revault_migration@0.0.5
 - pkg:cargo/revault_migration@0.0.55
 - pkg:cargo/revault_migration@0.0.57
+- pkg:cargo/revault_migration@0.0.58
+- pkg:cargo/revault_migration@0.0.59
 - pkg:cargo/revault_migration@0.0.6
+- pkg:cargo/revault_migration@0.0.64
 - pkg:cargo/revault_migration@0.0.7
 - pkg:cargo/revault_migration@0.0.8
 - pkg:cargo/revault_migration@0.0.9
