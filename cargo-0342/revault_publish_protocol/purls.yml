@@ -12,3 +12,6 @@
 - pkg:cargo/revault_publish_protocol@0.0.51
 - pkg:cargo/revault_publish_protocol@0.0.60
 - pkg:cargo/revault_publish_protocol@0.0.62
+- pkg:cargo/revault_publish_protocol@0.0.63
+- pkg:cargo/revault_publish_protocol@0.0.64
+- pkg:cargo/revault_publish_protocol@0.0.69
