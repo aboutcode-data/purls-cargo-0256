@@ -5,6 +5,7 @@
 - pkg:cargo/regex-mel@0.10.4
 - pkg:cargo/regex-mel@0.11.0
 - pkg:cargo/regex-mel@0.11.1
+- pkg:cargo/regex-mel@0.11.2
 - pkg:cargo/regex-mel@0.7.0
 - pkg:cargo/regex-mel@0.7.0-rc1
 - pkg:cargo/regex-mel@0.7.1
