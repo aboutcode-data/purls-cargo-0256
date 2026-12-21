@@ -6,3 +6,5 @@
 - pkg:cargo/willbooster-tree-sitter-zsh@3.0.0
 - pkg:cargo/willbooster-tree-sitter-zsh@4.0.0
 - pkg:cargo/willbooster-tree-sitter-zsh@4.0.1
+- pkg:cargo/willbooster-tree-sitter-zsh@4.0.2
+- pkg:cargo/willbooster-tree-sitter-zsh@4.0.3
