@@ -1,3 +1,6 @@
+- pkg:cargo/ankurah-storage-common@0.10.0
+- pkg:cargo/ankurah-storage-common@0.10.1
+- pkg:cargo/ankurah-storage-common@0.10.2
 - pkg:cargo/ankurah-storage-common@0.6.0
 - pkg:cargo/ankurah-storage-common@0.6.1
 - pkg:cargo/ankurah-storage-common@0.6.2
