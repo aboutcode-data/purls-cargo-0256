@@ -1,2 +1,4 @@
 - pkg:cargo/arcium-url-fetch@0.15.0
 - pkg:cargo/arcium-url-fetch@0.16.0
+- pkg:cargo/arcium-url-fetch@0.20.0-rc.1
+- pkg:cargo/arcium-url-fetch@0.20.0-rc.2
