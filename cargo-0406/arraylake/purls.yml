@@ -16,6 +16,8 @@
 - pkg:cargo/arraylake@0.15.1
 - pkg:cargo/arraylake@0.15.2
 - pkg:cargo/arraylake@0.16.0
+- pkg:cargo/arraylake@0.16.2
+- pkg:cargo/arraylake@0.16.3
 - pkg:cargo/arraylake@0.2.0
 - pkg:cargo/arraylake@0.3.0
 - pkg:cargo/arraylake@0.3.1
