@@ -45,6 +45,7 @@
 - pkg:cargo/appcui@0.5.13
 - pkg:cargo/appcui@0.5.14
 - pkg:cargo/appcui@0.5.15
+- pkg:cargo/appcui@0.5.16
 - pkg:cargo/appcui@0.5.2
 - pkg:cargo/appcui@0.5.3
 - pkg:cargo/appcui@0.5.4
