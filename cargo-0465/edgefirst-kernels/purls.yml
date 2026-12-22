@@ -3,3 +3,4 @@
 - pkg:cargo/edgefirst-kernels@0.40.0
 - pkg:cargo/edgefirst-kernels@0.41.0
 - pkg:cargo/edgefirst-kernels@0.42.0
+- pkg:cargo/edgefirst-kernels@0.42.1
