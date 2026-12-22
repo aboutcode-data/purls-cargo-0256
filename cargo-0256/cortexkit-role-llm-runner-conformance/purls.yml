@@ -222,7 +222,14 @@
 - pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.45
 - pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.46
 - pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.47
+- pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.48
+- pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.49
 - pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.5
+- pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.50
+- pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.51
+- pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.52
+- pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.57
+- pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.58
 - pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.6
 - pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.7
 - pkg:cargo/cortexkit-role-llm-runner-conformance@0.19.8
