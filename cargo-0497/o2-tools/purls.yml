@@ -24,6 +24,8 @@
 - pkg:cargo/o2-tools@0.1.7
 - pkg:cargo/o2-tools@0.1.8
 - pkg:cargo/o2-tools@0.1.9
+- pkg:cargo/o2-tools@0.10.0-rc1
+- pkg:cargo/o2-tools@0.10.0-rc2
 - pkg:cargo/o2-tools@0.2.0
 - pkg:cargo/o2-tools@0.2.1
 - pkg:cargo/o2-tools@0.2.1-rc
