@@ -16,3 +16,4 @@
 - pkg:cargo/arvalez-target-typescript@2.3.0
 - pkg:cargo/arvalez-target-typescript@2.4.0
 - pkg:cargo/arvalez-target-typescript@2.5.0
+- pkg:cargo/arvalez-target-typescript@2.6.0

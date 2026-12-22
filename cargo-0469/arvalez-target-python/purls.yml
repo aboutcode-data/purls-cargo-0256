@@ -16,3 +16,4 @@
 - pkg:cargo/arvalez-target-python@2.3.0
 - pkg:cargo/arvalez-target-python@2.4.0
 - pkg:cargo/arvalez-target-python@2.5.0
+- pkg:cargo/arvalez-target-python@2.6.0
