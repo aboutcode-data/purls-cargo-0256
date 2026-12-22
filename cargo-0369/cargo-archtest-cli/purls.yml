@@ -11,3 +11,6 @@
 - pkg:cargo/cargo-archtest-cli@0.1.9
 - pkg:cargo/cargo-archtest-cli@0.2.2
 - pkg:cargo/cargo-archtest-cli@0.2.3
+- pkg:cargo/cargo-archtest-cli@0.2.4
+- pkg:cargo/cargo-archtest-cli@0.2.5
+- pkg:cargo/cargo-archtest-cli@0.2.6
