@@ -3,3 +3,5 @@
 - pkg:cargo/sk-gamepad@0.12.0
 - pkg:cargo/sk-gamepad@0.13.0
 - pkg:cargo/sk-gamepad@0.14.0
+- pkg:cargo/sk-gamepad@0.14.1
+- pkg:cargo/sk-gamepad@0.14.2
