@@ -4,3 +4,4 @@
 - pkg:cargo/gunnar-ssh@4.0.0
 - pkg:cargo/gunnar-ssh@5.0.0
 - pkg:cargo/gunnar-ssh@6.0.0
+- pkg:cargo/gunnar-ssh@7.0.0
