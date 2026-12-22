@@ -50,3 +50,8 @@
 - pkg:cargo/cargo-codspeed@4.7.0
 - pkg:cargo/cargo-codspeed@5.0.0
 - pkg:cargo/cargo-codspeed@5.0.1
+- pkg:cargo/cargo-codspeed@5.0.2
+- pkg:cargo/cargo-codspeed@5.0.3
+- pkg:cargo/cargo-codspeed@6.0.0
+- pkg:cargo/cargo-codspeed@6.1.0
+- pkg:cargo/cargo-codspeed@6.2.0
