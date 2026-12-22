@@ -62,3 +62,5 @@
 - pkg:cargo/camel-component-keycloak@0.70.0
 - pkg:cargo/camel-component-keycloak@0.71.0
 - pkg:cargo/camel-component-keycloak@0.72.0
+- pkg:cargo/camel-component-keycloak@0.73.0
+- pkg:cargo/camel-component-keycloak@0.74.0

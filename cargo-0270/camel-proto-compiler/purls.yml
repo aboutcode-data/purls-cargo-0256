@@ -68,6 +68,8 @@
 - pkg:cargo/camel-proto-compiler@0.70.0
 - pkg:cargo/camel-proto-compiler@0.71.0
 - pkg:cargo/camel-proto-compiler@0.72.0
+- pkg:cargo/camel-proto-compiler@0.73.0
+- pkg:cargo/camel-proto-compiler@0.74.0
 - pkg:cargo/camel-proto-compiler@0.8.0
 - pkg:cargo/camel-proto-compiler@0.8.1
 - pkg:cargo/camel-proto-compiler@0.8.2
