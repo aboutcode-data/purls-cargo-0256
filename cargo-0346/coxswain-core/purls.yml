@@ -121,3 +121,4 @@
 - pkg:cargo/coxswain-core@2.8.1
 - pkg:cargo/coxswain-core@2.8.2
 - pkg:cargo/coxswain-core@2.9.0
+- pkg:cargo/coxswain-core@3.0.0
