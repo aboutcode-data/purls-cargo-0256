@@ -4,3 +4,4 @@
 - pkg:cargo/cargo-mercury-cli@0.5.0
 - pkg:cargo/cargo-mercury-cli@0.5.1
 - pkg:cargo/cargo-mercury-cli@0.5.2
+- pkg:cargo/cargo-mercury-cli@0.5.3
