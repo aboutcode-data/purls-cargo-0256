@@ -160,3 +160,4 @@
 - pkg:cargo/glean@71.1.0
 - pkg:cargo/glean@71.2.0
 - pkg:cargo/glean@72.0.0
+- pkg:cargo/glean@72.1.1
