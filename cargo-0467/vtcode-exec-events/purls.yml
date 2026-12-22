@@ -321,6 +321,7 @@
 - pkg:cargo/vtcode-exec-events@0.192.2
 - pkg:cargo/vtcode-exec-events@0.192.3
 - pkg:cargo/vtcode-exec-events@0.192.4
+- pkg:cargo/vtcode-exec-events@0.193.0
 - pkg:cargo/vtcode-exec-events@0.31.0
 - pkg:cargo/vtcode-exec-events@0.33.0
 - pkg:cargo/vtcode-exec-events@0.33.1
