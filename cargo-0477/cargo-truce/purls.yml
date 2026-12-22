@@ -132,3 +132,6 @@
 - pkg:cargo/cargo-truce@6.2.0
 - pkg:cargo/cargo-truce@6.2.1
 - pkg:cargo/cargo-truce@6.3.0
+- pkg:cargo/cargo-truce@7.0.0
+- pkg:cargo/cargo-truce@7.0.1
+- pkg:cargo/cargo-truce@7.0.2
