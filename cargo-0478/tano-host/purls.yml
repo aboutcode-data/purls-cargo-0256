@@ -1,3 +1,5 @@
 - pkg:cargo/tano-host@0.21.0
 - pkg:cargo/tano-host@0.22.0
 - pkg:cargo/tano-host@0.22.1
+- pkg:cargo/tano-host@0.23.0
+- pkg:cargo/tano-host@0.23.1
