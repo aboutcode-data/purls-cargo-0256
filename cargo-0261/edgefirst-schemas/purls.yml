@@ -42,3 +42,4 @@
 - pkg:cargo/edgefirst-schemas@3.5.0
 - pkg:cargo/edgefirst-schemas@4.0.0
 - pkg:cargo/edgefirst-schemas@4.1.0
+- pkg:cargo/edgefirst-schemas@4.2.0
