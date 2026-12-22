@@ -1,4 +1,5 @@
 - pkg:cargo/ruapc-bufpool@0.2.0-alpha.1
+- pkg:cargo/ruapc-bufpool@0.2.0-alpha.10
 - pkg:cargo/ruapc-bufpool@0.2.0-alpha.2
 - pkg:cargo/ruapc-bufpool@0.2.0-alpha.3
 - pkg:cargo/ruapc-bufpool@0.2.0-alpha.4
