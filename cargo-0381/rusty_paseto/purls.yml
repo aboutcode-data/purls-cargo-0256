@@ -1,5 +1,6 @@
 - pkg:cargo/rusty_paseto@0.10.0
 - pkg:cargo/rusty_paseto@0.10.1
+- pkg:cargo/rusty_paseto@0.10.2
 - pkg:cargo/rusty_paseto@0.2.6
 - pkg:cargo/rusty_paseto@0.2.7
 - pkg:cargo/rusty_paseto@0.2.8
