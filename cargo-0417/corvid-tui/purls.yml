@@ -26,6 +26,8 @@
 - pkg:cargo/corvid-tui@0.19.0
 - pkg:cargo/corvid-tui@0.20.0
 - pkg:cargo/corvid-tui@0.21.0
+- pkg:cargo/corvid-tui@0.22.0
+- pkg:cargo/corvid-tui@0.23.0
 - pkg:cargo/corvid-tui@0.3.6
 - pkg:cargo/corvid-tui@0.3.7
 - pkg:cargo/corvid-tui@0.4.0
