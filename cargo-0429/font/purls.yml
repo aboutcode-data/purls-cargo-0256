@@ -107,6 +107,10 @@
 - pkg:cargo/font@0.5.1
 - pkg:cargo/font@0.5.2
 - pkg:cargo/font@0.5.3
+- pkg:cargo/font@0.50.0
+- pkg:cargo/font@0.51.0
+- pkg:cargo/font@0.52.0
+- pkg:cargo/font@0.53.0
 - pkg:cargo/font@0.6.0
 - pkg:cargo/font@0.7.0
 - pkg:cargo/font@0.8.1
