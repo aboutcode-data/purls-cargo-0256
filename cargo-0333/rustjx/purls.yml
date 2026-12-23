@@ -8,3 +8,4 @@
 - pkg:cargo/rustjx@0.3.1
 - pkg:cargo/rustjx@0.3.1-rc.1
 - pkg:cargo/rustjx@0.3.1-rc.2
+- pkg:cargo/rustjx@0.3.2
