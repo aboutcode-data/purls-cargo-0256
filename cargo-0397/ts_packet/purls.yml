@@ -9,3 +9,5 @@
 - pkg:cargo/ts_packet@0.6.1
 - pkg:cargo/ts_packet@0.7.0
 - pkg:cargo/ts_packet@0.7.1
+- pkg:cargo/ts_packet@0.8.0
+- pkg:cargo/ts_packet@0.8.1
