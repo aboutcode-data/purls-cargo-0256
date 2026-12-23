@@ -1,3 +1,4 @@
+- pkg:cargo/umf-json-ld@0.21.10
 - pkg:cargo/umf-json-ld@0.21.4
 - pkg:cargo/umf-json-ld@0.21.5
 - pkg:cargo/umf-json-ld@0.21.6
