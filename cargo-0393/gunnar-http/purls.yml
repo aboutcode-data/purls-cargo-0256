@@ -6,3 +6,4 @@
 - pkg:cargo/gunnar-http@4.0.0
 - pkg:cargo/gunnar-http@5.0.0
 - pkg:cargo/gunnar-http@6.0.0
+- pkg:cargo/gunnar-http@7.0.0
