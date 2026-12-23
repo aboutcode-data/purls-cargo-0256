@@ -15,6 +15,7 @@
 - pkg:cargo/geopackage@0.14.3
 - pkg:cargo/geopackage@0.14.4
 - pkg:cargo/geopackage@0.14.5
+- pkg:cargo/geopackage@0.15.0
 - pkg:cargo/geopackage@0.2.0
 - pkg:cargo/geopackage@0.3.0
 - pkg:cargo/geopackage@0.4.0

@@ -12,6 +12,7 @@
 - pkg:cargo/geopackage-ffi@0.14.3
 - pkg:cargo/geopackage-ffi@0.14.4
 - pkg:cargo/geopackage-ffi@0.14.5
+- pkg:cargo/geopackage-ffi@0.15.0
 - pkg:cargo/geopackage-ffi@0.6.0
 - pkg:cargo/geopackage-ffi@0.7.0
 - pkg:cargo/geopackage-ffi@0.7.1
