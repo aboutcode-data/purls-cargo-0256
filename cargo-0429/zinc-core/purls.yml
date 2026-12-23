@@ -15,6 +15,8 @@
 - pkg:cargo/zinc-core@0.16.3
 - pkg:cargo/zinc-core@0.16.4
 - pkg:cargo/zinc-core@0.16.5
+- pkg:cargo/zinc-core@0.16.6
+- pkg:cargo/zinc-core@0.16.7
 - pkg:cargo/zinc-core@0.2.0
 - pkg:cargo/zinc-core@0.3.0
 - pkg:cargo/zinc-core@0.4.0
