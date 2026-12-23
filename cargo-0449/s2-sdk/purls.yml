@@ -86,3 +86,4 @@
 - pkg:cargo/s2-sdk@0.56.3
 - pkg:cargo/s2-sdk@0.56.4
 - pkg:cargo/s2-sdk@0.57.0
+- pkg:cargo/s2-sdk@0.58.0
