@@ -33,6 +33,7 @@
 - pkg:cargo/ifc-lite-processing@33.0.0
 - pkg:cargo/ifc-lite-processing@35.0.0
 - pkg:cargo/ifc-lite-processing@35.1.0
+- pkg:cargo/ifc-lite-processing@36.0.0
 - pkg:cargo/ifc-lite-processing@4.0.0
 - pkg:cargo/ifc-lite-processing@4.1.0
 - pkg:cargo/ifc-lite-processing@4.1.1

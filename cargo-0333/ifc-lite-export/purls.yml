@@ -32,6 +32,7 @@
 - pkg:cargo/ifc-lite-export@33.0.0
 - pkg:cargo/ifc-lite-export@35.0.0
 - pkg:cargo/ifc-lite-export@35.1.0
+- pkg:cargo/ifc-lite-export@36.0.0
 - pkg:cargo/ifc-lite-export@4.1.1
 - pkg:cargo/ifc-lite-export@4.1.2
 - pkg:cargo/ifc-lite-export@4.1.3
