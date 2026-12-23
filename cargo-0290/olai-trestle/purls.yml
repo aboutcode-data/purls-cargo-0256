@@ -45,6 +45,7 @@
 - pkg:cargo/olai-trestle@0.0.5
 - pkg:cargo/olai-trestle@0.0.50
 - pkg:cargo/olai-trestle@0.0.51
+- pkg:cargo/olai-trestle@0.0.52
 - pkg:cargo/olai-trestle@0.0.6
 - pkg:cargo/olai-trestle@0.0.7
 - pkg:cargo/olai-trestle@0.0.8
