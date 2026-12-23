@@ -2,3 +2,5 @@
 - pkg:cargo/ts_kv_store@0.5.0
 - pkg:cargo/ts_kv_store@0.6.1
 - pkg:cargo/ts_kv_store@0.7.1
+- pkg:cargo/ts_kv_store@0.8.0
+- pkg:cargo/ts_kv_store@0.8.1
