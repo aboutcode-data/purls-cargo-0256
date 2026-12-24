@@ -17,3 +17,4 @@
 - pkg:cargo/corvid-hub@0.21.0
 - pkg:cargo/corvid-hub@0.22.0
 - pkg:cargo/corvid-hub@0.23.0
+- pkg:cargo/corvid-hub@0.23.1
