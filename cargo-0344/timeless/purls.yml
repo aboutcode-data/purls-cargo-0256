@@ -16,3 +16,5 @@
 - pkg:cargo/timeless@0.0.8-alpha
 - pkg:cargo/timeless@0.0.9-alpha
 - pkg:cargo/timeless@0.1.0
+- pkg:cargo/timeless@0.1.1
+- pkg:cargo/timeless@0.1.2
