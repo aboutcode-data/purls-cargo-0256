@@ -7,6 +7,7 @@
 - pkg:cargo/runlight@0.1.7
 - pkg:cargo/runlight@0.1.8
 - pkg:cargo/runlight@0.10.0
+- pkg:cargo/runlight@0.10.1
 - pkg:cargo/runlight@0.2.0
 - pkg:cargo/runlight@0.3.0
 - pkg:cargo/runlight@0.3.1
