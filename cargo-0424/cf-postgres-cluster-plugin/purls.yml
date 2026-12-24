@@ -11,6 +11,7 @@
 - pkg:cargo/cf-postgres-cluster-plugin@0.4.6
 - pkg:cargo/cf-postgres-cluster-plugin@0.5.0
 - pkg:cargo/cf-postgres-cluster-plugin@0.5.1
+- pkg:cargo/cf-postgres-cluster-plugin@0.5.10
 - pkg:cargo/cf-postgres-cluster-plugin@0.5.2
 - pkg:cargo/cf-postgres-cluster-plugin@0.5.3
 - pkg:cargo/cf-postgres-cluster-plugin@0.5.4
