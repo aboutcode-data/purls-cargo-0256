@@ -22,6 +22,8 @@
 - pkg:cargo/pinned-download@0.140.0
 - pkg:cargo/pinned-download@0.141.0
 - pkg:cargo/pinned-download@0.142.0
+- pkg:cargo/pinned-download@0.143.0
+- pkg:cargo/pinned-download@0.144.0
 - pkg:cargo/pinned-download@0.2.0
 - pkg:cargo/pinned-download@0.3.0
 - pkg:cargo/pinned-download@0.4.0
