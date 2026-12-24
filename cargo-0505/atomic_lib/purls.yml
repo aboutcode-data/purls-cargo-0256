@@ -70,6 +70,8 @@
 - pkg:cargo/atomic_lib@0.41.3
 - pkg:cargo/atomic_lib@0.41.4
 - pkg:cargo/atomic_lib@0.41.6
+- pkg:cargo/atomic_lib@0.42.1
+- pkg:cargo/atomic_lib@0.42.2
 - pkg:cargo/atomic_lib@0.5.0
 - pkg:cargo/atomic_lib@0.6.0
 - pkg:cargo/atomic_lib@0.7.0
