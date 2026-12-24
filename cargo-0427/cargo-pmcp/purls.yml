@@ -32,6 +32,7 @@
 - pkg:cargo/cargo-pmcp@0.31.0
 - pkg:cargo/cargo-pmcp@0.31.1
 - pkg:cargo/cargo-pmcp@0.31.2
+- pkg:cargo/cargo-pmcp@0.32.0
 - pkg:cargo/cargo-pmcp@0.4.0
 - pkg:cargo/cargo-pmcp@0.4.1
 - pkg:cargo/cargo-pmcp@0.4.3
