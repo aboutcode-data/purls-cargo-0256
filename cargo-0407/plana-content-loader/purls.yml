@@ -3,6 +3,9 @@
 - pkg:cargo/plana-content-loader@0.11.1
 - pkg:cargo/plana-content-loader@0.12.0
 - pkg:cargo/plana-content-loader@0.13.0
+- pkg:cargo/plana-content-loader@0.14.0
+- pkg:cargo/plana-content-loader@0.15.0
+- pkg:cargo/plana-content-loader@0.16.0
 - pkg:cargo/plana-content-loader@0.2.0
 - pkg:cargo/plana-content-loader@0.2.1
 - pkg:cargo/plana-content-loader@0.3.0

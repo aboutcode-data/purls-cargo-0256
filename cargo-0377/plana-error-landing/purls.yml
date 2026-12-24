@@ -3,6 +3,9 @@
 - pkg:cargo/plana-error-landing@0.11.1
 - pkg:cargo/plana-error-landing@0.12.0
 - pkg:cargo/plana-error-landing@0.13.0
+- pkg:cargo/plana-error-landing@0.14.0
+- pkg:cargo/plana-error-landing@0.15.0
+- pkg:cargo/plana-error-landing@0.16.0
 - pkg:cargo/plana-error-landing@0.8.1
 - pkg:cargo/plana-error-landing@0.8.3
 - pkg:cargo/plana-error-landing@0.9.0
