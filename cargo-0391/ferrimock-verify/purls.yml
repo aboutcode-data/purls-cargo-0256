@@ -1,1 +1,2 @@
 - pkg:cargo/ferrimock-verify@0.12.0
+- pkg:cargo/ferrimock-verify@0.13.0
