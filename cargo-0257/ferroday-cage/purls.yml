@@ -15,3 +15,5 @@
 - pkg:cargo/ferroday-cage@0.5.1
 - pkg:cargo/ferroday-cage@0.5.2
 - pkg:cargo/ferroday-cage@0.6.0
+- pkg:cargo/ferroday-cage@0.7.0
+- pkg:cargo/ferroday-cage@0.7.1
