@@ -2,3 +2,4 @@
 - pkg:cargo/activeledger@0.1.1
 - pkg:cargo/activeledger@2.3.0
 - pkg:cargo/activeledger@2.5.0
+- pkg:cargo/activeledger@2.6.0
