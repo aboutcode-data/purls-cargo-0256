@@ -29,6 +29,7 @@
 - pkg:cargo/rutis@0.25.0
 - pkg:cargo/rutis@0.25.1
 - pkg:cargo/rutis@0.25.2
+- pkg:cargo/rutis@0.26.0
 - pkg:cargo/rutis@0.3.0
 - pkg:cargo/rutis@0.5.0
 - pkg:cargo/rutis@0.6.0
