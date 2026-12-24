@@ -1,5 +1,6 @@
 - pkg:cargo/electra-ac@0.1.0
 - pkg:cargo/electra-ac@0.10.0
+- pkg:cargo/electra-ac@0.11.0
 - pkg:cargo/electra-ac@0.9.10
 - pkg:cargo/electra-ac@0.9.11
 - pkg:cargo/electra-ac@0.9.12

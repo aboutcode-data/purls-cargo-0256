@@ -1,4 +1,5 @@
 - pkg:cargo/electra-board-field@0.10.0
+- pkg:cargo/electra-board-field@0.11.0
 - pkg:cargo/electra-board-field@0.9.10
 - pkg:cargo/electra-board-field@0.9.11
 - pkg:cargo/electra-board-field@0.9.12
