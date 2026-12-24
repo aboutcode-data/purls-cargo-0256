@@ -1,2 +1,3 @@
 - pkg:cargo/acton-consensus@11.0.0
 - pkg:cargo/acton-consensus@11.1.0
+- pkg:cargo/acton-consensus@12.0.0
