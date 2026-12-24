@@ -6,3 +6,4 @@
 - pkg:cargo/osm-pbf-ingest@0.6.0
 - pkg:cargo/osm-pbf-ingest@0.7.0
 - pkg:cargo/osm-pbf-ingest@0.8.0
+- pkg:cargo/osm-pbf-ingest@0.8.1
