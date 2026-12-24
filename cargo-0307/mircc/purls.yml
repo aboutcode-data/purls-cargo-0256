@@ -5,3 +5,4 @@
 - pkg:cargo/mircc@0.61.2
 - pkg:cargo/mircc@0.62.0
 - pkg:cargo/mircc@0.63.0
+- pkg:cargo/mircc@0.64.0
