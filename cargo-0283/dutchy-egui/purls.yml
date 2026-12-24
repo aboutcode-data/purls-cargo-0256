@@ -11,3 +11,5 @@
 - pkg:cargo/dutchy-egui@2.1.0
 - pkg:cargo/dutchy-egui@3.1.0
 - pkg:cargo/dutchy-egui@3.1.1
+- pkg:cargo/dutchy-egui@3.1.4
+- pkg:cargo/dutchy-egui@3.1.5
