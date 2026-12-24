@@ -34,3 +34,4 @@
 - pkg:cargo/taskfast-agent@3.0.0
 - pkg:cargo/taskfast-agent@3.0.1
 - pkg:cargo/taskfast-agent@3.1.0
+- pkg:cargo/taskfast-agent@4.0.0
