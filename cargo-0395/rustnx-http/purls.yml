@@ -5,3 +5,5 @@
 - pkg:cargo/rustnx-http@0.13.0
 - pkg:cargo/rustnx-http@0.14.0
 - pkg:cargo/rustnx-http@0.14.1
+- pkg:cargo/rustnx-http@0.15.0
+- pkg:cargo/rustnx-http@0.15.1
