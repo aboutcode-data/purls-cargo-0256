@@ -27,6 +27,8 @@
 - pkg:cargo/cctop-serve@0.33.15
 - pkg:cargo/cctop-serve@0.33.16
 - pkg:cargo/cctop-serve@0.33.17
+- pkg:cargo/cctop-serve@0.33.18
+- pkg:cargo/cctop-serve@0.33.19
 - pkg:cargo/cctop-serve@0.33.2
 - pkg:cargo/cctop-serve@0.33.3
 - pkg:cargo/cctop-serve@0.33.4
