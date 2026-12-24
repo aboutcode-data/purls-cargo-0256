@@ -1,1 +1,2 @@
 - pkg:cargo/commonware-cryptography-aes@0.0.1
+- pkg:cargo/commonware-cryptography-aes@2026.12.0
