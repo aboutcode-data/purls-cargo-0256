@@ -53,6 +53,7 @@
 - pkg:cargo/rdf-structural-model@0.7.36
 - pkg:cargo/rdf-structural-model@0.7.37
 - pkg:cargo/rdf-structural-model@0.7.38
+- pkg:cargo/rdf-structural-model@0.7.39
 - pkg:cargo/rdf-structural-model@0.7.4
 - pkg:cargo/rdf-structural-model@0.7.5
 - pkg:cargo/rdf-structural-model@0.7.6
