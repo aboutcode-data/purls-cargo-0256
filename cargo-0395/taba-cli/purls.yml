@@ -77,6 +77,9 @@
 - pkg:cargo/taba-cli@0.3.31-rc.1
 - pkg:cargo/taba-cli@0.3.32
 - pkg:cargo/taba-cli@0.3.32-rc.1
+- pkg:cargo/taba-cli@0.3.33
+- pkg:cargo/taba-cli@0.3.33-rc.1
+- pkg:cargo/taba-cli@0.3.34-rc.1
 - pkg:cargo/taba-cli@0.3.4
 - pkg:cargo/taba-cli@0.3.4-rc.1
 - pkg:cargo/taba-cli@0.3.4-rc.2
