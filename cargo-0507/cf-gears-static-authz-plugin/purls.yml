@@ -27,3 +27,4 @@
 - pkg:cargo/cf-gears-static-authz-plugin@0.2.3
 - pkg:cargo/cf-gears-static-authz-plugin@0.2.4
 - pkg:cargo/cf-gears-static-authz-plugin@0.2.5
+- pkg:cargo/cf-gears-static-authz-plugin@0.3.0
