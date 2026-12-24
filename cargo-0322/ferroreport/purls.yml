@@ -13,6 +13,7 @@
 - pkg:cargo/ferroreport@1.0.2
 - pkg:cargo/ferroreport@1.1.0
 - pkg:cargo/ferroreport@1.10.0
+- pkg:cargo/ferroreport@1.11.0
 - pkg:cargo/ferroreport@1.2.0
 - pkg:cargo/ferroreport@1.3.0
 - pkg:cargo/ferroreport@1.4.0
