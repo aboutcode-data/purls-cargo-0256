@@ -43,6 +43,7 @@
 - pkg:cargo/undoc-cli@0.31.0
 - pkg:cargo/undoc-cli@0.31.1
 - pkg:cargo/undoc-cli@0.32.0
+- pkg:cargo/undoc-cli@0.33.0
 - pkg:cargo/undoc-cli@0.4.0
 - pkg:cargo/undoc-cli@0.5.0
 - pkg:cargo/undoc-cli@0.5.1
