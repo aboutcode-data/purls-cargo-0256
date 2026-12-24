@@ -16,3 +16,4 @@
 - pkg:cargo/edgehog-device-runtime-tls@0.12.5
 - pkg:cargo/edgehog-device-runtime-tls@0.12.6
 - pkg:cargo/edgehog-device-runtime-tls@0.12.7
+- pkg:cargo/edgehog-device-runtime-tls@0.12.8
