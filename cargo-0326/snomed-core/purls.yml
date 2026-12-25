@@ -67,6 +67,10 @@
 - pkg:cargo/snomed-core@0.64.0
 - pkg:cargo/snomed-core@0.64.1
 - pkg:cargo/snomed-core@0.65.0
+- pkg:cargo/snomed-core@0.65.1
+- pkg:cargo/snomed-core@0.65.2
+- pkg:cargo/snomed-core@0.66.0
+- pkg:cargo/snomed-core@0.66.1
 - pkg:cargo/snomed-core@0.7.0
 - pkg:cargo/snomed-core@0.8.0
 - pkg:cargo/snomed-core@0.9.0
