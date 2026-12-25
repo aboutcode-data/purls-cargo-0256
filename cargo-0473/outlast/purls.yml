@@ -12,3 +12,4 @@
 - pkg:cargo/outlast@0.7.1
 - pkg:cargo/outlast@0.7.2
 - pkg:cargo/outlast@0.7.3
+- pkg:cargo/outlast@1.0.0-rc.1
