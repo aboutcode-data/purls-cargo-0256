@@ -14,3 +14,7 @@
 - pkg:cargo/dotenv-typed@12.3.0
 - pkg:cargo/dotenv-typed@13.0.0
 - pkg:cargo/dotenv-typed@14.0.0
+- pkg:cargo/dotenv-typed@15.0.0
+- pkg:cargo/dotenv-typed@16.0.0
+- pkg:cargo/dotenv-typed@17.0.0
+- pkg:cargo/dotenv-typed@17.1.0
