@@ -19,3 +19,4 @@
 - pkg:cargo/geectl@0.4.6
 - pkg:cargo/geectl@0.4.7
 - pkg:cargo/geectl@0.4.8
+- pkg:cargo/geectl@0.5.0
