@@ -19,6 +19,7 @@
 - pkg:cargo/rightkit-models@0.5.9
 - pkg:cargo/rightkit-models@0.7.0
 - pkg:cargo/rightkit-models@0.7.1
+- pkg:cargo/rightkit-models@0.7.10
 - pkg:cargo/rightkit-models@0.7.2
 - pkg:cargo/rightkit-models@0.7.3
 - pkg:cargo/rightkit-models@0.7.6
