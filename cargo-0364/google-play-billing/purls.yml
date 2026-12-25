@@ -16,3 +16,4 @@
 - pkg:cargo/google-play-billing@0.2.8
 - pkg:cargo/google-play-billing@0.2.9
 - pkg:cargo/google-play-billing@0.3.0
+- pkg:cargo/google-play-billing@0.3.1
