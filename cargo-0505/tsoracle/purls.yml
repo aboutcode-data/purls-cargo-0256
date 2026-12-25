@@ -30,3 +30,4 @@
 - pkg:cargo/tsoracle@2.3.6
 - pkg:cargo/tsoracle@2.3.7
 - pkg:cargo/tsoracle@2.4.0
+- pkg:cargo/tsoracle@3.0.0
