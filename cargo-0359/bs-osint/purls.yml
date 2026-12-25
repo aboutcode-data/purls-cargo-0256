@@ -1,1 +1,4 @@
 - pkg:cargo/bs-osint@0.1.6
+- pkg:cargo/bs-osint@0.2.0
+- pkg:cargo/bs-osint@0.3.0
+- pkg:cargo/bs-osint@0.4.0
