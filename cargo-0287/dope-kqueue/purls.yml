@@ -76,3 +76,4 @@
 - pkg:cargo/dope-kqueue@0.83.0
 - pkg:cargo/dope-kqueue@0.84.0
 - pkg:cargo/dope-kqueue@0.85.0
+- pkg:cargo/dope-kqueue@0.86.0
