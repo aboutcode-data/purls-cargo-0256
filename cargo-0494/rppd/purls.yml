@@ -9,3 +9,5 @@
 - pkg:cargo/rppd@0.2.26
 - pkg:cargo/rppd@0.2.27
 - pkg:cargo/rppd@0.2.29
+- pkg:cargo/rppd@0.3.0
+- pkg:cargo/rppd@0.3.1
