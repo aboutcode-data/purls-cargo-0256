@@ -48,4 +48,5 @@
 - pkg:cargo/rpi-durable@1.2.1
 - pkg:cargo/rpi-durable@1.3.0
 - pkg:cargo/rpi-durable@1.4.0
+- pkg:cargo/rpi-durable@1.5.0
 - pkg:cargo/rpi-durable@2.0.0
