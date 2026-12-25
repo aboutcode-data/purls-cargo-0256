@@ -1,1 +1,2 @@
 - pkg:cargo/ergo-aeron-sys-x86_64-pc-windows-msvc@0.1.1%2Baeron.1.54.4
+- pkg:cargo/ergo-aeron-sys-x86_64-pc-windows-msvc@0.1.2%2Baeron.1.54.4
