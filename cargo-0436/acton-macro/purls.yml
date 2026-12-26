@@ -10,6 +10,7 @@
 - pkg:cargo/acton-macro@11.0.0
 - pkg:cargo/acton-macro@11.1.0
 - pkg:cargo/acton-macro@12.0.0
+- pkg:cargo/acton-macro@12.0.1
 - pkg:cargo/acton-macro@3.0.0-beta.1
 - pkg:cargo/acton-macro@3.3.0
 - pkg:cargo/acton-macro@3.3.1
