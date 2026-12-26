@@ -7,3 +7,6 @@
 - pkg:cargo/config-layers@0.8.2
 - pkg:cargo/config-layers@0.8.3
 - pkg:cargo/config-layers@0.8.4
+- pkg:cargo/config-layers@0.8.5
+- pkg:cargo/config-layers@0.8.6
+- pkg:cargo/config-layers@0.8.7
