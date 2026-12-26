@@ -5,6 +5,7 @@
 - pkg:cargo/apl-token-metadata@0.13.1
 - pkg:cargo/apl-token-metadata@0.13.2
 - pkg:cargo/apl-token-metadata@0.13.3
+- pkg:cargo/apl-token-metadata@0.14.0-rc.1
 - pkg:cargo/apl-token-metadata@0.5.12
 - pkg:cargo/apl-token-metadata@0.5.13
 - pkg:cargo/apl-token-metadata@0.5.14
