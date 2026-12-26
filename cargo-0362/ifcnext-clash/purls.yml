@@ -3,3 +3,5 @@
 - pkg:cargo/ifcnext-clash@0.2.2
 - pkg:cargo/ifcnext-clash@0.3.0
 - pkg:cargo/ifcnext-clash@0.6.0
+- pkg:cargo/ifcnext-clash@0.7.0
+- pkg:cargo/ifcnext-clash@0.8.0
