@@ -14,3 +14,5 @@
 - pkg:cargo/arrow_extendr@58.1.0
 - pkg:cargo/arrow_extendr@58.1.1
 - pkg:cargo/arrow_extendr@58.1.2
+- pkg:cargo/arrow_extendr@59.0.0
+- pkg:cargo/arrow_extendr@60.0.0
