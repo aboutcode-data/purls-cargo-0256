@@ -1,2 +1,3 @@
 - pkg:cargo/ferrikit-numeric@0.5.1
 - pkg:cargo/ferrikit-numeric@0.6.0
+- pkg:cargo/ferrikit-numeric@0.7.0
