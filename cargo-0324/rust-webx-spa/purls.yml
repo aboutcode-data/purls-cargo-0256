@@ -37,6 +37,7 @@
 - pkg:cargo/rust-webx-spa@2.13.0
 - pkg:cargo/rust-webx-spa@2.14.0
 - pkg:cargo/rust-webx-spa@2.15.0
+- pkg:cargo/rust-webx-spa@2.16.0
 - pkg:cargo/rust-webx-spa@2.5.0
 - pkg:cargo/rust-webx-spa@2.6.0
 - pkg:cargo/rust-webx-spa@2.7.0
