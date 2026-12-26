@@ -19,3 +19,4 @@
 - pkg:cargo/rust-mcp-macros@1.1.0
 - pkg:cargo/rust-mcp-macros@2.0.0
 - pkg:cargo/rust-mcp-macros@2.0.1
+- pkg:cargo/rust-mcp-macros@2.0.2
