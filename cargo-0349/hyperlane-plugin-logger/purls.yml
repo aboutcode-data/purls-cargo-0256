@@ -48,3 +48,9 @@
 - pkg:cargo/hyperlane-plugin-logger@24.1.0
 - pkg:cargo/hyperlane-plugin-logger@24.2.0
 - pkg:cargo/hyperlane-plugin-logger@24.3.0
+- pkg:cargo/hyperlane-plugin-logger@24.4.0
+- pkg:cargo/hyperlane-plugin-logger@24.5.0
+- pkg:cargo/hyperlane-plugin-logger@24.6.0
+- pkg:cargo/hyperlane-plugin-logger@24.7.0
+- pkg:cargo/hyperlane-plugin-logger@24.8.0
+- pkg:cargo/hyperlane-plugin-logger@24.9.0

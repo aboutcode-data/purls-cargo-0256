@@ -1,2 +1,8 @@
 - pkg:cargo/hyperlane-plugin-waf@24.1.0
 - pkg:cargo/hyperlane-plugin-waf@24.2.0
+- pkg:cargo/hyperlane-plugin-waf@24.3.0
+- pkg:cargo/hyperlane-plugin-waf@24.4.0
+- pkg:cargo/hyperlane-plugin-waf@24.5.0
+- pkg:cargo/hyperlane-plugin-waf@24.6.0
+- pkg:cargo/hyperlane-plugin-waf@24.7.0
+- pkg:cargo/hyperlane-plugin-waf@24.8.0
