@@ -93,3 +93,4 @@
 - pkg:cargo/rio-window@0.5.7
 - pkg:cargo/rio-window@0.5.8
 - pkg:cargo/rio-window@0.5.9
+- pkg:cargo/rio-window@0.6.0
