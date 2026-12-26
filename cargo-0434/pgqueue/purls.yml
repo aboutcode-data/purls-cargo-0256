@@ -10,3 +10,4 @@
 - pkg:cargo/pgqueue@0.3.7
 - pkg:cargo/pgqueue@0.4.0
 - pkg:cargo/pgqueue@0.5.0
+- pkg:cargo/pgqueue@0.5.1
