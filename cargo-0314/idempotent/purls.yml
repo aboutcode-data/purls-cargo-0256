@@ -8,3 +8,4 @@
 - pkg:cargo/idempotent@1.1.0
 - pkg:cargo/idempotent@2.0.0
 - pkg:cargo/idempotent@3.0.0
+- pkg:cargo/idempotent@4.0.0
