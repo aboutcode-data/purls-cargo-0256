@@ -1,1 +1,2 @@
 - pkg:cargo/atlas-corestorage@26.1.1-a
+- pkg:cargo/atlas-corestorage@26.2.0-a
