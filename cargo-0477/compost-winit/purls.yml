@@ -1,1 +1,2 @@
 - pkg:cargo/compost-winit@0.31.0
+- pkg:cargo/compost-winit@0.31.1
