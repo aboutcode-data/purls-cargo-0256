@@ -28,5 +28,6 @@
 - pkg:cargo/picodata-plugin-proc-macro@26.1.7
 - pkg:cargo/picodata-plugin-proc-macro@26.2.1
 - pkg:cargo/picodata-plugin-proc-macro@26.2.1-rc1
+- pkg:cargo/picodata-plugin-proc-macro@26.3.1
 - pkg:cargo/picodata-plugin-proc-macro@26.3.1-rc1
 - pkg:cargo/picodata-plugin-proc-macro@26.3.1-rc2
