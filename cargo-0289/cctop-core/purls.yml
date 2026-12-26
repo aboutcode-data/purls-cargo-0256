@@ -47,3 +47,5 @@
 - pkg:cargo/cctop-core@0.51.0
 - pkg:cargo/cctop-core@0.52.0
 - pkg:cargo/cctop-core@0.53.0
+- pkg:cargo/cctop-core@0.53.1
+- pkg:cargo/cctop-core@0.54.0
