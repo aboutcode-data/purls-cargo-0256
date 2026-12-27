@@ -1,0 +1,6 @@
+- pkg:cargo/hyperlane-plugin-range@24.13.0
+- pkg:cargo/hyperlane-plugin-range@24.14.0
+- pkg:cargo/hyperlane-plugin-range@24.15.0
+- pkg:cargo/hyperlane-plugin-range@24.16.0
+- pkg:cargo/hyperlane-plugin-range@24.20.0
+- pkg:cargo/hyperlane-plugin-range@24.25.0
