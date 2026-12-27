@@ -111,5 +111,6 @@
 - pkg:cargo/dotenvage@0.8.71
 - pkg:cargo/dotenvage@0.8.72
 - pkg:cargo/dotenvage@0.8.73
+- pkg:cargo/dotenvage@0.8.74
 - pkg:cargo/dotenvage@0.8.8
 - pkg:cargo/dotenvage@0.8.9
