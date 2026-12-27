@@ -1,2 +1,4 @@
 - pkg:cargo/twitch_thunder@1.0.0
 - pkg:cargo/twitch_thunder@1.0.1
+- pkg:cargo/twitch_thunder@1.1.0
+- pkg:cargo/twitch_thunder@2.0.0
