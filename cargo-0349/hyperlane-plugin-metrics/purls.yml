@@ -36,9 +36,15 @@
 - pkg:cargo/hyperlane-plugin-metrics@24.20.0
 - pkg:cargo/hyperlane-plugin-metrics@24.25.0
 - pkg:cargo/hyperlane-plugin-metrics@24.3.0
+- pkg:cargo/hyperlane-plugin-metrics@24.34.0
 - pkg:cargo/hyperlane-plugin-metrics@24.4.0
+- pkg:cargo/hyperlane-plugin-metrics@24.40.0
+- pkg:cargo/hyperlane-plugin-metrics@24.47.0
 - pkg:cargo/hyperlane-plugin-metrics@24.5.0
+- pkg:cargo/hyperlane-plugin-metrics@24.57.0
 - pkg:cargo/hyperlane-plugin-metrics@24.6.0
+- pkg:cargo/hyperlane-plugin-metrics@24.69.0
 - pkg:cargo/hyperlane-plugin-metrics@24.7.0
+- pkg:cargo/hyperlane-plugin-metrics@24.77.0
 - pkg:cargo/hyperlane-plugin-metrics@24.8.0
 - pkg:cargo/hyperlane-plugin-metrics@24.9.0
