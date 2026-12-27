@@ -1,4 +1,6 @@
 - pkg:cargo/docgen-plantuml@0.10.0
+- pkg:cargo/docgen-plantuml@0.10.1
+- pkg:cargo/docgen-plantuml@0.10.2
 - pkg:cargo/docgen-plantuml@0.5.0
 - pkg:cargo/docgen-plantuml@0.6.0
 - pkg:cargo/docgen-plantuml@0.7.0
