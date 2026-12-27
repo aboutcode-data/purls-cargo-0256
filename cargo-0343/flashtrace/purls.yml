@@ -8,3 +8,4 @@
 - pkg:cargo/flashtrace@0.15.1
 - pkg:cargo/flashtrace@0.16.0
 - pkg:cargo/flashtrace@0.16.1
+- pkg:cargo/flashtrace@0.16.2
