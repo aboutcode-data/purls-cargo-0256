@@ -1,4 +1,5 @@
 - pkg:cargo/cpclib-macros@0.10.0
+- pkg:cargo/cpclib-macros@0.12.0
 - pkg:cargo/cpclib-macros@0.4.1-alpha
 - pkg:cargo/cpclib-macros@0.4.2-alpha
 - pkg:cargo/cpclib-macros@0.4.3-alpha
