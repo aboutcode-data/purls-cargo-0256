@@ -14,3 +14,4 @@
 - pkg:cargo/xgpui-wgpu@6.0.0
 - pkg:cargo/xgpui-wgpu@7.0.0
 - pkg:cargo/xgpui-wgpu@8.0.0
+- pkg:cargo/xgpui-wgpu@9.0.0
