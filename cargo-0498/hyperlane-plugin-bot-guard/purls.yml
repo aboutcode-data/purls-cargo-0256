@@ -1,3 +1,4 @@
+- pkg:cargo/hyperlane-plugin-bot-guard@24.102.0
 - pkg:cargo/hyperlane-plugin-bot-guard@24.14.0
 - pkg:cargo/hyperlane-plugin-bot-guard@24.15.0
 - pkg:cargo/hyperlane-plugin-bot-guard@24.16.0
@@ -9,3 +10,4 @@
 - pkg:cargo/hyperlane-plugin-bot-guard@24.57.0
 - pkg:cargo/hyperlane-plugin-bot-guard@24.69.0
 - pkg:cargo/hyperlane-plugin-bot-guard@24.77.0
+- pkg:cargo/hyperlane-plugin-bot-guard@24.89.0

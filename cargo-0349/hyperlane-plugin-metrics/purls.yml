@@ -47,4 +47,5 @@
 - pkg:cargo/hyperlane-plugin-metrics@24.7.0
 - pkg:cargo/hyperlane-plugin-metrics@24.77.0
 - pkg:cargo/hyperlane-plugin-metrics@24.8.0
+- pkg:cargo/hyperlane-plugin-metrics@24.89.0
 - pkg:cargo/hyperlane-plugin-metrics@24.9.0
