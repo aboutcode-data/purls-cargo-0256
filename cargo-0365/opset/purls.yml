@@ -1,0 +1,4 @@
+- pkg:cargo/opset@1.0.0
+- pkg:cargo/opset@1.0.1
+- pkg:cargo/opset@2.0.0
+- pkg:cargo/opset@3.0.0
