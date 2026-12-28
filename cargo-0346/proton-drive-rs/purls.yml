@@ -45,6 +45,7 @@
 - pkg:cargo/proton-drive-rs@0.2.0
 - pkg:cargo/proton-drive-rs@0.2.1
 - pkg:cargo/proton-drive-rs@0.2.2
+- pkg:cargo/proton-drive-rs@0.20.0
 - pkg:cargo/proton-drive-rs@0.3.0
 - pkg:cargo/proton-drive-rs@0.3.1
 - pkg:cargo/proton-drive-rs@0.3.2
