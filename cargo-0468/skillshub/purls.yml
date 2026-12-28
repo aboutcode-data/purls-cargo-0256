@@ -26,3 +26,5 @@
 - pkg:cargo/skillshub@1.6.2
 - pkg:cargo/skillshub@1.6.3
 - pkg:cargo/skillshub@1.7.0
+- pkg:cargo/skillshub@1.7.2
+- pkg:cargo/skillshub@1.8.0
