@@ -25,3 +25,5 @@
 - pkg:cargo/miresidian@0.33.0
 - pkg:cargo/miresidian@0.34.1
 - pkg:cargo/miresidian@0.34.2
+- pkg:cargo/miresidian@0.35.0
+- pkg:cargo/miresidian@0.36.0

@@ -3,3 +3,4 @@
 - pkg:cargo/miresidian_testflow_windows@0.12.0
 - pkg:cargo/miresidian_testflow_windows@0.13.0
 - pkg:cargo/miresidian_testflow_windows@0.14.1
+- pkg:cargo/miresidian_testflow_windows@0.15.0
