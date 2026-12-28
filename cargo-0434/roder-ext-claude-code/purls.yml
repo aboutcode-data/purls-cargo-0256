@@ -10,6 +10,8 @@
 - pkg:cargo/roder-ext-claude-code@0.4.0
 - pkg:cargo/roder-ext-claude-code@0.4.19
 - pkg:cargo/roder-ext-claude-code@0.4.2
+- pkg:cargo/roder-ext-claude-code@0.4.20
+- pkg:cargo/roder-ext-claude-code@0.4.21
 - pkg:cargo/roder-ext-claude-code@0.4.3
 - pkg:cargo/roder-ext-claude-code@0.4.4
 - pkg:cargo/roder-ext-claude-code@0.4.5
