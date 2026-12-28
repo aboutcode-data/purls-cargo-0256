@@ -9,3 +9,5 @@
 - pkg:cargo/aft-tools@0.74.0
 - pkg:cargo/aft-tools@0.75.0
 - pkg:cargo/aft-tools@0.76.0
+- pkg:cargo/aft-tools@0.77.0
+- pkg:cargo/aft-tools@0.77.1

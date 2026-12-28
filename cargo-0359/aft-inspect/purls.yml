@@ -10,3 +10,4 @@
 - pkg:cargo/aft-inspect@0.75.0
 - pkg:cargo/aft-inspect@0.76.0
 - pkg:cargo/aft-inspect@0.77.0
+- pkg:cargo/aft-inspect@0.77.1
