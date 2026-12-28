@@ -1,1 +1,4 @@
 - pkg:cargo/cmdop@0.1.0
+- pkg:cargo/cmdop@0.1.1
+- pkg:cargo/cmdop@0.2.0
+- pkg:cargo/cmdop@0.2.1
