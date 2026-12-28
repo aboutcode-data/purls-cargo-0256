@@ -9,3 +9,4 @@
 - pkg:cargo/rust-samp-codegen@1.6.0-rc.3
 - pkg:cargo/rust-samp-codegen@1.6.0-rc.4
 - pkg:cargo/rust-samp-codegen@1.6.0-rc.5
+- pkg:cargo/rust-samp-codegen@1.7.0

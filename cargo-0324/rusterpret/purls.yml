@@ -39,6 +39,9 @@
 - pkg:cargo/rusterpret@0.1.4
 - pkg:cargo/rusterpret@0.1.40
 - pkg:cargo/rusterpret@0.1.41
+- pkg:cargo/rusterpret@0.1.42
+- pkg:cargo/rusterpret@0.1.43
+- pkg:cargo/rusterpret@0.1.44
 - pkg:cargo/rusterpret@0.1.5
 - pkg:cargo/rusterpret@0.1.6
 - pkg:cargo/rusterpret@0.1.7
