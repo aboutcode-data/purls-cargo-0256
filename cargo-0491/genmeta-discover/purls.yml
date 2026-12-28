@@ -16,3 +16,4 @@
 - pkg:cargo/genmeta-discover@0.5.1
 - pkg:cargo/genmeta-discover@0.5.1-preview.1
 - pkg:cargo/genmeta-discover@0.5.2
+- pkg:cargo/genmeta-discover@0.5.3
