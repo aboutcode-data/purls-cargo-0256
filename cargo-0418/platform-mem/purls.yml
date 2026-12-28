@@ -6,6 +6,8 @@
 - pkg:cargo/platform-mem@0.1.0-aplha.5
 - pkg:cargo/platform-mem@0.1.0-beta.1
 - pkg:cargo/platform-mem@0.1.0-pre%2Bbeta.2
+- pkg:cargo/platform-mem@0.10.0
+- pkg:cargo/platform-mem@0.11.0
 - pkg:cargo/platform-mem@0.2.0
 - pkg:cargo/platform-mem@0.3.0
 - pkg:cargo/platform-mem@0.4.0
