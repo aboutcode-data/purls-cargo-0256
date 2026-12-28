@@ -49,4 +49,5 @@
 - pkg:cargo/hyperlane-plugin-negotiate@24.7.0
 - pkg:cargo/hyperlane-plugin-negotiate@24.77.0
 - pkg:cargo/hyperlane-plugin-negotiate@24.8.0
+- pkg:cargo/hyperlane-plugin-negotiate@24.89.0
 - pkg:cargo/hyperlane-plugin-negotiate@24.9.0

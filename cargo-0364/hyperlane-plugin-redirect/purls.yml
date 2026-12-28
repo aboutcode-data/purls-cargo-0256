@@ -5,3 +5,5 @@
 - pkg:cargo/hyperlane-plugin-redirect@24.47.0
 - pkg:cargo/hyperlane-plugin-redirect@24.57.0
 - pkg:cargo/hyperlane-plugin-redirect@24.69.0
+- pkg:cargo/hyperlane-plugin-redirect@24.77.0
+- pkg:cargo/hyperlane-plugin-redirect@24.89.0

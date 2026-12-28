@@ -1,3 +1,4 @@
+- pkg:cargo/hyperlane-plugin-decompression@24.102.0
 - pkg:cargo/hyperlane-plugin-decompression@24.20.0
 - pkg:cargo/hyperlane-plugin-decompression@24.25.0
 - pkg:cargo/hyperlane-plugin-decompression@24.34.0
@@ -6,3 +7,4 @@
 - pkg:cargo/hyperlane-plugin-decompression@24.57.0
 - pkg:cargo/hyperlane-plugin-decompression@24.69.0
 - pkg:cargo/hyperlane-plugin-decompression@24.77.0
+- pkg:cargo/hyperlane-plugin-decompression@24.89.0
