@@ -1,4 +1,5 @@
 - pkg:cargo/aicx@0.10.0
+- pkg:cargo/aicx@0.17.7
 - pkg:cargo/aicx@0.6.0
 - pkg:cargo/aicx@0.6.5
 - pkg:cargo/aicx@0.6.6
