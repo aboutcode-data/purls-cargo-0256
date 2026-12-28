@@ -12,3 +12,5 @@
 - pkg:cargo/hyperlane-plugin-quota@24.47.0
 - pkg:cargo/hyperlane-plugin-quota@24.57.0
 - pkg:cargo/hyperlane-plugin-quota@24.69.0
+- pkg:cargo/hyperlane-plugin-quota@24.77.0
+- pkg:cargo/hyperlane-plugin-quota@24.89.0

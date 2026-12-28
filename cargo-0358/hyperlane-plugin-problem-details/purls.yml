@@ -38,4 +38,5 @@
 - pkg:cargo/hyperlane-plugin-problem-details@24.7.0
 - pkg:cargo/hyperlane-plugin-problem-details@24.77.0
 - pkg:cargo/hyperlane-plugin-problem-details@24.8.0
+- pkg:cargo/hyperlane-plugin-problem-details@24.89.0
 - pkg:cargo/hyperlane-plugin-problem-details@24.9.0
