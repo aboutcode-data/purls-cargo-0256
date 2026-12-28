@@ -33,3 +33,6 @@
 - pkg:cargo/tinymind@0.4.8
 - pkg:cargo/tinymind@0.4.9
 - pkg:cargo/tinymind@0.5.0
+- pkg:cargo/tinymind@0.6.0
+- pkg:cargo/tinymind@0.6.1
+- pkg:cargo/tinymind@0.6.2
