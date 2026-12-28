@@ -1,2 +1,3 @@
 - pkg:cargo/ferrosys-ucd@0.8.0
 - pkg:cargo/ferrosys-ucd@0.9.0
+- pkg:cargo/ferrosys-ucd@0.9.1
