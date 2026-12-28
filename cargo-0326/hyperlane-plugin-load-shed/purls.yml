@@ -15,4 +15,5 @@
 - pkg:cargo/hyperlane-plugin-load-shed@24.7.0
 - pkg:cargo/hyperlane-plugin-load-shed@24.77.0
 - pkg:cargo/hyperlane-plugin-load-shed@24.8.0
+- pkg:cargo/hyperlane-plugin-load-shed@24.89.0
 - pkg:cargo/hyperlane-plugin-load-shed@24.9.0
