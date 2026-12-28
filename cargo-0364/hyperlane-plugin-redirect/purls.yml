@@ -1,3 +1,5 @@
+- pkg:cargo/hyperlane-plugin-redirect@24.102.0
+- pkg:cargo/hyperlane-plugin-redirect@24.117.0
 - pkg:cargo/hyperlane-plugin-redirect@24.20.0
 - pkg:cargo/hyperlane-plugin-redirect@24.25.0
 - pkg:cargo/hyperlane-plugin-redirect@24.34.0
