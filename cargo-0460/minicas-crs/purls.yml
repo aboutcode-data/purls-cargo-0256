@@ -1,5 +1,7 @@
 - pkg:cargo/minicas-crs@0.0.1
 - pkg:cargo/minicas-crs@0.1.0
+- pkg:cargo/minicas-crs@0.10.0
+- pkg:cargo/minicas-crs@0.11.0
 - pkg:cargo/minicas-crs@0.2.0
 - pkg:cargo/minicas-crs@0.3.0
 - pkg:cargo/minicas-crs@0.4.0
@@ -18,3 +20,4 @@
 - pkg:cargo/minicas-crs@0.8.2
 - pkg:cargo/minicas-crs@0.8.3
 - pkg:cargo/minicas-crs@0.8.4
+- pkg:cargo/minicas-crs@0.9.0
