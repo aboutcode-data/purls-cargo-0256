@@ -1,3 +1,5 @@
 - pkg:cargo/gloamy@0.1.7
 - pkg:cargo/gloamy@0.1.8
 - pkg:cargo/gloamy@0.1.9
+- pkg:cargo/gloamy@1.0.0
+- pkg:cargo/gloamy@1.0.1
