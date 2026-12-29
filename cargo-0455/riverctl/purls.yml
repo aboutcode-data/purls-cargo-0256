@@ -104,6 +104,7 @@
 - pkg:cargo/riverctl@0.2.35
 - pkg:cargo/riverctl@0.2.36
 - pkg:cargo/riverctl@0.2.37
+- pkg:cargo/riverctl@0.2.38
 - pkg:cargo/riverctl@0.2.4
 - pkg:cargo/riverctl@0.2.5
 - pkg:cargo/riverctl@0.2.7
