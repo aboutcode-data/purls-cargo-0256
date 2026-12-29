@@ -30,6 +30,8 @@
 - pkg:cargo/hunch@2.13.0
 - pkg:cargo/hunch@2.14.0
 - pkg:cargo/hunch@2.15.0
+- pkg:cargo/hunch@2.16.0
+- pkg:cargo/hunch@2.16.1
 - pkg:cargo/hunch@2.2.0
 - pkg:cargo/hunch@2.3.0
 - pkg:cargo/hunch@2.3.1
