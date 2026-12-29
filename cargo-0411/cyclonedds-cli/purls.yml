@@ -17,3 +17,4 @@
 - pkg:cargo/cyclonedds-cli@3.1.2
 - pkg:cargo/cyclonedds-cli@3.2.0
 - pkg:cargo/cyclonedds-cli@3.2.1
+- pkg:cargo/cyclonedds-cli@3.2.2
