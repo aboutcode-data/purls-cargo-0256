@@ -27,3 +27,4 @@
 - pkg:cargo/jscpd@5.4.2
 - pkg:cargo/jscpd@5.4.3
 - pkg:cargo/jscpd@5.4.4
+- pkg:cargo/jscpd@5.5.0
