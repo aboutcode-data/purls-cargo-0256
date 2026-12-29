@@ -5,3 +5,4 @@
 - pkg:cargo/opensuse-source-validator@0.5.4
 - pkg:cargo/opensuse-source-validator@0.5.5
 - pkg:cargo/opensuse-source-validator@0.5.6
+- pkg:cargo/opensuse-source-validator@0.5.7
