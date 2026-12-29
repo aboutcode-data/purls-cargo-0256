@@ -53,6 +53,7 @@
 - pkg:cargo/rinex@0.23.2
 - pkg:cargo/rinex@0.24.0
 - pkg:cargo/rinex@0.25.0-alpha
+- pkg:cargo/rinex@0.25.0-beta
 - pkg:cargo/rinex@0.3.0
 - pkg:cargo/rinex@0.3.1
 - pkg:cargo/rinex@0.3.2
