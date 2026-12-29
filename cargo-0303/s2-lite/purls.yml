@@ -147,3 +147,4 @@
 - pkg:cargo/s2-lite@0.59.0
 - pkg:cargo/s2-lite@0.60.0
 - pkg:cargo/s2-lite@0.60.1
+- pkg:cargo/s2-lite@0.60.2
