@@ -5,3 +5,6 @@
 - pkg:cargo/ripplet-macros@2.0.0
 - pkg:cargo/ripplet-macros@2.1.0
 - pkg:cargo/ripplet-macros@2.2.0
+- pkg:cargo/ripplet-macros@2.3.0
+- pkg:cargo/ripplet-macros@2.4.0
+- pkg:cargo/ripplet-macros@2.4.1
