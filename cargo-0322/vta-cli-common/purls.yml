@@ -120,6 +120,7 @@
 - pkg:cargo/vta-cli-common@0.67.0
 - pkg:cargo/vta-cli-common@0.67.1
 - pkg:cargo/vta-cli-common@0.67.2
+- pkg:cargo/vta-cli-common@0.67.3
 - pkg:cargo/vta-cli-common@0.68.0
 - pkg:cargo/vta-cli-common@0.69.0
 - pkg:cargo/vta-cli-common@0.7.0
@@ -152,3 +153,6 @@
 - pkg:cargo/vta-cli-common@0.90.0
 - pkg:cargo/vta-cli-common@0.91.0
 - pkg:cargo/vta-cli-common@0.92.0
+- pkg:cargo/vta-cli-common@0.93.0
+- pkg:cargo/vta-cli-common@0.94.0
+- pkg:cargo/vta-cli-common@0.95.0
