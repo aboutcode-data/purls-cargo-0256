@@ -25,3 +25,4 @@
 - pkg:cargo/rightkit-agent-tools@0.4.9
 - pkg:cargo/rightkit-agent-tools@0.5.1
 - pkg:cargo/rightkit-agent-tools@0.5.2
+- pkg:cargo/rightkit-agent-tools@0.5.3
