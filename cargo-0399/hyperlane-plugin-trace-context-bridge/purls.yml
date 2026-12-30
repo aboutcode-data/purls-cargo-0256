@@ -1,0 +1,4 @@
+- pkg:cargo/hyperlane-plugin-trace-context-bridge@24.134.0
+- pkg:cargo/hyperlane-plugin-trace-context-bridge@24.135.0
+- pkg:cargo/hyperlane-plugin-trace-context-bridge@24.136.0
+- pkg:cargo/hyperlane-plugin-trace-context-bridge@24.137.0

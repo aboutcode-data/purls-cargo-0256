@@ -1,1 +1,5 @@
 - pkg:cargo/hyperlane-plugin-sse-backpressure@24.117.0
+- pkg:cargo/hyperlane-plugin-sse-backpressure@24.134.0
+- pkg:cargo/hyperlane-plugin-sse-backpressure@24.135.0
+- pkg:cargo/hyperlane-plugin-sse-backpressure@24.136.0
+- pkg:cargo/hyperlane-plugin-sse-backpressure@24.137.0
