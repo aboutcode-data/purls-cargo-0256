@@ -16,3 +16,4 @@
 - pkg:cargo/tsafe-core@4.0.0
 - pkg:cargo/tsafe-core@4.1.0
 - pkg:cargo/tsafe-core@4.2.0
+- pkg:cargo/tsafe-core@5.0.0

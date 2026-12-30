@@ -14,3 +14,4 @@
 - pkg:cargo/tsafe-tui@4.0.0
 - pkg:cargo/tsafe-tui@4.1.0
 - pkg:cargo/tsafe-tui@4.2.0
+- pkg:cargo/tsafe-tui@5.0.0
