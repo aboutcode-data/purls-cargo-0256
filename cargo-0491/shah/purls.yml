@@ -47,6 +47,7 @@
 - pkg:cargo/shah@1.32.0
 - pkg:cargo/shah@1.33.0
 - pkg:cargo/shah@1.33.1
+- pkg:cargo/shah@1.34.0
 - pkg:cargo/shah@1.4.0
 - pkg:cargo/shah@1.5.0
 - pkg:cargo/shah@1.6.0
