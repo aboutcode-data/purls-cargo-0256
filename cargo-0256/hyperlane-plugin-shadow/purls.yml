@@ -1,5 +1,9 @@
 - pkg:cargo/hyperlane-plugin-shadow@24.102.0
 - pkg:cargo/hyperlane-plugin-shadow@24.117.0
+- pkg:cargo/hyperlane-plugin-shadow@24.134.0
+- pkg:cargo/hyperlane-plugin-shadow@24.135.0
+- pkg:cargo/hyperlane-plugin-shadow@24.136.0
+- pkg:cargo/hyperlane-plugin-shadow@24.137.0
 - pkg:cargo/hyperlane-plugin-shadow@24.15.0
 - pkg:cargo/hyperlane-plugin-shadow@24.16.0
 - pkg:cargo/hyperlane-plugin-shadow@24.20.0

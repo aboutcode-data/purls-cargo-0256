@@ -1,2 +1,7 @@
 - pkg:cargo/hyperlane-plugin-ip-reputation@24.102.0
 - pkg:cargo/hyperlane-plugin-ip-reputation@24.117.0
+- pkg:cargo/hyperlane-plugin-ip-reputation@24.133.0
+- pkg:cargo/hyperlane-plugin-ip-reputation@24.134.0
+- pkg:cargo/hyperlane-plugin-ip-reputation@24.135.0
+- pkg:cargo/hyperlane-plugin-ip-reputation@24.136.0
+- pkg:cargo/hyperlane-plugin-ip-reputation@24.137.0
