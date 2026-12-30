@@ -1,5 +1,8 @@
 - pkg:cargo/cpclib-bdasm@0.10.0
 - pkg:cargo/cpclib-bdasm@0.12.0
+- pkg:cargo/cpclib-bdasm@0.12.1
+- pkg:cargo/cpclib-bdasm@0.12.2
+- pkg:cargo/cpclib-bdasm@0.13.1
 - pkg:cargo/cpclib-bdasm@0.6.0
 - pkg:cargo/cpclib-bdasm@0.7.0
 - pkg:cargo/cpclib-bdasm@0.8.0

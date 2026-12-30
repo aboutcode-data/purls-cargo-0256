@@ -1,2 +1,5 @@
 - pkg:cargo/cpclib-sprite-compiler@0.1.0
 - pkg:cargo/cpclib-sprite-compiler@0.12.0
+- pkg:cargo/cpclib-sprite-compiler@0.12.1
+- pkg:cargo/cpclib-sprite-compiler@0.12.2
+- pkg:cargo/cpclib-sprite-compiler@0.13.1
