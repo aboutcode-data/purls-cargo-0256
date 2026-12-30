@@ -6,3 +6,4 @@
 - pkg:cargo/gesta-iac-cloudflare@0.5.1
 - pkg:cargo/gesta-iac-cloudflare@0.6.0
 - pkg:cargo/gesta-iac-cloudflare@0.7.0
+- pkg:cargo/gesta-iac-cloudflare@0.8.0

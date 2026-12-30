@@ -1,3 +1,4 @@
 - pkg:cargo/gesta-deploy@0.1.0
 - pkg:cargo/gesta-deploy@0.6.0
 - pkg:cargo/gesta-deploy@0.7.0
+- pkg:cargo/gesta-deploy@0.8.0
