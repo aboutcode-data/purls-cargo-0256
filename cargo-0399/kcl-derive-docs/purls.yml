@@ -152,3 +152,5 @@
 - pkg:cargo/kcl-derive-docs@0.2.200
 - pkg:cargo/kcl-derive-docs@0.2.201
 - pkg:cargo/kcl-derive-docs@0.2.202
+- pkg:cargo/kcl-derive-docs@0.2.203
+- pkg:cargo/kcl-derive-docs@0.2.204
