@@ -1,5 +1,6 @@
 - pkg:cargo/gumshoe@0.0.1-beta
 - pkg:cargo/gumshoe@0.0.10
+- pkg:cargo/gumshoe@0.0.11
 - pkg:cargo/gumshoe@0.0.2-beta
 - pkg:cargo/gumshoe@0.0.3-beta
 - pkg:cargo/gumshoe@0.0.4-beta
