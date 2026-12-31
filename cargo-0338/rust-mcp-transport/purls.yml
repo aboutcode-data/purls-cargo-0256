@@ -29,3 +29,4 @@
 - pkg:cargo/rust-mcp-transport@2.0.2
 - pkg:cargo/rust-mcp-transport@2.0.3
 - pkg:cargo/rust-mcp-transport@2.1.0
+- pkg:cargo/rust-mcp-transport@2.2.0
