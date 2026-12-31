@@ -8,3 +8,4 @@
 - pkg:cargo/iris-shared-logging@0.2.4
 - pkg:cargo/iris-shared-logging@0.3.0
 - pkg:cargo/iris-shared-logging@0.3.1
+- pkg:cargo/iris-shared-logging@0.4.0
