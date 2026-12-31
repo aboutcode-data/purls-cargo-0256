@@ -13,3 +13,4 @@
 - pkg:cargo/rustrak-plugin-macros@0.40.1
 - pkg:cargo/rustrak-plugin-macros@0.40.2
 - pkg:cargo/rustrak-plugin-macros@0.41.0
+- pkg:cargo/rustrak-plugin-macros@0.42.0
