@@ -105,6 +105,7 @@
 - pkg:cargo/shapes_converter@0.3.54
 - pkg:cargo/shapes_converter@0.3.55
 - pkg:cargo/shapes_converter@0.3.56
+- pkg:cargo/shapes_converter@0.3.57
 - pkg:cargo/shapes_converter@0.3.6
 - pkg:cargo/shapes_converter@0.3.7
 - pkg:cargo/shapes_converter@0.3.8
