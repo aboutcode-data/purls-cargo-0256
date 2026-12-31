@@ -36,3 +36,5 @@
 - pkg:cargo/rustradio_macros_code@0.20.2
 - pkg:cargo/rustradio_macros_code@0.21.0
 - pkg:cargo/rustradio_macros_code@0.21.1
+- pkg:cargo/rustradio_macros_code@0.21.2
+- pkg:cargo/rustradio_macros_code@0.22.0
