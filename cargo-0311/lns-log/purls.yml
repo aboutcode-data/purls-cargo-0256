@@ -28,6 +28,8 @@
 - pkg:cargo/lns-log@0.146.0
 - pkg:cargo/lns-log@0.147.0
 - pkg:cargo/lns-log@0.148.0
+- pkg:cargo/lns-log@0.149.0
+- pkg:cargo/lns-log@0.150.0
 - pkg:cargo/lns-log@0.2.0
 - pkg:cargo/lns-log@0.3.0
 - pkg:cargo/lns-log@0.4.0

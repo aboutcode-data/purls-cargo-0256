@@ -28,6 +28,7 @@
 - pkg:cargo/lns-host@0.146.0
 - pkg:cargo/lns-host@0.147.0
 - pkg:cargo/lns-host@0.148.0
+- pkg:cargo/lns-host@0.149.0
 - pkg:cargo/lns-host@0.2.0
 - pkg:cargo/lns-host@0.3.0
 - pkg:cargo/lns-host@0.4.0
