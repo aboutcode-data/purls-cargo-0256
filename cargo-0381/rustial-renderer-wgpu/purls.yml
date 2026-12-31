@@ -1,2 +1,1 @@
-- pkg:cargo/rustial-renderer-wgpu@0.0.1
-- pkg:cargo/rustial-renderer-wgpu@1.0.0
+- pkg:cargo/rustial-renderer-wgpu@0.9.2

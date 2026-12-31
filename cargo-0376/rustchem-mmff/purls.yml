@@ -1,1 +1,2 @@
 - pkg:cargo/rustchem-mmff@0.4.0
+- pkg:cargo/rustchem-mmff@0.5.0
