@@ -34,3 +34,4 @@
 - pkg:cargo/shine-core@2.7.2
 - pkg:cargo/shine-core@2.8.0
 - pkg:cargo/shine-core@2.9.0
+- pkg:cargo/shine-core@3.0.0-rc.1
