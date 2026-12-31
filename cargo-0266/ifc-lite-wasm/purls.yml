@@ -94,6 +94,7 @@
 - pkg:cargo/ifc-lite-wasm@4.5.0
 - pkg:cargo/ifc-lite-wasm@4.5.1
 - pkg:cargo/ifc-lite-wasm@4.7.0
+- pkg:cargo/ifc-lite-wasm@40.2.0
 - pkg:cargo/ifc-lite-wasm@5.0.0
 - pkg:cargo/ifc-lite-wasm@6.0.0
 - pkg:cargo/ifc-lite-wasm@6.0.1
