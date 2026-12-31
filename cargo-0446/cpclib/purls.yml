@@ -5,6 +5,7 @@
 - pkg:cargo/cpclib@0.12.2
 - pkg:cargo/cpclib@0.13.1
 - pkg:cargo/cpclib@0.13.2
+- pkg:cargo/cpclib@0.14.0
 - pkg:cargo/cpclib@0.2.10-beta
 - pkg:cargo/cpclib@0.2.11-beta
 - pkg:cargo/cpclib@0.2.12-beta

@@ -3,5 +3,6 @@
 - pkg:cargo/cpclib-runner@0.12.2
 - pkg:cargo/cpclib-runner@0.13.1
 - pkg:cargo/cpclib-runner@0.13.2
+- pkg:cargo/cpclib-runner@0.14.0
 - pkg:cargo/cpclib-runner@0.7.0
 - pkg:cargo/cpclib-runner@0.8.0
