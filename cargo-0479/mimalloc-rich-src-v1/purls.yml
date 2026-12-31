@@ -1,1 +1,2 @@
 - pkg:cargo/mimalloc-rich-src-v1@1.15.500
+- pkg:cargo/mimalloc-rich-src-v1@1.15.600
