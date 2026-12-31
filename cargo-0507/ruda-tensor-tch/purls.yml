@@ -4,6 +4,7 @@
 - pkg:cargo/ruda-tensor-tch@0.21.100
 - pkg:cargo/ruda-tensor-tch@0.21.101
 - pkg:cargo/ruda-tensor-tch@0.21.102
+- pkg:cargo/ruda-tensor-tch@0.21.103
 - pkg:cargo/ruda-tensor-tch@0.21.11
 - pkg:cargo/ruda-tensor-tch@0.21.12
 - pkg:cargo/ruda-tensor-tch@0.21.13
