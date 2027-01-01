@@ -2,3 +2,4 @@
 - pkg:cargo/reqsign-openstack-keystone@3.0.0
 - pkg:cargo/reqsign-openstack-keystone@3.0.1
 - pkg:cargo/reqsign-openstack-keystone@4.0.0
+- pkg:cargo/reqsign-openstack-keystone@4.1.0

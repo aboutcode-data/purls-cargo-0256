@@ -9,3 +9,4 @@
 - pkg:cargo/reqsign-volcengine-tos@3.1.4
 - pkg:cargo/reqsign-volcengine-tos@3.2.0
 - pkg:cargo/reqsign-volcengine-tos@4.0.0
+- pkg:cargo/reqsign-volcengine-tos@4.0.1

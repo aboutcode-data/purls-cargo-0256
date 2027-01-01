@@ -13,3 +13,4 @@
 - pkg:cargo/reqsign-huaweicloud-obs@3.0.8
 - pkg:cargo/reqsign-huaweicloud-obs@3.1.0
 - pkg:cargo/reqsign-huaweicloud-obs@4.0.0
+- pkg:cargo/reqsign-huaweicloud-obs@4.0.1
