@@ -155,6 +155,7 @@
 - pkg:cargo/domaincheck@0.5.21
 - pkg:cargo/domaincheck@0.5.22
 - pkg:cargo/domaincheck@0.5.23
+- pkg:cargo/domaincheck@0.5.24
 - pkg:cargo/domaincheck@0.5.3
 - pkg:cargo/domaincheck@0.5.4
 - pkg:cargo/domaincheck@0.5.5
