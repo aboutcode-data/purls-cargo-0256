@@ -1,1 +1,2 @@
 - pkg:cargo/reyra-rustix-dlmalloc@0.2.2
+- pkg:cargo/reyra-rustix-dlmalloc@0.3.0
