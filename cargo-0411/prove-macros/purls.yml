@@ -1,1 +1,2 @@
 - pkg:cargo/prove-macros@0.4.0
+- pkg:cargo/prove-macros@0.4.1
