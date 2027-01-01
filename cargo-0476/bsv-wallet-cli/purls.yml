@@ -37,6 +37,10 @@
 - pkg:cargo/bsv-wallet-cli@0.18.12
 - pkg:cargo/bsv-wallet-cli@0.18.13
 - pkg:cargo/bsv-wallet-cli@0.18.14
+- pkg:cargo/bsv-wallet-cli@0.18.15
+- pkg:cargo/bsv-wallet-cli@0.18.16
+- pkg:cargo/bsv-wallet-cli@0.18.17
+- pkg:cargo/bsv-wallet-cli@0.18.18
 - pkg:cargo/bsv-wallet-cli@0.18.2
 - pkg:cargo/bsv-wallet-cli@0.18.3
 - pkg:cargo/bsv-wallet-cli@0.18.4
