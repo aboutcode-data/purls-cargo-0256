@@ -2,3 +2,4 @@
 - pkg:cargo/glory-runtime-types@0.13.1
 - pkg:cargo/glory-runtime-types@0.14.0
 - pkg:cargo/glory-runtime-types@0.14.2
+- pkg:cargo/glory-runtime-types@0.15.0
