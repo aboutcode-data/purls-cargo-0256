@@ -107,6 +107,7 @@
 - pkg:cargo/prefixmap@0.3.55
 - pkg:cargo/prefixmap@0.3.56
 - pkg:cargo/prefixmap@0.3.57
+- pkg:cargo/prefixmap@0.3.58
 - pkg:cargo/prefixmap@0.3.6
 - pkg:cargo/prefixmap@0.3.7
 - pkg:cargo/prefixmap@0.3.8
