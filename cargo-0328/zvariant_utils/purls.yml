@@ -18,3 +18,4 @@
 - pkg:cargo/zvariant_utils@4.1.0
 - pkg:cargo/zvariant_utils@4.2.0
 - pkg:cargo/zvariant_utils@4.2.1
+- pkg:cargo/zvariant_utils@4.2.2
